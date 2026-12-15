@@ -18,12 +18,12 @@
 | External event listeners instead of inline handlers | 3 | js/app.js | Inspect rendered attributes | e2e-results.json | PASS |  |
 | Labels, alternatives and keyboard completion | 3 | js/ui.js, js/pages/shop.js | Tab through checkout and contact | flows.json, matrix.json | PASS |  |
 | Record outcomes, reasons and retests | 4 | Testing_Report.md | Read all 13 checks | Testing_Report.pdf | PASS |  |
-| Final map and one paragraph per page | 4 | Final_Report.pdf sections 2–3 | Compare with delivered pages | Site_Map.pdf | PASS |  |
-| Technology inventory with locations | 4 | Final_Report.pdf section 4 | Compare code index | SOURCE_CODE_INDEX.md | PASS |  |
-| Accessibility work and limitations | 4 | Final_Report.pdf section 5 | Review keyboard and axe evidence | ACCESSIBILITY.md | PASS |  |
-| Input checks and rejections | 4 | Final_Report.pdf section 6 | Review validation examples | flows.json | PASS |  |
-| Screenshots of pages and validators | 4 | screenshots | Check ten desktop and mobile pairs | Final_Report.pdf section 8 | PASS |  |
-| Two or more pages per member plus shared CSS and JS | 4 | Final_Report.pdf section 9 | Confirm actual contributions | Proposed division only | REQUIRES STUDENT ACTION | Confirm facts before submitting |
+| Final map and one paragraph per page | 4 | Final_Report.pdf pages 2–5 | Compare with delivered pages | Site_Map.pdf | PASS |  |
+| Technology inventory with locations | 4 | Final_Report.pdf page 6 | Compare code index | SOURCE_CODE_INDEX.md | PASS |  |
+| Accessibility work and limitations | 4 | Final_Report.pdf pages 6–7 | Review keyboard and axe evidence | ACCESSIBILITY.md | PASS |  |
+| Input checks and rejections | 4 | Final_Report.pdf pages 5–6 | Review validation examples | flows.json | PASS |  |
+| Screenshots of pages and validators | 4 | screenshots | Check ten desktop and mobile pairs | Final_Report.pdf pages 3–5 and 8 | PASS |  |
+| Two or more pages per member plus shared CSS and JS | 4 | Final_Report.pdf page 2 | Confirm actual contributions | Proposed division only | REQUIRES STUDENT ACTION | Confirm facts before submitting |
 | Keep original copies and code | All | Original supplied archives | Retain private copies | Source ZIP, private originals | PASS |  |
 | Present own pages, interaction, accessibility and safety for ten minutes each | 5 | PRESENTATION_GUIDE_AR.pdf | Individual live demonstration | Guide only | REQUIRES STUDENT ACTION |  |
 | Links | 4 | All ten | Click site map and activate internal anchors | links.json, results.json | PASS | 100 map visits, 1932 anchors activated, 203 distinct targets loaded |

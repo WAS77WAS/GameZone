@@ -24,4 +24,4 @@ Course submission and individual presentations are outside these 20 publication 
 
 ## English course report · 15 December 2026
 
-Updated the report template and checklist references. Both editions rendered in eight pages without spacing errors. Public PDF export pending.
+Updated the template, checklist and anonymous PDF. Verified eight pages, all ten page screenshots, validator excerpts and the 13 test categories. The course copy stays private. Site files and the v1.0.0 release are unchanged.

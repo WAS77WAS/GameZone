@@ -25,20 +25,20 @@ def main():
     products = json.loads(subprocess.check_output(["node", "-e", JS], cwd=ROOT))
 
     with open(os.path.join(DOCS, "IMAGE_LOG.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["Product ID", "Category", "Exact Product Model", "Image File", "Image Source", "Source Page",
                     "Original URL", "Photographer or Copyright Owner", "License or Usage Permission",
-                    "Permission Evidence", "Attribution", "Image Verification Status", "Note"])
+                    "Permission note from supplied metadata (not independently verified)", "Attribution", "Image Verification Status", "Note"])
         for p in products:
             im = p["image"] or {}
             w.writerow([p["id"], p["catLabel"], im.get("exactModel") or p.get("model") or p["name"], im.get("file", ""),
                         im.get("sourceName") or im.get("source", ""), im.get("page", ""), im.get("original", ""),
                         im.get("owner") or im.get("author") or im.get("holder", ""), im.get("license", ""),
-                        im.get("permission", ""), im.get("attribution", ""), im.get("verification", "exact-model"),
+                        im.get("permission", ""), im.get("attribution", ""), im.get("verification", "Not documented"),
                         im.get("note", "")])
 
     with open(os.path.join(DOCS, "Sources.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["Product ID", "Product", "Source", "URL", "Type", "Accessed", "Fields covered", "Note"])
         for p in products:
             for s in p["sources"]:

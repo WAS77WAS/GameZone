@@ -1,9 +1,9 @@
 # GameZone • Development progress
 
-Last update 15 December 2026. 1 of 20 requested stages complete (5%). Each stage counts once.
+Last update 15 December 2026. 2 of 20 requested stages complete (10%). Each stage counts once.
 
-Complete original import. 341 supplied files with personal identifiers replaced by neutral text. The original README commit is retained.
+Baseline imported. Pages deployment triggered. Public checks will run when integrated into main.
 
-Website and docs fixes are on separate development branches. Known issues in the original include bare product URLs, weak field focus and narrow-screen overflow.
+The catalogue logs use consistent line endings. Final deployment verification pending.
 
 GitHub Pages pending live verification. Development started locally before GitHub access. Imported changes have their actual publication dates.

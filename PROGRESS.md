@@ -1,9 +1,23 @@
-# GameZone • Development progress
+# GameZone • 85%
 
-Last update 15 December 2026. 15 of 20 requested stages complete (75%). Each stage counts once.
+Updated on 15 December 2026 (Riyadh). 17 of 20 requested delivery stages verified. The stages have equal weight in this progress indicator. This is separate from the CS3810 grading rubric.
 
-All ten pages, form and keyboard fixes, responsive changes and source records are integrated. 2165 final checks passed including 433 rules covering 7072 catalogue observations. No validator errors. The initial CI run used a branch missing the source, followed by a complete CI run.
+[Live store](https://was77was.github.io/GameZone/) · [Test table](docs/Testing_Report.md) · [Fix log](docs/FIX_LOG.md) · [Actions](https://github.com/WAS77WAS/GameZone/actions)
 
-Anonymous reports, guides and README integrated. Remaining: attach all screenshots, verify live deployment, finish review and publish v1.0.0.
+## Completed
 
-GitHub Pages pending live verification. Development started locally before GitHub access. Imported changes have their actual publication dates.
+- Imported the supplied website and source after redacting student identifiers. Preserved the initial GitHub commit. Local audit work began before repository access.
+- Configured branch deployment. All ten published pages returned successfully. The [live test](https://github.com/WAS77WAS/GameZone/actions/runs/49564714201) compared app.js, pages.css, the logo and a product image byte-for-byte.
+- Updated HTML links, field contrast, RTL styles, JavaScript state and validation, keyboard controls and accessible names. Preserved all 275 catalogue products.
+- Resolved double coupon activation, mismatched control names, draft loss and overflow of long specifications. Corrected the original CI setup by integrating the complete site.
+- Added tests, raw results, documentation, anonymous reports, run instructions and GitHub Actions. Named documents remain private.
+
+## Verification
+
+2,165 final checks passed with zero failures. This includes 433 aggregate sweep rules covering 7,072 individual observations. The 40 axe scans reported no violations. Nu and Jigsaw reported no errors and 197 CSS warnings. See [limitations](docs/KNOWN_LIMITATIONS.md) for untested assistive technology, physical devices and source permissions.
+
+## Current status
+
+Pages is live and verified. Desktop, validation, W3C and accessibility evidence is attached. Mobile screenshots, final review and the tagged release remain.
+
+Course submission and individual presentations are outside these 20 publication stages. Team members still need to confirm actual work division.

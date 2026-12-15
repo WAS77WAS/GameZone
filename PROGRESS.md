@@ -2,7 +2,7 @@
 
 Last update 15 December 2026. 5 of 20 requested stages complete (25%). Each stage counts once.
 
-Evidence branch. Latest capture group: validation. 2165 recorded checks passed. No HTML or CSS errors.
+Evidence branch. Latest capture group: desktop. 2165 recorded checks passed. No HTML or CSS errors.
 
 Pending merge, deployment verification and release.
 

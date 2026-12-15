@@ -1,0 +1,72 @@
+[
+ {
+  "id": "game-mario-kart-8-deluxe",
+  "cat": "game",
+  "name": "Mario Kart 8 Deluxe",
+  "specs": {
+   "developer": "Nintendo EPD",
+   "publisher": "Nintendo",
+   "released": "2017-04-28",
+   "genreText": "Kart racing",
+   "platformText": "Wii U, Nintendo Switch",
+   "splitScreen": true,
+   "metacritic": 92,
+   "opencritic": 99,
+   "ign": 9.3,
+   "gamespot": 9,
+   "main": 6,
+   "extras": 22.5,
+   "complete": 54
+  },
+  "sources": [
+   {
+    "name": "Wikipedia — Mario Kart 8 Deluxe",
+    "url": "https://en.wikipedia.org/wiki/Mario_Kart_8",
+    "type": "reference",
+    "accessed": "2026-12-09",
+    "covers": [
+     "metacritic",
+     "opencritic",
+     "ign",
+     "gamespot",
+     "released",
+     "genreText",
+     "platformText",
+     "developer",
+     "publisher"
+    ],
+    "note": "Critic scores from the article's 'Video game reviews' table; original scales kept."
+   },
+   {
+    "name": "Deku Deals (shows How Long To Beat data) (quoting HowLongToBeat)",
+    "url": "https://www.dekudeals.com/items/mario-kart-8-deluxe",
+    "type": "community",
+    "accessed": "2026-12-09",
+    "covers": [
+     "main",
+     "extras",
+     "complete"
+    ],
+    "note": "'How Long To Beat' figures as displayed by Deku Deals; another Deku Deals snapshot showed main 6.5 h. For a racing game 'main story' means finishing the cups."
+   }
+  ],
+  "pending": {
+   "reason": "Only cover found is the Wii U 'Mario Kart 8' box, not the Switch 'Deluxe' edition",
+   "searched": [
+    "steam (not on Steam)",
+    "en.wikipedia infobox"
+   ]
+  }
+ },
+ {
+  "id": "game-cod-black-ops-6",
+  "cat": "game",
+  "name": "Call of Duty: Black Ops 6",
+  "pending": {
+   "reason": "Steam app id resolves to a different product (Call of Duty®)",
+   "searched": [
+    "Steam store API (app id from the games list)"
+   ]
+  }
+ }
+]

@@ -1,0 +1,420 @@
+{
+ "game-elden-ring": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "1245620"
+ },
+ "game-cyberpunk-2077": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "1091500"
+ },
+ "game-red-dead-redemption-2": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "1174180"
+ },
+ "game-gta-v": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "271590"
+ },
+ "game-witcher-3": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "292030"
+ },
+ "game-god-of-war": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "1593500"
+ },
+ "game-god-of-war-ragnarok": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "2322010"
+ },
+ "game-ghost-of-tsushima": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "2215430"
+ },
+ "game-horizon-forbidden-west": {
+  "status": "ok",
+  "appid": "2420110",
+  "pct": 87,
+  "n": 11435,
+  "url": "https://store.steampowered.com/app/2420110/"
+ },
+ "game-spider-man-remastered": {
+  "status": "ok",
+  "appid": "1817070",
+  "pct": 96,
+  "n": 58715,
+  "url": "https://store.steampowered.com/app/1817070/"
+ },
+ "game-spider-man-2": {
+  "status": "ok",
+  "appid": "2651280",
+  "pct": 84,
+  "n": 19692,
+  "url": "https://store.steampowered.com/app/2651280/"
+ },
+ "game-ratchet-clank-rift-apart": {
+  "status": "ok",
+  "appid": "1895880",
+  "pct": 89,
+  "n": 7761,
+  "url": "https://store.steampowered.com/app/1895880/"
+ },
+ "game-returnal": {
+  "status": "ok",
+  "appid": "1649240",
+  "pct": 80,
+  "n": 5049,
+  "url": "https://store.steampowered.com/app/1649240/"
+ },
+ "game-last-of-us-part-1": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "1888930"
+ },
+ "game-baldurs-gate-3": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "1086940"
+ },
+ "game-starfield": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "1716740"
+ },
+ "game-forza-horizon-5": {
+  "status": "ok",
+  "appid": "1551360",
+  "pct": 88,
+  "n": 93075,
+  "url": "https://store.steampowered.com/app/1551360/"
+ },
+ "game-hades": {
+  "status": "ok",
+  "appid": "1145360",
+  "pct": 98,
+  "n": 143732,
+  "url": "https://store.steampowered.com/app/1145360/"
+ },
+ "game-hades-2": {
+  "status": "ok",
+  "appid": "1145350",
+  "pct": 96,
+  "n": 67004,
+  "url": "https://store.steampowered.com/app/1145350/"
+ },
+ "game-sekiro": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "814380"
+ },
+ "game-dark-souls-3": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "374320"
+ },
+ "game-monster-hunter-wilds": {
+  "status": "ok",
+  "appid": "2246340",
+  "pct": 71,
+  "n": 87342,
+  "url": "https://store.steampowered.com/app/2246340/"
+ },
+ "game-monster-hunter-world": {
+  "status": "ok",
+  "appid": "582010",
+  "pct": 92,
+  "n": 117055,
+  "url": "https://store.steampowered.com/app/582010/"
+ },
+ "game-resident-evil-4": {
+  "status": "ok",
+  "appid": "2050650",
+  "pct": 96,
+  "n": 75192,
+  "url": "https://store.steampowered.com/app/2050650/"
+ },
+ "game-resident-evil-village": {
+  "status": "ok",
+  "appid": "1196590",
+  "pct": 95,
+  "n": 48579,
+  "url": "https://store.steampowered.com/app/1196590/"
+ },
+ "game-black-myth-wukong": {
+  "status": "ok",
+  "appid": "2358720",
+  "pct": 93,
+  "n": 72080,
+  "url": "https://store.steampowered.com/app/2358720/"
+ },
+ "game-hogwarts-legacy": {
+  "status": "ok",
+  "appid": "990080",
+  "pct": 91,
+  "n": 145756,
+  "url": "https://store.steampowered.com/app/990080/"
+ },
+ "game-control": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "870780"
+ },
+ "game-dead-space": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "1693980"
+ },
+ "game-jedi-survivor": {
+  "status": "ok",
+  "appid": "1774580",
+  "pct": 69,
+  "n": 51318,
+  "url": "https://store.steampowered.com/app/1774580/"
+ },
+ "game-ea-fc-25": {
+  "status": "ok",
+  "appid": "2669320",
+  "pct": 53,
+  "n": 30212,
+  "url": "https://store.steampowered.com/app/2669320/"
+ },
+ "game-forza-motorsport": {
+  "status": "ok",
+  "appid": "2440510",
+  "pct": 47,
+  "n": 6145,
+  "url": "https://store.steampowered.com/app/2440510/"
+ },
+ "game-f1-24": {
+  "status": "ok",
+  "appid": "2488620",
+  "pct": 72,
+  "n": 6337,
+  "url": "https://store.steampowered.com/app/2488620/"
+ },
+ "game-counter-strike-2": {
+  "status": "ok",
+  "appid": "730",
+  "pct": 85,
+  "n": 2658880,
+  "url": "https://store.steampowered.com/app/730/"
+ },
+ "game-apex-legends": {
+  "status": "ok",
+  "appid": "1172470",
+  "pct": 76,
+  "n": 455253,
+  "url": "https://store.steampowered.com/app/1172470/"
+ },
+ "game-cod-black-ops-6": {
+  "status": "no review summary on page",
+  "appid": "2933620"
+ },
+ "game-helldivers-2": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "553850"
+ },
+ "game-it-takes-two": {
+  "status": "ok",
+  "appid": "1426210",
+  "pct": 95,
+  "n": 48950,
+  "url": "https://store.steampowered.com/app/1426210/"
+ },
+ "game-split-fiction": {
+  "status": "ok",
+  "appid": "2001120",
+  "pct": 96,
+  "n": 24418,
+  "url": "https://store.steampowered.com/app/2001120/"
+ },
+ "game-stardew-valley": {
+  "status": "ok",
+  "appid": "413150",
+  "pct": 98,
+  "n": 399010,
+  "url": "https://store.steampowered.com/app/413150/"
+ },
+ "game-civilization-6": {
+  "status": "ok",
+  "appid": "289070",
+  "pct": 85,
+  "n": 108469,
+  "url": "https://store.steampowered.com/app/289070/"
+ },
+ "game-civilization-7": {
+  "status": "ok",
+  "appid": "1295660",
+  "pct": 51,
+  "n": 30362,
+  "url": "https://store.steampowered.com/app/1295660/"
+ },
+ "game-total-war-warhammer-3": {
+  "status": "ok",
+  "appid": "1142710",
+  "pct": 72,
+  "n": 58889,
+  "url": "https://store.steampowered.com/app/1142710/"
+ },
+ "game-age-of-empires-4": {
+  "status": "ok",
+  "appid": "1466860",
+  "pct": 86,
+  "n": 29472,
+  "url": "https://store.steampowered.com/app/1466860/"
+ },
+ "game-flight-simulator-2024": {
+  "status": "ok",
+  "appid": "2537590",
+  "pct": 59,
+  "n": 13810,
+  "url": "https://store.steampowered.com/app/2537590/"
+ },
+ "game-cities-skylines-2": {
+  "status": "ok",
+  "appid": "949230",
+  "pct": 58,
+  "n": 35529,
+  "url": "https://store.steampowered.com/app/949230/"
+ },
+ "game-euro-truck-simulator-2": {
+  "status": "ok",
+  "appid": "227300",
+  "pct": 97,
+  "n": 148868,
+  "url": "https://store.steampowered.com/app/227300/"
+ },
+ "game-silent-hill-2": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "2124490"
+ },
+ "game-alien-isolation": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "214490"
+ },
+ "game-valheim": {
+  "status": "ok",
+  "appid": "892970",
+  "pct": 94,
+  "n": 277187,
+  "url": "https://store.steampowered.com/app/892970/"
+ },
+ "game-subnautica": {
+  "status": "ok",
+  "appid": "264710",
+  "pct": 96,
+  "n": 190744,
+  "url": "https://store.steampowered.com/app/264710/"
+ },
+ "game-sons-of-the-forest": {
+  "status": "ok",
+  "appid": "1326470",
+  "pct": 88,
+  "n": 120025,
+  "url": "https://store.steampowered.com/app/1326470/"
+ },
+ "game-left-4-dead-2": {
+  "status": "ok",
+  "appid": "550",
+  "pct": 97,
+  "n": 235825,
+  "url": "https://store.steampowered.com/app/550/"
+ },
+ "game-deep-rock-galactic": {
+  "status": "ok",
+  "appid": "548430",
+  "pct": 97,
+  "n": 172944,
+  "url": "https://store.steampowered.com/app/548430/"
+ },
+ "game-diablo-4": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "2344520"
+ },
+ "game-doom-the-dark-ages": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "3017860"
+ },
+ "game-doom-eternal": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "782330"
+ },
+ "game-assassins-creed-shadows": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "3159330"
+ },
+ "game-kingdom-come-2": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "1771300"
+ },
+ "game-clair-obscur": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "1903340"
+ },
+ "game-death-stranding": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "1850570"
+ },
+ "game-street-fighter-6": {
+  "status": "ok",
+  "appid": "1364780",
+  "pct": 83,
+  "n": 21405,
+  "url": "https://store.steampowered.com/app/1364780/"
+ },
+ "game-tekken-8": {
+  "status": "ok",
+  "appid": "1778820",
+  "pct": 59,
+  "n": 28075,
+  "url": "https://store.steampowered.com/app/1778820/"
+ },
+ "game-sea-of-thieves": {
+  "status": "ok",
+  "appid": "1172620",
+  "pct": 88,
+  "n": 148432,
+  "url": "https://store.steampowered.com/app/1172620/"
+ },
+ "game-halo-infinite": {
+  "status": "ok",
+  "appid": "1240440",
+  "pct": 68,
+  "n": 139470,
+  "url": "https://store.steampowered.com/app/1240440/"
+ },
+ "game-final-fantasy-7-rebirth": {
+  "status": "ok",
+  "appid": "2909400",
+  "pct": 78,
+  "n": 14625,
+  "url": "https://store.steampowered.com/app/2909400/"
+ },
+ "game-lies-of-p": {
+  "status": "age-check redirect (not bypassed)",
+  "appid": "1627720"
+ },
+ "game-zelda-totk": {
+  "status": "no-steam-id"
+ },
+ "game-zelda-botw": {
+  "status": "no-steam-id"
+ },
+ "game-mario-kart-8-deluxe": {
+  "status": "no-steam-id"
+ },
+ "game-super-mario-odyssey": {
+  "status": "no-steam-id"
+ },
+ "game-super-mario-wonder": {
+  "status": "no-steam-id"
+ },
+ "game-animal-crossing-nh": {
+  "status": "no-steam-id"
+ },
+ "game-smash-ultimate": {
+  "status": "no-steam-id"
+ },
+ "game-mario-kart-world": {
+  "status": "no-steam-id"
+ },
+ "game-astro-bot": {
+  "status": "no-steam-id"
+ },
+ "game-gran-turismo-7": {
+  "status": "no-steam-id"
+ }
+}

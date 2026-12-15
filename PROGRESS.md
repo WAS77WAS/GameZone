@@ -1,9 +1,9 @@
 # GameZone • Development progress
 
-Last update 15 December 2026. 1 of 20 requested stages complete (5%). Each stage counts once.
+Last update 15 December 2026. 11 of 20 requested stages complete (55%). Each stage counts once.
 
-CI setup branch. Workflow definition ready for integration with the full project.
+Integrated the original files, fixes, catalogue data, keyboard tests and CI. Initial CI branch ran without the site. Rechecking here with full sources.
 
-A release requires a main push with an explicit version marker and passing checks.
+Local results: 2165 checks passed including 433 sweep rules. Pending merge, documentation, published smoke check and release.
 
 GitHub Pages pending live verification. Development started locally before GitHub access. Imported changes have their actual publication dates.

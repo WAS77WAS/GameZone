@@ -1,0 +1,2697 @@
+{
+ "game-elden-ring": {
+  "scores": {
+   "metacritic": {
+    "v": 94,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 98
+   },
+   "ign": {
+    "v": 10
+   },
+   "gamespot": {
+    "v": 10
+   },
+   "pcgamer": {
+    "v": 90
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Elden Ring (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Elden_Ring#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "complete": 132,
+   "via": "https://www.sportskeeda.com/esports/how-long-does-it-take-to-beat-elden-ring",
+   "viaName": "Sportskeeda",
+   "note": "quotes HowLongToBeat (completionist ~132 h); main/extras not attributed clearly in sources found"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Elden_Ring"
+ },
+ "game-cyberpunk-2077": {
+  "engine": "REDengine 4",
+  "scores": {
+   "metacritic": {
+    "v": 86,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 66
+   },
+   "ign": {
+    "v": 9,
+    "platform": "PC"
+   },
+   "gamespot": {
+    "v": 7,
+    "platform": "PC"
+   },
+   "pcgamer": {
+    "v": 78,
+    "platform": "PC"
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Cyberpunk 2077 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Cyberpunk_2077#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Cyberpunk_2077"
+ },
+ "game-red-dead-redemption-2": {
+  "engine": "RAGE",
+  "scores": {
+   "metacritic": {
+    "v": 93,
+    "platform": "PC"
+   },
+   "ign": {
+    "v": 10,
+    "platform": "PS4/XONE"
+   },
+   "gamespot": {
+    "v": 9,
+    "platform": "PS4/XONE"
+   },
+   "pcgamer": {
+    "v": 88,
+    "platform": "PC"
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Red Dead Redemption 2 (Reception, PS4/Xbox One and Windows reception tables)",
+   "url": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2"
+ },
+ "game-gta-v": {
+  "engine": "RAGE",
+  "scores": {
+   "metacritic": {
+    "v": 96,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 92,
+    "note": "Wikipedia lists '92%' without label; taken as % critics recommend"
+   },
+   "ign": {
+    "v": 10
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 92
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Grand Theft Auto V (Reception, Re-release reception table)",
+   "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 31.5,
+   "extras": 48,
+   "complete": 79,
+   "via": "https://www.gameinformer.com/2022/01/10/comparing-dying-light-2s-length-to-other-notoriously-long-games",
+   "viaName": "Game Informer",
+   "date": "2022-01-10",
+   "note": "quotes HowLongToBeat (extras, completionist); main from Pro Game Guides citing HowLongToBeat averages",
+   "fieldVia": {
+    "main": "https://progameguides.com/gta/all-grand-theft-auto-games-playtimes"
+   }
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V"
+ },
+ "game-witcher-3": {
+  "engine": "REDengine 3",
+  "scores": {
+   "metacritic": {
+    "v": 93,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 95,
+    "note": "Wikipedia lists '95%' without label; taken as % critics recommend"
+   },
+   "ign": {
+    "v": 9.3
+   },
+   "gamespot": {
+    "v": 10
+   },
+   "pcgamer": {
+    "v": 92
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — The Witcher 3: Wild Hunt (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true,
+   "newGamePlus": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt"
+ },
+ "game-god-of-war": {
+  "scores": {
+   "metacritic": {
+    "v": 93,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 98
+   },
+   "ign": {
+    "v": 10
+   },
+   "gamespot": {
+    "v": 9
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — God of War (2018 video game) (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/God_of_War_(2018_video_game)#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": false,
+   "storyMode": true,
+   "newGamePlus": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/God_of_War_(2018_video_game)",
+  "featuresNote": "Director: 'it's open, but it is not an open world'. New Game Plus added in patch 1.30 (2018)."
+ },
+ "game-god-of-war-ragnarok": {
+  "scores": {
+   "metacritic": {
+    "v": 90,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 97
+   },
+   "ign": {
+    "v": 10
+   },
+   "gamespot": {
+    "v": 9
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — God of War Ragnarök (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/God_of_War_Ragnar%C3%B6k#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true,
+   "newGamePlus": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/God_of_War_Ragnar%C3%B6k",
+  "featuresNote": "New Game Plus added in update 4.00 (April 2023)."
+ },
+ "game-ghost-of-tsushima": {
+  "scores": {
+   "metacritic": {
+    "v": 89,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 88
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 7
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Ghost of Tsushima (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Ghost_of_Tsushima#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true,
+   "newGamePlus": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Ghost_of_Tsushima"
+ },
+ "game-horizon-forbidden-west": {
+  "engine": "Decima",
+  "scores": {
+   "metacritic": {
+    "v": 89,
+    "platform": "PC"
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "pcgamer": {
+    "v": 70
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Horizon Forbidden West (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Horizon_Forbidden_West#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "complete": 86.5,
+   "via": "https://www.techradar.com/how-to/horizon-forbidden-west-length-new-game-plus",
+   "viaName": "TechRadar",
+   "note": "quotes HowLongToBeat completionist 86.5 h (base game); search also surfaced 32.5 h main / 43 h extras attributed to HowLongToBeat but the page could not be pinned down, so omitted"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true,
+   "newGamePlus": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Horizon_Forbidden_West"
+ },
+ "game-spider-man-remastered": {
+  "scores": {
+   "metacritic": {
+    "v": 87,
+    "note": "unlabelled in Wikipedia (cites 2018 and 2022 Metacritic pages)"
+   },
+   "opencritic": {
+    "recommendPct": 98,
+    "note": "Remastered version"
+   },
+   "ign": {
+    "v": 8.7
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 75
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Marvel's Spider-Man (video game) (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Marvel's_Spider-Man_(video_game)#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 17,
+   "via": "https://www.gfinityesports.com/article/spider-man-2-how-long-to-beat",
+   "viaName": "GFinity Esports",
+   "note": "quotes HowLongToBeat: original Marvel's Spider-Man (2018) main story ~17 h"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true,
+   "newGamePlus": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Marvel's_Spider-Man_(video_game)"
+ },
+ "game-spider-man-2": {
+  "scores": {
+   "metacritic": {
+    "v": 76,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 91
+   },
+   "ign": {
+    "v": 8
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "eurogamer": {
+    "v": 4
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Marvel's Spider-Man 2 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Marvel's_Spider-Man_2#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true,
+   "newGamePlus": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Marvel's_Spider-Man_2"
+ },
+ "game-ratchet-clank-rift-apart": {
+  "scores": {
+   "metacritic": {
+    "v": 88
+   },
+   "opencritic": {
+    "recommendPct": 93
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 9
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Ratchet & Clank: Rift Apart (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Rift_Apart#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 12.5,
+   "allStyles": 13,
+   "via": "https://progameguides.com/ratchet-clank/ratchet-clank-rift-apart-length-how-long-to-beat",
+   "viaName": "Pro Game Guides",
+   "note": "quotes HowLongToBeat (main 12.5 h); All Styles 13 h from Looper citing HowLongToBeat",
+   "fieldVia": {
+    "allStyles": "https://www.looper.com/435461/how-long-does-it-take-to-beat-ratchet-clank-rift-apart/"
+   }
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Rift_Apart"
+ },
+ "game-returnal": {
+  "engine": "Unreal Engine 4",
+  "scores": {
+   "metacritic": {
+    "v": 86,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 89
+   },
+   "ign": {
+    "v": 8
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 74
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Returnal (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Returnal#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Returnal"
+ },
+ "game-last-of-us-part-1": {
+  "scores": {
+   "metacritic": {
+    "v": 59,
+    "platform": "PC"
+   },
+   "ign": {
+    "v": 9,
+    "platform": "PS5"
+   },
+   "gamespot": {
+    "v": 8,
+    "platform": "PS5"
+   },
+   "pcgamer": {
+    "v": 50,
+    "edition": "PC Gamer UK",
+    "platform": "PC"
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — The Last of Us Part I (Reception, PS5 and Windows version tables)",
+   "url": "https://en.wikipedia.org/wiki/The_Last_of_Us_Part_I#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/The_Last_of_Us_Part_I"
+ },
+ "game-baldurs-gate-3": {
+  "engine": "Divinity Engine",
+  "scores": {
+   "metacritic": {
+    "v": 96,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 96
+   },
+   "ign": {
+    "v": 10
+   },
+   "gamespot": {
+    "v": 10
+   },
+   "pcgamer": {
+    "v": 97
+   },
+   "eurogamer": {
+    "v": 4
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Baldur's Gate 3 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Baldur's_Gate_3#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 68,
+   "extras": 113,
+   "complete": 163,
+   "via": "https://www.dexerto.com/gaming/how-long-is-baldurs-gate-3-main-story-length-completionist-run-2198945",
+   "viaName": "Dexerto",
+   "note": "quotes HowLongToBeat; other outlets quote slightly different HLTB snapshots (e.g. GamesRadar 72/114/174, Esports.net 64/108/157)"
+  },
+  "features": {
+   "storyMode": true,
+   "localCoop": true,
+   "splitScreen": true,
+   "crossplay": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Baldur's_Gate_3",
+  "featuresNote": "Split-screen co-op per Wikipedia (console versions); cross-platform play added by Patch 8 (2025)."
+ },
+ "game-starfield": {
+  "engine": "Creation Engine 2",
+  "scores": {
+   "metacritic": {
+    "v": 85,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 83,
+    "note": "Wikipedia lists '83%' without label; taken as % critics recommend"
+   },
+   "ign": {
+    "v": 7
+   },
+   "gamespot": {
+    "v": 7
+   },
+   "pcgamer": {
+    "v": 75
+   },
+   "eurogamer": {
+    "v": 3
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Starfield (video game) (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Starfield_(video_game)#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "complete": 205,
+   "via": "https://kotaku.com/xbox-starfield-how-long-to-beat-reddit-ships-romance-1850813181",
+   "viaName": "Kotaku",
+   "date": "2023-09",
+   "note": "quotes HowLongToBeat completionist figure (early snapshot, Sept 2023); main-story figures in other articles were not clearly attributed"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true,
+   "newGamePlus": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Starfield_(video_game)"
+ },
+ "game-forza-horizon-5": {
+  "scores": {
+   "metacritic": {
+    "v": 91,
+    "platform": "PC"
+   },
+   "ign": {
+    "v": 10
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 90
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Forza Horizon 5 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Forza_Horizon_5#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 20.5,
+   "extras": 42,
+   "complete": 119.5,
+   "via": "https://www.dekudeals.com/items/forza-horizon-5",
+   "viaName": "Deku Deals (shows HowLongToBeat data)",
+   "note": "HowLongToBeat figures as displayed by Deku Deals; Expertbeacon quoted an older HLTB main-story average of 22.5 h"
+  },
+  "features": {
+   "openWorld": true,
+   "crossplay": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Forza_Horizon_5"
+ },
+ "game-hades": {
+  "scores": {
+   "metacritic": {
+    "v": 93,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 99
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 90
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Hades (video game) (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Hades_(video_game)#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Hades_(video_game)"
+ },
+ "game-hades-2": {
+  "scores": {
+   "metacritic": {
+    "v": 94,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 99
+   },
+   "ign": {
+    "v": 10
+   },
+   "gamespot": {
+    "v": 10
+   },
+   "pcgamer": {
+    "v": 88
+   },
+   "eurogamer": {
+    "v": 5
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Hades II (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Hades_II#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Hades_II"
+ },
+ "game-sekiro": {
+  "scores": {
+   "metacritic": {
+    "v": 88,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 96
+   },
+   "ign": {
+    "v": 9.5
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 92
+   },
+   "eurogamer": {
+    "scale": 10,
+    "note": "older Eurogamer 10-point scale",
+    "v": 9
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Sekiro: Shadows Die Twice (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Sekiro:_Shadows_Die_Twice#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Sekiro:_Shadows_Die_Twice"
+ },
+ "game-dark-souls-3": {
+  "scores": {
+   "metacritic": {
+    "v": 89,
+    "platform": "PC",
+    "note": "wikitext uses MC = wikidata; value read from the rendered Wikipedia table (PC 89, PS4 89, XONE 87)"
+   },
+   "opencritic": {
+    "recommendPct": 94
+   },
+   "ign": {
+    "v": 9.5
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "pcgamer": {
+    "v": 94,
+    "edition": "PC Gamer UK"
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Dark Souls III (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Dark_Souls_III#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Dark_Souls_III"
+ },
+ "game-monster-hunter-wilds": {
+  "engine": "RE Engine",
+  "scores": {
+   "metacritic": {
+    "v": 88,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 95
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "pcgamer": {
+    "v": 85
+   },
+   "eurogamer": {
+    "v": 4
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Monster Hunter Wilds (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Monster_Hunter_Wilds#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true,
+   "crossplay": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Monster_Hunter_Wilds"
+ },
+ "game-monster-hunter-world": {
+  "engine": "MT Framework",
+  "scores": {
+   "metacritic": {
+    "v": 88,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 96
+   },
+   "ign": {
+    "v": 9.5
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "pcgamer": {
+    "v": 86
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Monster Hunter: World (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Monster_Hunter:_World#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 47,
+   "extras": 114,
+   "complete": 425,
+   "allStyles": 107,
+   "via": "https://isthereanydeal.com/game/monsterhunterworld/info",
+   "viaName": "IsThereAnyDeal (shows HowLongToBeat data)",
+   "note": "HowLongToBeat figures as displayed by IsThereAnyDeal"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true,
+   "crossplay": false
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Monster_Hunter:_World",
+  "featuresNote": "Wikipedia: no cross-platform play between versions."
+ },
+ "game-resident-evil-4": {
+  "engine": "RE Engine",
+  "scores": {
+   "metacritic": {
+    "v": 91,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 98,
+    "note": "Wikipedia lists '98%' without label; taken as % critics recommend"
+   },
+   "ign": {
+    "v": 10
+   },
+   "gamespot": {
+    "v": 10
+   },
+   "pcgamer": {
+    "v": 80
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Resident Evil 4 (2023 video game) (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Resident_Evil_4_(2023_video_game)#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 15,
+   "via": "https://www.escapistmagazine.com/?p=140420",
+   "viaName": "The Escapist",
+   "note": "quotes howlongtobeat.com: ~15 h average story playthrough (remake)"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Resident_Evil_4_(2023_video_game)"
+ },
+ "game-resident-evil-village": {
+  "engine": "RE Engine",
+  "scores": {
+   "metacritic": {
+    "v": 83,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 92
+   },
+   "ign": {
+    "v": 8
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 85
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Resident Evil Village (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Resident_Evil_Village#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Resident_Evil_Village"
+ },
+ "game-black-myth-wukong": {
+  "engine": "Unreal Engine 5",
+  "scores": {
+   "metacritic": {
+    "v": 81,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 81
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Black Myth: Wukong (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Black_Myth:_Wukong#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true,
+   "newGamePlus": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Black_Myth:_Wukong"
+ },
+ "game-hogwarts-legacy": {
+  "engine": "Unreal Engine 4",
+  "scores": {
+   "metacritic": {
+    "v": 83,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 88,
+    "note": "Wikipedia lists '88%' without label; taken as % critics recommend"
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 6
+   },
+   "pcgamer": {
+    "v": 83
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Hogwarts Legacy (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Hogwarts_Legacy#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Hogwarts_Legacy"
+ },
+ "game-control": {
+  "engine": "Northlight Engine",
+  "scores": {
+   "metacritic": {
+    "v": 85,
+    "platform": "PC"
+   },
+   "ign": {
+    "v": 8.8
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "pcgamer": {
+    "v": 88
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Control (video game) (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Control_(video_game)#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Control_(video_game)"
+ },
+ "game-dead-space": {
+  "engine": "Frostbite",
+  "scores": {
+   "metacritic": {
+    "v": 87,
+    "platform": "PC"
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 84
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Dead Space (2023 video game) (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Dead_Space_(2023_video_game)#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true,
+   "newGamePlus": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Dead_Space_(2023_video_game)"
+ },
+ "game-jedi-survivor": {
+  "engine": "Unreal Engine 4",
+  "scores": {
+   "metacritic": {
+    "v": 78,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 88,
+    "note": "Wikipedia lists '88%' without label; taken as % critics recommend"
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "pcgamer": {
+    "v": 80
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Star Wars Jedi: Survivor (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Survivor#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 18,
+   "allStyles": 23,
+   "via": "https://www.sportskeeda.com/esports/how-many-hours-is-jedi-survivor",
+   "viaName": "Sportskeeda",
+   "date": "2023",
+   "note": "quotes HowLongToBeat (main ~18 h, average 23 h; completionist only given as 'more than 40 h', omitted)"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ "game-ea-fc-25": {
+  "engine": "Frostbite",
+  "scores": {
+   "metacritic": {
+    "v": 77,
+    "platform": "PS5"
+   },
+   "opencritic": {
+    "recommendPct": 63
+   },
+   "ign": {
+    "v": 6
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — EA Sports FC 25 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/EA_Sports_FC_25#Reception",
+   "accessed": "2026-12-09"
+  }
+ },
+ "game-forza-motorsport": {
+  "engine": "ForzaTech",
+  "scores": {
+   "metacritic": {
+    "v": 83,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 84,
+    "note": "Wikipedia lists '84%' without label; taken as % critics recommend"
+   },
+   "ign": {
+    "v": 8
+   },
+   "gamespot": {
+    "v": 9
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Forza Motorsport (2023 video game) (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Forza_Motorsport_(2023_video_game)#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "splitScreen": false
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Forza_Motorsport_(2023_video_game)",
+  "featuresNote": "Wikipedia (review quote) notes the lack of split-screen multiplayer."
+ },
+ "game-f1-24": {
+  "engine": "Ego Engine 4.0",
+  "scores": {
+   "metacritic": {
+    "v": 72
+   },
+   "opencritic": {
+    "recommendPct": 60
+   },
+   "ign": {
+    "v": 7
+   },
+   "gamespot": {
+    "v": 7
+   },
+   "pcgamer": {
+    "v": 74
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — F1 24 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/F1_24#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": false
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/F1_24",
+  "featuresNote": "Wikipedia: the Braking Point story mode was not continued in F1 24."
+ },
+ "game-counter-strike-2": {
+  "engine": "Source 2",
+  "scores": {
+   "metacritic": {
+    "v": 82
+   },
+   "opencritic": {
+    "recommendPct": 88
+   },
+   "eurogamer": {
+    "v": 4
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Counter-Strike 2 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Counter-Strike_2#Reception",
+   "accessed": "2026-12-09"
+  }
+ },
+ "game-apex-legends": {
+  "engine": "Source (Unreal Engine 4 for mobile)",
+  "scores": {
+   "metacritic": {
+    "v": 88,
+    "platform": "PC"
+   },
+   "ign": {
+    "v": 9,
+    "platform": "PC"
+   },
+   "gamespot": {
+    "v": 9,
+    "platform": "PC"
+   },
+   "pcgamer": {
+    "v": 93
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Apex Legends (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Apex_Legends#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "crossplay": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Apex_Legends"
+ },
+ "game-cod-black-ops-6": {
+  "scores": {
+   "metacritic": {
+    "v": 83,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 91
+   },
+   "ign": {
+    "v": 9,
+    "note": "single-player campaign review"
+   },
+   "gamespot": {
+    "v": 8,
+    "note": "single-player campaign review"
+   },
+   "pcgamer": {
+    "v": 70
+   },
+   "eurogamer": {
+    "v": 3
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Call of Duty: Black Ops 6 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Call_of_Duty:_Black_Ops_6#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Call_of_Duty:_Black_Ops_6"
+ },
+ "game-helldivers-2": {
+  "engine": "Autodesk Stingray",
+  "scores": {
+   "metacritic": {
+    "v": 83,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 91
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 86
+   },
+   "eurogamer": {
+    "v": 4
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Helldivers 2 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Helldivers_2#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "crossplay": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Helldivers_2",
+  "featuresNote": "Wikipedia: no dedicated single-player campaign; optional cross-play."
+ },
+ "game-it-takes-two": {
+  "engine": "Unreal Engine 4",
+  "scores": {
+   "metacritic": {
+    "v": 89,
+    "platform": "PC"
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 80
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — It Takes Two (video game) (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true,
+   "localCoop": true,
+   "splitScreen": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)"
+ },
+ "game-split-fiction": {
+  "engine": "Unreal Engine 5",
+  "scores": {
+   "metacritic": {
+    "v": 90,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 98
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 10
+   },
+   "pcgamer": {
+    "v": 87
+   },
+   "eurogamer": {
+    "v": 5
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Split Fiction (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Split_Fiction#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true,
+   "localCoop": true,
+   "splitScreen": true,
+   "crossplay": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Split_Fiction"
+ },
+ "game-stardew-valley": {
+  "engine": "MonoGame",
+  "scores": {
+   "metacritic": {
+    "v": 89,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 99,
+    "note": "Wikipedia lists '99%' without label; taken as % critics recommend"
+   },
+   "ign": {
+    "v": 10
+   },
+   "pcgamer": {
+    "v": 80,
+    "edition": "PC Gamer UK"
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Stardew Valley (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Stardew_Valley#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 52.5,
+   "complete": 147,
+   "via": "https://www.looper.com/602086/how-long-does-it-take-to-beat-stardew-valley/",
+   "viaName": "Looper",
+   "note": "quotes crowdsourced HowLongToBeat data"
+  }
+ },
+ "game-civilization-6": {
+  "scores": {
+   "metacritic": {
+    "v": 88,
+    "platform": "PC"
+   },
+   "ign": {
+    "v": 9.4
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 93
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Civilization VI (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Civilization_VI#Reception",
+   "accessed": "2026-12-09"
+  }
+ },
+ "game-civilization-7": {
+  "scores": {
+   "metacritic": {
+    "v": 79,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 77
+   },
+   "ign": {
+    "v": 7
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "eurogamer": {
+    "v": 2
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Civilization VII (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Civilization_VII#Reception",
+   "accessed": "2026-12-09"
+  }
+ },
+ "game-total-war-warhammer-3": {
+  "scores": {
+   "metacritic": {
+    "v": 86
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 6
+   },
+   "pcgamer": {
+    "v": 90
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Total War: Warhammer III (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Total_War:_Warhammer_III#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Total_War:_Warhammer_III"
+ },
+ "game-age-of-empires-4": {
+  "engine": "Essence Engine 5.0",
+  "scores": {
+   "metacritic": {
+    "v": 81
+   },
+   "opencritic": {
+    "recommendPct": 82
+   },
+   "ign": {
+    "v": 8
+   },
+   "gamespot": {
+    "v": 7
+   },
+   "pcgamer": {
+    "v": 77
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Age of Empires IV (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Age_of_Empires_IV#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Age_of_Empires_IV"
+ },
+ "game-flight-simulator-2024": {
+  "scores": {
+   "metacritic": {
+    "v": 78
+   },
+   "ign": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 90
+   },
+   "eurogamer": {
+    "v": 4
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Microsoft Flight Simulator 2024 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Microsoft_Flight_Simulator_2024#Reception",
+   "accessed": "2026-12-09"
+  }
+ },
+ "game-cities-skylines-2": {
+  "engine": "Unity",
+  "scores": {
+   "metacritic": {
+    "v": 74,
+    "platform": "PC"
+   },
+   "ign": {
+    "v": 6
+   },
+   "pcgamer": {
+    "v": 77
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Cities: Skylines II (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Cities:_Skylines_II#Reception",
+   "accessed": "2026-12-09"
+  }
+ },
+ "game-euro-truck-simulator-2": {
+  "engine": "Prism3D",
+  "scores": {
+   "metacritic": {
+    "v": 79
+   },
+   "pcgamer": {
+    "v": 85
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Euro Truck Simulator 2 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Euro_Truck_Simulator_2#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Euro_Truck_Simulator_2"
+ },
+ "game-silent-hill-2": {
+  "engine": "Unreal Engine 5",
+  "scores": {
+   "metacritic": {
+    "v": 87,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 94,
+    "note": "Wikipedia lists '94%' without label; taken as % critics recommend"
+   },
+   "ign": {
+    "v": 8
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "eurogamer": {
+    "v": 5
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Silent Hill 2 (2024 video game) (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Silent_Hill_2_(2024_video_game)#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Silent_Hill_2_(2024_video_game)"
+ },
+ "game-alien-isolation": {
+  "scores": {
+   "metacritic": {
+    "v": 81,
+    "platform": "PC"
+   },
+   "ign": {
+    "v": 5.9
+   },
+   "gamespot": {
+    "v": 6
+   },
+   "pcgamer": {
+    "v": 93
+   },
+   "eurogamer": {
+    "scale": 10,
+    "note": "older Eurogamer 10-point scale",
+    "v": 8
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Alien: Isolation (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Alien:_Isolation#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Alien:_Isolation"
+ },
+ "game-valheim": {
+  "engine": "Unity",
+  "scores": {
+   "metacritic": {
+    "v": 89,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 94
+   },
+   "ign": {
+    "v": 9
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Valheim (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Valheim#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": true,
+   "crossplay": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Valheim",
+  "featuresNote": "Cross-platform play stated for the Xbox/Game Pass versions."
+ },
+ "game-subnautica": {
+  "engine": "Unity",
+  "scores": {
+   "metacritic": {
+    "v": 87,
+    "platform": "PC"
+   },
+   "ign": {
+    "v": 9.1
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 89
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Subnautica (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Subnautica#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 29.5,
+   "extras": 42.5,
+   "complete": 51.5,
+   "via": "https://www.dekudeals.com/app/264710",
+   "viaName": "Deku Deals (shows HowLongToBeat data)",
+   "note": "HowLongToBeat figures as displayed by Deku Deals"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Subnautica"
+ },
+ "game-sons-of-the-forest": {
+  "engine": "Unity",
+  "scores": {
+   "metacritic": {
+    "v": 86
+   },
+   "ign": {
+    "v": 9
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Sons of the Forest (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Sons_of_the_Forest#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Sons_of_the_Forest"
+ },
+ "game-left-4-dead-2": {
+  "engine": "Source",
+  "scores": {
+   "metacritic": {
+    "v": 89
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "eurogamer": {
+    "scale": 10,
+    "note": "older Eurogamer 10-point scale",
+    "v": 9
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Left 4 Dead 2 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Left_4_Dead_2#Reception",
+   "accessed": "2026-12-09"
+  }
+ },
+ "game-deep-rock-galactic": {
+  "engine": "Unreal Engine 4",
+  "scores": {
+   "metacritic": {
+    "v": 85,
+    "platform": "PC"
+   },
+   "ign": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 79
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Deep Rock Galactic (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Deep_Rock_Galactic#Reception",
+   "accessed": "2026-12-09"
+  }
+ },
+ "game-diablo-4": {
+  "scores": {
+   "metacritic": {
+    "v": 86,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 93
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "pcgamer": {
+    "v": 85
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Diablo IV (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Diablo_IV#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 26.5,
+   "extras": 47.5,
+   "complete": 175,
+   "via": "https://dotesports.com/?p=1170994",
+   "viaName": "Dot Esports",
+   "note": "quotes How Long To Beat (main 26.5 h, all side quests 47.5 h, completionist 175 h)"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Diablo_IV"
+ },
+ "game-doom-the-dark-ages": {
+  "engine": "id Tech 8",
+  "scores": {
+   "metacritic": {
+    "v": 85,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 95
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "pcgamer": {
+    "v": 80
+   },
+   "eurogamer": {
+    "v": 4
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Doom: The Dark Ages (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Doom:_The_Dark_Ages#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Doom:_The_Dark_Ages"
+ },
+ "game-doom-eternal": {
+  "engine": "id Tech 7",
+  "scores": {
+   "metacritic": {
+    "v": 88,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 95
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "pcgamer": {
+    "v": 94
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Doom Eternal (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Doom_Eternal#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Doom_Eternal"
+ },
+ "game-assassins-creed-shadows": {
+  "engine": "Ubisoft Anvil",
+  "scores": {
+   "metacritic": {
+    "v": 79,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 81
+   },
+   "ign": {
+    "v": 8
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "pcgamer": {
+    "v": 80
+   },
+   "eurogamer": {
+    "v": 4
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Assassin's Creed Shadows (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Shadows#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Assassin's_Creed_Shadows"
+ },
+ "game-kingdom-come-2": {
+  "engine": "CryEngine",
+  "scores": {
+   "metacritic": {
+    "v": 89,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 95
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 90
+   },
+   "eurogamer": {
+    "v": 3
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Kingdom Come: Deliverance II (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_Come:_Deliverance_II#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Kingdom_Come:_Deliverance_II"
+ },
+ "game-clair-obscur": {
+  "engine": "Unreal Engine 5",
+  "scores": {
+   "metacritic": {
+    "v": 91,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 98
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 70
+   },
+   "eurogamer": {
+    "v": 4
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Clair Obscur: Expedition 33 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Clair_Obscur:_Expedition_33#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 29,
+   "extras": 46,
+   "complete": 67.5,
+   "via": "https://www.lootbar.com/blog/en/how-long-does-it-take-to-complete-clair-obscur-expedition-33.html",
+   "viaName": "LootBar blog",
+   "note": "quotes HowLongToBeat averages (author checked HLTB after finishing); commercial blog, moderate reliability"
+  },
+  "features": {
+   "openWorld": false,
+   "storyMode": true,
+   "newGamePlus": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Clair_Obscur:_Expedition_33",
+  "featuresNote": "Wikipedia: focused, linear structure rather than open world."
+ },
+ "game-death-stranding": {
+  "engine": "Decima",
+  "scores": {
+   "metacritic": {
+    "v": 86,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 79
+   },
+   "ign": {
+    "v": 6.8
+   },
+   "gamespot": {
+    "v": 9
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Death Stranding (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Death_Stranding#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 40.5,
+   "extras": 58,
+   "complete": 112,
+   "via": "https://www.thegamer.com/how-long-to-beat-death-stranding/",
+   "viaName": "TheGamer",
+   "note": "quotes HowLongToBeat (main 40.5 h, completionist 112 h); main + extras 58 h from GameSpot citing HowLongToBeat; figures refer to Death Stranding (original), not specifically the Director's Cut",
+   "fieldVia": {
+    "extras": "https://www.gamespot.com/articles/how-long-is-death-stranding/1100-6471233/"
+   }
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Death_Stranding"
+ },
+ "game-street-fighter-6": {
+  "engine": "RE Engine",
+  "scores": {
+   "metacritic": {
+    "v": 92,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 98
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 89
+   },
+   "eurogamer": {
+    "v": 4
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Street Fighter 6 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Street_Fighter_6#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true,
+   "crossplay": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Street_Fighter_6"
+ },
+ "game-tekken-8": {
+  "engine": "Unreal Engine 5",
+  "scores": {
+   "metacritic": {
+    "v": 91,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 99,
+    "note": "Wikipedia lists '99%' without label; taken as % critics recommend"
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "pcgamer": {
+    "v": 89
+   },
+   "eurogamer": {
+    "v": 5
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Tekken 8 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Tekken_8#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "storyMode": true,
+   "crossplay": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Tekken_8"
+ },
+ "game-sea-of-thieves": {
+  "engine": "Unreal Engine 4",
+  "scores": {
+   "metacritic": {
+    "v": 67,
+    "platform": "PC"
+   },
+   "ign": {
+    "v": 8,
+    "note": "IGN re-review (2020)"
+   },
+   "gamespot": {
+    "v": 6
+   },
+   "pcgamer": {
+    "v": 72
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Sea of Thieves (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Sea_of_Thieves#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": true,
+   "crossplay": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+  "featuresNote": "Crossplay between PC and Xbox (optional since Feb 2019)."
+ },
+ "game-halo-infinite": {
+  "engine": "Slipspace",
+  "scores": {
+   "metacritic": {
+    "v": 80,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 94
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "pcgamer": {
+    "v": 78
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Halo Infinite (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Halo_Infinite#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true,
+   "crossplay": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Halo_Infinite",
+  "featuresNote": "Wikipedia describes the campaign as semi-open world; split-screen campaign co-op was cancelled."
+ },
+ "game-final-fantasy-7-rebirth": {
+  "engine": "Unreal Engine 4",
+  "scores": {
+   "metacritic": {
+    "v": 90,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 97
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "eurogamer": {
+    "v": 4
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Final Fantasy VII Rebirth (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII_Rebirth#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 35.5,
+   "via": "https://www.destructoid.com/how-long-is-ff7-rebirth-answered/",
+   "viaName": "Destructoid",
+   "note": "quotes HowLongToBeat average story time at time of posting (likely early 2024 snapshot)"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Final_Fantasy_VII_Rebirth"
+ },
+ "game-lies-of-p": {
+  "engine": "Unreal Engine 4",
+  "scores": {
+   "metacritic": {
+    "v": 83,
+    "platform": "PC"
+   },
+   "opencritic": {
+    "recommendPct": 88
+   },
+   "ign": {
+    "v": 8
+   },
+   "gamespot": {
+    "v": 8
+   },
+   "pcgamer": {
+    "v": 74
+   },
+   "eurogamer": {
+    "v": 3
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Lies of P (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Lies_of_P#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "openWorld": false,
+   "storyMode": true,
+   "newGamePlus": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Lies_of_P",
+  "featuresNote": "Developers considered but decided against an open world."
+ },
+ "game-zelda-totk": {
+  "scores": {
+   "metacritic": {
+    "v": 96,
+    "platform": "NS"
+   },
+   "opencritic": {
+    "recommendPct": 97,
+    "platform": "NS"
+   },
+   "ign": {
+    "v": 10
+   },
+   "gamespot": {
+    "v": 10
+   },
+   "eurogamer": {
+    "v": 4
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — The Legend of Zelda: Tears of the Kingdom (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 59,
+   "extras": 117,
+   "complete": 247.5,
+   "via": "https://www.dekudeals.com/items/the-legend-of-zelda-tears-of-the-kingdom",
+   "viaName": "Deku Deals (shows HowLongToBeat data)",
+   "note": "HowLongToBeat figures as displayed by Deku Deals; Pocket Tactics quoted an earlier HLTB snapshot of 60 h main"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom",
+  "info": {
+   "developer": "Nintendo EPD",
+   "publisher": "Nintendo",
+   "released": "2023-05-12",
+   "platforms": [
+    "Nintendo Switch",
+    "Nintendo Switch 2"
+   ],
+   "genres": [
+    "Action-adventure"
+   ],
+   "modes": [
+    "Single-player"
+   ]
+  },
+  "infoSource": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom",
+  "cover": {
+   "file": "game-zelda-totk.webp",
+   "wikipediaFile": "File:The Legend of Zelda Tears of the Kingdom cover.jpg",
+   "page": "https://en.wikipedia.org/wiki/File:The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg",
+   "holder": "Nintendo",
+   "license": "Non-free cover art (fair use, identification)",
+   "usage": "non-free cover art, used for identification in an educational project"
+  }
+ },
+ "game-zelda-botw": {
+  "scores": {
+   "metacritic": {
+    "v": 97,
+    "platform": "NS"
+   },
+   "opencritic": {
+    "recommendPct": 96
+   },
+   "ign": {
+    "v": 10
+   },
+   "gamespot": {
+    "v": 10
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — The Legend of Zelda: Breath of the Wild (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 50.5,
+   "extras": 98.5,
+   "complete": 193.5,
+   "via": "https://www.dekudeals.com/items/the-legend-of-zelda-breath-of-the-wild",
+   "viaName": "Deku Deals (shows How Long To Beat data)",
+   "note": "'How Long To Beat' figures as displayed by Deku Deals"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild",
+  "info": {
+   "developer": "Nintendo EPD",
+   "publisher": "Nintendo",
+   "released": "2017-03-03",
+   "platforms": [
+    "Wii U",
+    "Nintendo Switch",
+    "Nintendo Switch 2"
+   ],
+   "genres": [
+    "Action-adventure"
+   ],
+   "modes": [
+    "Single-player"
+   ]
+  },
+  "infoSource": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild",
+  "cover": {
+   "file": "game-zelda-botw.webp",
+   "wikipediaFile": "File:The Legend of Zelda Breath of the Wild.jpg",
+   "page": "https://en.wikipedia.org/wiki/File:The_Legend_of_Zelda_Breath_of_the_Wild.jpg",
+   "holder": "Nintendo",
+   "license": "Non-free cover art (fair use, identification)",
+   "usage": "non-free cover art, used for identification in an educational project",
+   "note": "North American cover art"
+  }
+ },
+ "game-mario-kart-8-deluxe": {
+  "scores": {
+   "metacritic": {
+    "v": 92,
+    "platform": "NS"
+   },
+   "opencritic": {
+    "recommendPct": 99,
+    "platform": "NS"
+   },
+   "ign": {
+    "v": 9.3,
+    "platform": "NS"
+   },
+   "gamespot": {
+    "v": 9,
+    "platform": "NS"
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Mario Kart 8 (Reception, Nintendo Switch column)",
+   "url": "https://en.wikipedia.org/wiki/Mario_Kart_8#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 6,
+   "extras": 22.5,
+   "complete": 54,
+   "via": "https://www.dekudeals.com/items/mario-kart-8-deluxe",
+   "viaName": "Deku Deals (shows How Long To Beat data)",
+   "note": "'How Long To Beat' figures as displayed by Deku Deals; another Deku Deals snapshot showed main 6.5 h. For a racing game 'main story' means finishing the cups."
+  },
+  "features": {
+   "splitScreen": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Mario_Kart_8",
+  "info": {
+   "developer": "Nintendo EPD",
+   "publisher": "Nintendo",
+   "released": "2017-04-28",
+   "platforms": [
+    "Nintendo Switch"
+   ],
+   "genres": [
+    "Kart racing"
+   ],
+   "modes": [
+    "Single-player",
+    "Multiplayer"
+   ],
+   "note": "Deluxe release date (Switch, worldwide); original Mario Kart 8 on Wii U was 2014. Additional work by Bandai Namco Studios."
+  },
+  "infoSource": "https://en.wikipedia.org/wiki/Mario_Kart_8",
+  "cover": {
+   "file": "game-mario-kart-8-deluxe.webp",
+   "wikipediaFile": "File:MarioKart8Boxart.jpg",
+   "page": "https://en.wikipedia.org/wiki/File:MarioKart8Boxart.jpg",
+   "holder": "Nintendo",
+   "license": "Non-free cover art (fair use, identification)",
+   "usage": "non-free cover art, used for identification in an educational project",
+   "note": "Wii U \"Mario Kart 8\" box art used in the Wikipedia infobox (no separate Deluxe cover on en.wikipedia); same game family but not the Switch Deluxe packaging"
+  }
+ },
+ "game-super-mario-odyssey": {
+  "scores": {
+   "metacritic": {
+    "v": 97,
+    "platform": "NS"
+   },
+   "opencritic": {
+    "recommendPct": 98
+   },
+   "ign": {
+    "v": 10
+   },
+   "gamespot": {
+    "v": 10
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Super Mario Odyssey (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 12.5,
+   "extras": 27,
+   "complete": 62,
+   "via": "https://www.dekudeals.com/items/super-mario-odyssey",
+   "viaName": "Deku Deals (shows How Long To Beat data)",
+   "note": "'How Long To Beat' figures as displayed by Deku Deals; TheGamer quotes the same 12.5 h main"
+  },
+  "features": {
+   "openWorld": true,
+   "storyMode": true,
+   "localCoop": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+  "info": {
+   "developer": "Nintendo EPD",
+   "publisher": "Nintendo",
+   "released": "2017-10-27",
+   "platforms": [
+    "Nintendo Switch"
+   ],
+   "genres": [
+    "Platform",
+    "Action-adventure"
+   ],
+   "modes": [
+    "Single-player",
+    "Multiplayer"
+   ]
+  },
+  "infoSource": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+  "cover": {
+   "file": "game-super-mario-odyssey.webp",
+   "wikipediaFile": "File:Super Mario Odyssey.jpg",
+   "page": "https://en.wikipedia.org/wiki/File:Super_Mario_Odyssey.jpg",
+   "holder": "Nintendo",
+   "license": "Non-free cover art (fair use, identification)",
+   "usage": "non-free cover art, used for identification in an educational project"
+  }
+ },
+ "game-super-mario-wonder": {
+  "scores": {
+   "metacritic": {
+    "v": 92,
+    "platform": "NS"
+   },
+   "opencritic": {
+    "recommendPct": 98,
+    "platform": "NS"
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "eurogamer": {
+    "v": 5
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Super Mario Bros. Wonder (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._Wonder#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 10,
+   "extras": 13.5,
+   "complete": 20,
+   "via": "https://www.dekudeals.com/items/super-mario-bros-wonder",
+   "viaName": "Deku Deals (shows How Long To Beat data)",
+   "note": "'How Long To Beat' figures as displayed by Deku Deals (completionist seen in one snapshot only)"
+  },
+  "features": {
+   "storyMode": true,
+   "localCoop": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Super_Mario_Bros._Wonder",
+  "info": {
+   "developer": "Nintendo EPD",
+   "publisher": "Nintendo",
+   "released": "2023-10-20",
+   "platforms": [
+    "Nintendo Switch",
+    "Nintendo Switch 2"
+   ],
+   "genres": [
+    "Platform"
+   ],
+   "modes": [
+    "Single-player",
+    "Multiplayer"
+   ]
+  },
+  "infoSource": "https://en.wikipedia.org/wiki/Super_Mario_Bros._Wonder",
+  "cover": {
+   "file": "game-super-mario-wonder.webp",
+   "wikipediaFile": "File:Mariowonder.png",
+   "page": "https://en.wikipedia.org/wiki/File:Mariowonder.png",
+   "holder": "Nintendo",
+   "license": "Non-free cover art (fair use, identification)",
+   "usage": "non-free cover art, used for identification in an educational project",
+   "note": "Infobox image is captioned \"Menu icon\" (square key art), not the retail box"
+  }
+ },
+ "game-animal-crossing-nh": {
+  "scores": {
+   "metacritic": {
+    "v": 90,
+    "platform": "NS"
+   },
+   "opencritic": {
+    "recommendPct": 99,
+    "platform": "NS"
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 9
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Animal Crossing: New Horizons (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Animal_Crossing:_New_Horizons#Reception",
+   "accessed": "2026-12-09"
+  },
+  "info": {
+   "developer": "Nintendo EPD",
+   "publisher": "Nintendo",
+   "released": "2020-03-20",
+   "platforms": [
+    "Nintendo Switch",
+    "Nintendo Switch 2"
+   ],
+   "genres": [
+    "Social simulation"
+   ],
+   "modes": [
+    "Single-player",
+    "Multiplayer"
+   ]
+  },
+  "infoSource": "https://en.wikipedia.org/wiki/Animal_Crossing:_New_Horizons",
+  "cover": {
+   "file": "game-animal-crossing-nh.webp",
+   "wikipediaFile": "File:Animal Crossing New Horizons.jpg",
+   "page": "https://en.wikipedia.org/wiki/File:Animal_Crossing_New_Horizons.jpg",
+   "holder": "Nintendo",
+   "license": "Non-free cover art (fair use, identification)",
+   "usage": "non-free cover art, used for identification in an educational project",
+   "note": "square key art"
+  }
+ },
+ "game-smash-ultimate": {
+  "scores": {
+   "metacritic": {
+    "v": 93,
+    "platform": "NS"
+   },
+   "opencritic": {
+    "recommendPct": 97
+   },
+   "ign": {
+    "v": 9.4
+   },
+   "gamespot": {
+    "v": 9
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Super Smash Bros. Ultimate (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Ultimate#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 24,
+   "extras": 42.5,
+   "complete": 76,
+   "via": "https://www.dekudeals.com/items/super-smash-bros-ultimate",
+   "viaName": "Deku Deals (shows How Long To Beat data)",
+   "note": "'How Long To Beat' figures as displayed by Deku Deals (one edition page shows 43 / 76.5 h)"
+  },
+  "info": {
+   "developer": "Bandai Namco Studios / Sora Ltd.",
+   "publisher": "Nintendo",
+   "released": "2018-12-07",
+   "platforms": [
+    "Nintendo Switch"
+   ],
+   "genres": [
+    "Fighting"
+   ],
+   "modes": [
+    "Single-player",
+    "Multiplayer"
+   ]
+  },
+  "infoSource": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Ultimate",
+  "cover": {
+   "file": "game-smash-ultimate.webp",
+   "wikipediaFile": "File:Super Smash Bros. Ultimate.jpg",
+   "page": "https://en.wikipedia.org/wiki/File:Super_Smash_Bros._Ultimate.jpg",
+   "holder": "Nintendo",
+   "license": "Non-free cover art (fair use, identification)",
+   "usage": "non-free cover art, used for identification in an educational project"
+  }
+ },
+ "game-mario-kart-world": {
+  "scores": {
+   "metacritic": {
+    "v": 86,
+    "platform": "NS2"
+   },
+   "opencritic": {
+    "recommendPct": 97
+   },
+   "ign": {
+    "v": 8
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "eurogamer": {
+    "v": 4
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Mario Kart World (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Mario_Kart_World#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 4,
+   "extras": 16.5,
+   "complete": 56,
+   "via": "https://www.dekudeals.com/items/mario-kart-world",
+   "viaName": "Deku Deals (shows HowLongToBeat data)",
+   "note": "HowLongToBeat figures as displayed by Deku Deals (another snapshot: completionist 53.5 h); 'main story' here = Grand Prix cups only"
+  },
+  "features": {
+   "openWorld": true,
+   "splitScreen": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Mario_Kart_World",
+  "featuresNote": "Split-screen per Wikipedia category; free-roam was criticised for lacking local co-op.",
+  "info": {
+   "developer": "Nintendo EPD",
+   "publisher": "Nintendo",
+   "released": "2025-06-05",
+   "platforms": [
+    "Nintendo Switch 2"
+   ],
+   "genres": [
+    "Kart racing"
+   ],
+   "modes": [
+    "Single-player",
+    "Multiplayer"
+   ]
+  },
+  "infoSource": "https://en.wikipedia.org/wiki/Mario_Kart_World",
+  "cover": {
+   "file": "game-mario-kart-world.webp",
+   "wikipediaFile": "File:Mario Kart World Cover Artwork.png",
+   "page": "https://en.wikipedia.org/wiki/File:Mario_Kart_World_Cover_Artwork.png",
+   "holder": "Nintendo",
+   "license": "Non-free cover art (fair use, identification)",
+   "usage": "non-free cover art, used for identification in an educational project"
+  }
+ },
+ "game-astro-bot": {
+  "scores": {
+   "metacritic": {
+    "v": 94,
+    "platform": "PS5"
+   },
+   "opencritic": {
+    "recommendPct": 99
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 9
+   },
+   "eurogamer": {
+    "v": 5
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Astro Bot (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Astro_Bot#Reception",
+   "accessed": "2026-12-09"
+  },
+  "playtime": {
+   "main": 11,
+   "extras": 15,
+   "complete": 18.5,
+   "via": "https://www.dekudeals.com/items/astro-bot",
+   "viaName": "Deku Deals ('How Long To Beat' section)",
+   "note": "'How Long To Beat' figures as displayed by Deku Deals"
+  },
+  "features": {
+   "openWorld": false,
+   "storyMode": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Astro_Bot",
+  "featuresNote": "Developers chose a level-based structure over an open world.",
+  "info": {
+   "developer": "Team Asobi",
+   "publisher": "Sony Interactive Entertainment",
+   "released": "2024-09-06",
+   "platforms": [
+    "PlayStation 5"
+   ],
+   "genres": [
+    "Platform",
+    "Action-adventure"
+   ],
+   "modes": [
+    "Single-player"
+   ]
+  },
+  "infoSource": "https://en.wikipedia.org/wiki/Astro_Bot",
+  "cover": {
+   "file": "game-astro-bot.webp",
+   "wikipediaFile": "File:Astro Bot cover art.jpg",
+   "page": "https://en.wikipedia.org/wiki/File:Astro_Bot_cover_art.jpg",
+   "holder": "Sony Interactive Entertainment",
+   "license": "Non-free cover art (fair use, identification)",
+   "usage": "non-free cover art, used for identification in an educational project"
+  }
+ },
+ "game-gran-turismo-7": {
+  "scores": {
+   "metacritic": {
+    "v": 82,
+    "platform": "PS4"
+   },
+   "opencritic": {
+    "recommendPct": 92
+   },
+   "ign": {
+    "v": 9
+   },
+   "gamespot": {
+    "v": 8
+   }
+  },
+  "scoresSource": {
+   "name": "Wikipedia — Gran Turismo 7 (Reception, Video game reviews table)",
+   "url": "https://en.wikipedia.org/wiki/Gran_Turismo_7#Reception",
+   "accessed": "2026-12-09"
+  },
+  "features": {
+   "splitScreen": true
+  },
+  "featuresSource": "https://en.wikipedia.org/wiki/Gran_Turismo_7",
+  "featuresNote": "Four-player local split screen added in update 1.40 (Spec II, Nov 2023).",
+  "info": {
+   "developer": "Polyphony Digital",
+   "publisher": "Sony Interactive Entertainment",
+   "released": "2022-03-04",
+   "platforms": [
+    "PlayStation 4",
+    "PlayStation 5"
+   ],
+   "genres": [
+    "Sim racing"
+   ],
+   "modes": [
+    "Single-player",
+    "Multiplayer"
+   ]
+  },
+  "infoSource": "https://en.wikipedia.org/wiki/Gran_Turismo_7",
+  "cover": {
+   "file": "game-gran-turismo-7.webp",
+   "wikipediaFile": "File:Gran Turismo 7 cover art.jpg",
+   "page": "https://en.wikipedia.org/wiki/File:Gran_Turismo_7_cover_art.jpg",
+   "holder": "Sony Interactive Entertainment",
+   "license": "Non-free cover art (fair use, identification)",
+   "usage": "non-free cover art, used for identification in an educational project",
+   "note": "digital cover art"
+  }
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "game-elden-ring": {
+  "extras": 101,
+  "complete": 132,
+  "via": "https://gamerant.com/longest-games-current-generation/",
+  "viaName": "Game Rant",
+  "note": "Main+extras (101 h) is the HLTB average as quoted by Game Rant's '10 Longest Games Of This Generation So Far, Ranked' (roughly mid-2025). Completionist (132 h) is HLTB as quoted by Sportskeeda (https://www.sportskeeda.com/esports/how-long-does-it-take-to-beat-elden-ring, older article). GamesRadar cites HLTB main story only as 'just under 60 hours', so main left empty. Figures read from search excerpts; pages could not be fetched. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-red-dead-redemption-2": {
+  "skip": "rejected by lead review: approximate wording only (around/80+/up to)"
+ },
+ "game-witcher-3": {
+  "complete": 179.5,
+  "via": "https://www.thegamer.com/the-witcher-3-how-long-finish-story-extras-completionist/",
+  "viaName": "TheGamer",
+  "note": "HLTB figures as quoted by TheGamer (base game; main 'roughly 50 h', ~55 h for GOTY edition; completionist average 179.5 h). Date not verified (read from search excerpt). Main+extras not clearly given. [Lead review: main removed — \"roughly 50\" is not an exact figure.] Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-god-of-war": {
+  "main": 20.5,
+  "extras": 33,
+  "complete": 52,
+  "via": "https://www.sportskeeda.com/esports/how-long-god-war-pc",
+  "viaName": "Sportskeeda",
+  "note": "HLTB figures as quoted by Sportskeeda (article from the 2022 PC launch period; date not verified, read from search excerpt). TheGamer gives ~53 h completionist. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-cyberpunk-2077": {
+  "extras": 63,
+  "complete": 108,
+  "via": "https://gamerant.com/longest-games-current-generation/",
+  "viaName": "Game Rant",
+  "note": "Main+extras 63 h is the HLTB average as quoted by Game Rant's longest-games-this-generation list (~mid-2025); main 26 h from a Game Rant comparison table (gamerant.com/fable-main-story-length-runtime/, labelled estimated, total range 63-109 h); completionist 108 h from an older Game Rant list. Base game. A separate Game Rant listing for the Ultimate Edition (incl. Phantom Liberty) gives 56.5/86/120 h. Read from search excerpts - moderate confidence. [Lead review: main removed — source labelled it an estimate.] Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-ghost-of-tsushima": {
+  "main": 30,
+  "extras": 55.5,
+  "complete": 75,
+  "via": "https://www.thegamer.com/playstation-5-ps5-longest-games-how-long-to-beat/",
+  "viaName": "TheGamer",
+  "note": "HLTB figures as quoted by TheGamer's 'The Longest Games On The PlayStation 5' (listed as 30+/55.5+/75+ h, Director's Cut incl. Iki Island; date not verified). GamesRadar quotes an older HLTB completionist figure of ~62 h for the base game. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-horizon-forbidden-west": {
+  "main": 28.5,
+  "extras": 61.5,
+  "complete": 88,
+  "via": "https://www.thegamer.com/playstation-5-ps5-longest-games-how-long-to-beat/",
+  "viaName": "TheGamer",
+  "note": "HLTB figures as quoted by TheGamer's 'The Longest Games On The PlayStation 5' (listed as 28.5+/61.5+/88+ h; date not verified). Sportskeeda gives similar ~29/61/89 h. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-spider-man-2": {
+  "main": 17,
+  "extras": 23.5,
+  "complete": 28.5,
+  "via": "https://gamerant.com/marvel-wolverine-spider-man-insomniac-games-how-long-to-beat/",
+  "viaName": "Game Rant",
+  "note": "HLTB figures as quoted by Game Rant's 'How Long It Takes to Beat Every Insomniac Marvel Game Ahead of Wolverine's Release' (2025; exact date not verified, read from search excerpt). Game Rant's 'The 10 Longest Spider-Man Games' gives 17/23.5/28 h; other articles give 12-15 h main as their own estimates. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-returnal": {
+  "skip": "rejected by lead review: article attribution only moderately certain"
+ },
+ "game-starfield": {
+  "extras": 74,
+  "via": "https://gamerant.com/longest-games-current-generation/",
+  "viaName": "Game Rant",
+  "note": "Main+extras 74 h is the HLTB average as quoted by Game Rant's '10 Longest Games Of This Generation So Far, Ranked' (~mid-2025; read from search excerpt). Sportskeeda quoted HLTB main story ~19 h at launch (2023) but only as an approximate launch-week figure, so main left empty; Bethesda's own estimate was 30-40 h main quest. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-last-of-us-part-1": {
+  "skip": "no-source: only ranges / unattributed figures found (main ~15 h, completionist ~22-23 h quoted by guides citing HLTB); exact HLTB-attributed values not verifiable - fill manually"
+ },
+ "game-god-of-war-ragnarok": {
+  "skip": "no-source: Sportskeeda quotes HLTB main story only as a range '21-23 hours'; no exact HLTB-attributed values found - fill manually"
+ },
+ "game-hades": {
+  "skip": "no-source: no HLTB-attributed figures found in reachable articles (only outlets' own estimates ~20 h main, 90-100 h completion) - fill manually"
+ },
+ "game-hades-2": {
+  "skip": "no-source: only pre-1.0/early-access estimates found (TheGamer cites HLTB ~21 h true ending in early access) - fill manually"
+ },
+ "game-sekiro": {
+  "skip": "rejected by lead review: table may not be HLTB"
+ },
+ "game-dark-souls-3": {
+  "main": 31.5,
+  "via": "https://www.thegamer.com/how-long-does-it-take-to-beat-dark-souls-3/",
+  "viaName": "TheGamer",
+  "note": "Main 31.5 h is HLTB 'Main Story' as quoted by TheGamer (date not verified; read from search excerpt). Completionist not filled: sources disagree (TheGamer Soulsborne table 100 h, Game Rant 96 h average, Game Rant table 127 h base game) and none clearly attributed to HLTB. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-monster-hunter-wilds": {
+  "skip": "no-source: no HLTB-attributed figures found; outlets give own estimates (15-20 h credits, 35-40 h incl. High Rank, 85-100+ h completion) - fill manually"
+ },
+ "game-hogwarts-legacy": {
+  "main": 26.5,
+  "complete": 67.5,
+  "via": "https://www.dexerto.com/hogwarts-legacy/how-long-is-hogwarts-legacy-main-story-length-completionist-run-2036045/",
+  "viaName": "Dexerto",
+  "note": "HLTB figures as quoted by Dexerto (post-launch 2023 article; exact date not verified, read from search excerpt). Main+extras not given. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-resident-evil-village": {
+  "skip": "no-source: articles citing HLTB give only ranges (main ~10-11 h, main+extras 22-23 h, completionist 30-40 h); no exact attributable values - fill manually"
+ },
+ "game-black-myth-wukong": {
+  "skip": "no-source: no HLTB-attributed figures found; outlets give own estimates (main 20-35 h, 100% 40-70+ h) - fill manually"
+ },
+ "game-ea-fc-25": {
+  "skip": "sports game with endless career/online modes; no meaningful story length"
+ },
+ "game-forza-motorsport": {
+  "skip": "racing game with open-ended career and online multiplayer; no meaningful story length"
+ },
+ "game-f1-24": {
+  "skip": "racing sim with open-ended career and online modes; no meaningful story length"
+ },
+ "game-counter-strike-2": {
+  "skip": "multiplayer-only; no story length"
+ },
+ "game-apex-legends": {
+  "skip": "multiplayer-only battle royale; no story length"
+ },
+ "game-euro-truck-simulator-2": {
+  "skip": "open-ended sandbox simulator; no story/end point"
+ },
+ "game-cities-skylines-2": {
+  "skip": "open-ended city-builder sandbox; no story/end point"
+ },
+ "game-flight-simulator-2024": {
+  "skip": "open-ended flight simulator; no story length"
+ },
+ "game-civilization-6": {
+  "skip": "replayable 4X strategy, open-ended matches; no meaningful story length"
+ },
+ "game-civilization-7": {
+  "skip": "replayable 4X strategy, open-ended matches; no meaningful story length"
+ },
+ "game-control": {
+  "main": 11,
+  "extras": 16,
+  "complete": 26,
+  "via": "https://www.thegamer.com/control-control-how-long-to-beat/",
+  "viaName": "TheGamer",
+  "note": "HLTB player-data figures as quoted by TheGamer ('How Long Does It Take To Finish Control?'; date not verified, read from search excerpt). Base game; AWE/Foundation DLC not included. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-cod-black-ops-6": {
+  "main": 8.5,
+  "complete": 22.5,
+  "via": "https://www.thegamer.com/how-long-to-beat-every-call-of-duty-game/",
+  "viaName": "TheGamer",
+  "note": "Campaign-only HLTB figures as quoted in TheGamer's 'How Long Will It Take To Finish Every Call Of Duty Game?' table (article ~late 2024; read from search excerpt). Multiplayer/Zombies not counted. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-dead-space": {
+  "skip": "no-source: articles citing HLTB give only approximate figures (main ~12 h, ~15 h with side content, 100% 20-27 h); no exact attributable values - fill manually"
+ },
+ "game-helldivers-2": {
+  "skip": "live-service co-op shooter with no campaign end point; no meaningful story length"
+ },
+ "game-it-takes-two": {
+  "skip": "no-source: articles citing HLTB give only approximate figures (main ~12-14 h, completionist ~16-17 h) with unclear attribution - fill manually"
+ },
+ "game-split-fiction": {
+  "skip": "no-source: no HLTB-attributed figures found; outlets give own estimates (main 10-14 h, 100% 14-20 h) - fill manually"
+ },
+ "game-total-war-warhammer-3": {
+  "skip": "open-ended grand-strategy sandbox campaigns; no HLTB-attributed length found and no meaningful story length"
+ },
+ "game-silent-hill-2": {
+  "main": 15,
+  "complete": 29,
+  "via": "https://www.thegamer.com/silent-hill-2-remake-worth-it/",
+  "viaName": "TheGamer",
+  "note": "HLTB figures as quoted by TheGamer's 'Is The Silent Hill 2 Remake Worth Playing?' (date not verified, read from search excerpt). TheGamer's game tag page shows 26.5 h completionist - sources disagree slightly. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-alien-isolation": {
+  "main": 18.5,
+  "complete": 31.5,
+  "via": "https://www.thegamer.com/alien-isolation-how-long-to-beat/",
+  "viaName": "TheGamer",
+  "note": "HLTB averages (1000+ player submissions) as quoted by TheGamer (date not verified, read from search excerpt). Game Rant (gamerant.com/horror-games-longest-completion-time/) quotes HLTB completionist ~33.5 h - sources disagree. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-kingdom-come-2": {
+  "main": 53,
+  "extras": 93,
+  "via": "https://gamerant.com/longest-games-current-generation/",
+  "viaName": "Game Rant",
+  "note": "HLTB averages as quoted by Game Rant's '10 Longest Games Of This Generation So Far, Ranked' (~mid-2025; read from search excerpt). Completionist not filled: only non-HLTB outlet estimates (100-150+ h) found. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-assassins-creed-shadows": {
+  "main": 31,
+  "complete": 86.5,
+  "via": "https://www.thegamer.com/assassins-creed-games-hours-needed-to-complete/",
+  "viaName": "TheGamer",
+  "note": "HLTB averages as quoted in TheGamer's 'How Many Hours It Would Take You To Complete Every Assassin's Creed Game?' table (~spring 2025; read from search excerpt). Ubisoft's creative director estimated 30-40 h main story and up to 80+ h for full completion. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-lies-of-p": {
+  "skip": "rejected by lead review: article attribution only moderately certain"
+ },
+ "game-doom-the-dark-ages": {
+  "skip": "no-source: ScreenRant cited HLTB main ~14 h but the article URL could not be identified; other figures are outlets' own estimates (12-15 h main, 20-24 h 100%) - fill manually"
+ },
+ "game-doom-eternal": {
+  "skip": "no-source: only an approximate 2020 HLTB main-story mention (~14.5 h, GamesRadar, URL not identified) and outlet estimates - fill manually"
+ },
+ "game-valheim": {
+  "complete": 145,
+  "via": "https://gamerant.com/open-world-games-officially-last-more-longer-than-100-hours/",
+  "viaName": "Game Rant",
+  "note": "Completionist 145 h is HLTB as quoted by Game Rant's '8 Open-World Games That Officially Last More Than 100 Hours' (date not verified, read from search excerpt). Main/extras not found (TheGamer's 1.0 review shows an unlabeled 'How Long To Beat: 75 Hours'). Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-halo-infinite": {
+  "skip": "no-source: no HLTB main/extras/completionist breakdown found for the campaign (ScreenRant shows an unlabeled 'How Long To Beat: 12 Hours'; outlets estimate ~10 h main, up to ~40 h complete) - fill manually"
+ },
+ "game-animal-crossing-nh": {
+  "skip": "open-ended life sim with no firm end point; no HLTB breakdown found in reachable articles (ScreenRant shows an unlabeled 100 h)"
+ },
+ "game-street-fighter-6": {
+  "main": 16.5,
+  "via": "https://www.thegamer.com/street-fighter-6-how-long-to-beat/",
+  "viaName": "TheGamer",
+  "note": "HLTB average for the World Tour single-player campaign as quoted by TheGamer (2023 article; read from search excerpt). Fighting game - online/versus play is open-ended; extras/completionist not given. Figures were read from the search-result excerpt of the cited article; the article page itself could not be opened from the build environment.",
+  "accessed": "2026-12-09"
+ },
+ "game-tekken-8": {
+  "skip": "fighting game; story mode only ~2.5-5 h by outlet estimates, no HLTB-attributed figure found; core play is open-ended versus/online"
+ },
+ "game-gran-turismo-7": {
+  "skip": "racing sim with open-ended career/online; no HLTB-attributed figure found (only outlet notes on Cafe menu books ~20-28 h)"
+ },
+ "game-sea-of-thieves": {
+  "skip": "live-service multiplayer sandbox; no meaningful story length"
+ },
+ "game-deep-rock-galactic": {
+  "skip": "co-op multiplayer mission-based game with no campaign end point; no meaningful story length"
+ },
+ "game-left-4-dead-2": {
+  "skip": "co-op multiplayer-focused campaigns; no HLTB-attributed figure found in reachable articles"
+ },
+ "game-sons-of-the-forest": {
+  "skip": "no-source: survival sandbox; only an unlabeled 'How Long To Beat: 20 Hours' on a ScreenRant tag page found - fill manually if wanted"
+ },
+ "game-age-of-empires-4": {
+  "skip": "no-source: RTS with open-ended skirmish/multiplayer; only an unlabeled ~30 h 'How Long To Beat' on TheGamer/ScreenRant tag pages found - fill manually if wanted"
+ }
+}

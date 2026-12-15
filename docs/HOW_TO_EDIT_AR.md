@@ -88,3 +88,31 @@ CHROME=<مسار المتصفح> AXE=<axe.min.js> VNU=<vnu.jar> python3 -I tests
 ```
 
 اقرأ أي سطر يبدأ بـ `FAIL`، ولا تحذف أي اختبار فاشل؛ أصلح السبب بدلًا من ذلك.
+
+## ٨) تعديل آمن واختبار النسخة
+
+افتح js/data/products-games.js وابحث عن game-elden-ring. لتعديل السعر التجريبي غيّر price إلى عدد صحيح بالريال، وافحص stock وoff. لإضافة منتج انسخ بنية سجل ضمن GZ.addProducts، واستبدل المعرّف والاسم والصورة والمواصفات والمصادر ببيانات المنتج الجديد. لا تنسخ تقييمات المنتج السابق. ضع الصورة في images/products وراجع سجل الحقوق ثم شغّل node tests/data_check.js وpython tools/reports.py وnode tools/coverage.js.
+
+عدّل شروط GZ.formFields في js/pages/shop.js مع رسائل err في js/i18n.js. مثال الرمز البريدي هو `/^\d{5}$/`. افحص قيمة من أربعة أرقام وأخرى من خمسة. حافظ على ربط label مع id. إذا اختفى منتج راجع المعرّف ومسار الصورة وحالة الأحرف وأول خطأ في Console. إذا لم تنتقل السلة بين الصفحات فثبّت نفس العنوان والمنفذ واسمح بالتخزين المحلي.
+
+لتشغيل الاختبارات من جذر نسخة المصدر يلزم Python 3.12 وPlaywright وChromium وNode وJava 21. ثبّت playwright بواسطة pip وثبّت axe-core وvnu-jar بواسطة npm في مجلد خارجي. عيّن CHROME لمسار المتصفح وAXE لمسار axe.min.js وVNU لمسار build/dist/vnu.jar. على ويندوز استخدم متغيرات البيئة في PowerShell. نفّذ الأوامر بالترتيب بعد إعداد البيئة.
+
+```
+node tests/data_check.js
+python tests/check.py
+python tests/e2e_v2.py
+python tests/catalog_sweep.py
+python tests/matrix.py
+python tests/links.py
+python tests/flows.py
+python tests/w3c_validate.py
+python tests/w3c_screens.py
+python tools/screens.py
+python tools/test_report.py
+python tools/evidence.py
+python tools/qa.py
+python tools/make_docs.py
+python tools/package.py
+```
+
+تتصل أدوات W3C بالشبكة وترسل ملفات HTML وCSS العامة فقط. راجع النتائج قبل إعادة اعتماد النصوص التفسيرية. أدوات إعادة بناء البيانات تحتاج مدخلات المصدر الأصلية خارج الأرشيف ولا تُستخدم لتشغيل الموقع.

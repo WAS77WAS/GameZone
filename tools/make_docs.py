@@ -1,315 +1,87 @@
-"""Build the submission PDFs from real test output.
-
-  docs/Final_Report.pdf   English report (structure follows Lab 8, Milestone 4)
-  docs/Proposal.pdf       one page (Milestone 1: five questions)
-  docs/Readiness_AR.pdf   Arabic readiness summary
-
-Every number is read from the files the test suites wrote:
-  docs/results.json (ported v1 suite), docs/e2e-results.json, docs/sweep-results.json,
-  docs/data-results.json, docs/w3c-results.json, docs/data-coverage.json.
-A missing file is reported as "not run" — nothing is assumed.
-
-Run from the project root:  CHROME=/path/to/chrome python3 tools/make_docs.py
-"""
-import base64, html, json, os, datetime
+"""Print public reports by default. Supply a private JSON array of three names
+(leader first) via TEAM_FILE outside the repository for the course edition.
+Run from the site root after collecting evidence. Never publish private PDFs."""
 from pathlib import Path as P
+import os,html,json
 from playwright.sync_api import sync_playwright
-
-D = P("docs")
-STUDENT_EN, STUDENT_AR, SID = "GameZone Team", "فريق المشروع", "REDACTED"
-TODAY = datetime.date.today().strftime("%d %B %Y")
-esc = html.escape
-
-
-def load(name):
-    f = D / name
-    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
-
-
-v1 = load("results.json")              # list of {test, passed}
-e2e = load("e2e-results.json")         # list of {test, passed}
-sweep = load("sweep-results.json")     # {rules:[...]}
-data = load("data-results.json")       # {total, passed, failed, summary}
-w3c = load("w3c-results.json")
-cov = load("data-coverage.json")
-
-
-def tally(lst):
-    if not lst:
-        return None
-    return len(lst), sum(1 for x in lst if x.get("passed")), sum(1 for x in lst if not x.get("passed"))
-
-
-T_V1, T_E2E = tally(v1), tally(e2e)
-T_SW = None
-if sweep:
-    rules = sweep["rules"]
-    T_SW = (len(rules), sum(r["passed"] for r in rules), sum(not r["passed"] for r in rules), sum(r["checked"] for r in rules))
-T_DATA = (data["total"], data["passed"], data["failed"]) if data else None
-
-
-def fmt(t):
-    return "not run" if not t else f"{t[1]} / {t[0]} passed" + (f", {t[2]} failed" if t[2] else "")
-
-
-def img(path, cls="shot"):
-    p = P(path)
-    if not p.exists():
-        return f'<p class="missing">[image not available: {esc(path)}]</p>'
-    mime = "image/svg+xml" if p.suffix == ".svg" else "image/jpeg" if p.suffix in (".jpg", ".jpeg") else "image/png"
-    return f'<img class="{cls}" src="data:{mime};base64,{base64.b64encode(p.read_bytes()).decode()}" alt="">'
-
-
-def v1_where(fragment):
-    """Result of the ported v1 checks whose name contains fragment (all widths/schemes)."""
-    if not v1:
-        return "not run"
-    sel = [x for x in v1 if fragment.lower() in x["test"].lower()]
-    if not sel:
-        return "no check"
-    ok = sum(x["passed"] for x in sel)
-    return f"{ok}/{len(sel)} pass"
-
-
-CSS = """
-@page { size: A4; margin: 16mm 15mm 16mm 15mm; }
-* { box-sizing: border-box; }
-body { font-family: Inter, 'Noto Sans Arabic', 'Noto Sans', sans-serif; color: #17142b; font-size: 10.3pt; line-height: 1.5; margin: 0; }
-h1 { font-size: 22pt; margin: 0 0 6pt; color: #2a1d7a; }
-h2 { font-size: 14.5pt; margin: 0 0 6pt; color: #2a1d7a; border-bottom: 2px solid #e2dcff; padding-bottom: 3pt; }
-h3 { font-size: 11.5pt; margin: 10pt 0 4pt; color: #3b2ba0; }
-p { margin: 0 0 6pt; }
-.page { page-break-after: always; }
-.page:last-child { page-break-after: auto; }
-.kicker { letter-spacing: .18em; font-size: 8pt; color: #6d5fd0; text-transform: uppercase; margin-bottom: 8pt; }
-table { border-collapse: collapse; width: 100%; margin: 4pt 0 8pt; font-size: 9pt; }
-th, td { border: 1px solid #d9d4f2; padding: 3.5pt 5pt; text-align: start; vertical-align: top; }
-th { background: #f2efff; }
-.ok { color: #116b3a; font-weight: 700; } .bad { color: #a3123a; font-weight: 700; } .na { color: #7a7590; font-style: italic; }
-.shot { width: 100%; border: 1px solid #ccc; border-radius: 4pt; }
-.shot-m { width: 100%; border: 1px solid #ccc; border-radius: 4pt; }
-.two { display: grid; grid-template-columns: 3fr 1fr; gap: 8pt; align-items: start; }
-.cover { display: flex; flex-direction: column; justify-content: center; min-height: 250mm; }
-.cover .logo { width: 70pt; margin-bottom: 14pt; }
-.idbox { margin-top: 22pt; border: 1px solid #d9d4f2; border-radius: 6pt; padding: 10pt 14pt; width: 70%; }
-.idbox div { display: flex; justify-content: space-between; border-bottom: 1px dashed #e2dcff; padding: 4pt 0; }
-.small { font-size: 8.4pt; color: #5c5778; }
-.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6pt; }
-.stat { border: 1px solid #d9d4f2; border-radius: 5pt; padding: 6pt 8pt; } .stat b { font-size: 15pt; color: #2a1d7a; display: block; }
-ul { margin: 0 0 6pt; padding-inline-start: 16pt; } li { margin-bottom: 2pt; }
-.rtl { direction: rtl; font-family: 'Noto Sans Arabic', 'Noto Naskh Arabic', sans-serif; }
-.missing { color: #a3123a; }
-"""
-
-PAGES = [
-    ("index", "Home", "index.html",
-     "The home page introduces the store with a spotlight carousel (previous/next buttons, announced to screen readers), four live statistics (products, categories, documented sources and sourced specification values), category tiles generated from the catalogue, popular comparisons and three scrollable rails: top-rated games, best demo deals and latest hardware. The header search groups suggestions by category."),
-    ("games", "Games", "games.html",
-     "The games catalogue lists every game with platform chips, a Metacritic score and the main-story length when it is known. Filters (keyword, platform, genre, brand, maximum price, in stock, on sale) and the sort order are written to the URL so a filtered view can be shared or bookmarked. Results appear in batches of 24 with a 'Show more' button; grid and list views are available."),
-    ("consoles", "Consoles", "consoles.html",
-     "Home consoles and handheld gaming PCs share one catalogue page with sub-category chips. Cards show storage, resolution target and GPU compute where those values are documented; missing values are simply not shown on the card and appear as 'Not available' on the product page."),
-    ("accessories", "Hardware & Accessories", "accessories.html",
-     "All PC parts and accessories: graphics cards, processors, motherboards, memory, storage, power supplies, coolers, cases, monitors, controllers, headsets, mice, keyboards, microphones, wheels and chairs. Category chips (wrapping on wide screens) and spec-range filters specific to the selected category help visitors narrow long lists; results are paginated in batches of 24."),
-    ("deals", "Deals", "deals.html",
-     "Demo offers sorted by discount, with a 24-hour countdown that starts on the first visit and is stored locally. Discounts are demo values; the page says so above the list."),
-    ("product", "Product details", "product.html?id=…",
-     "Each product page shows a real photo with its credit and licence, key facts, the demo price and stock, a data-coverage meter, measured benchmarks (one test suite per chart, with test conditions) or an explicit note when no benchmark exists, review scores on their original scales and playtime for games, and grouped specification tables where every value carries its data type and source."),
-    ("compare", "Compare", "compare.html?ids=a,b,c",
-     "Two or three products of the same category are compared side by side: key differences, measured performance from shared test suites only, a sectioned specification table with 'differences only' and collapse controls, price and value, and a weighted recommendation whose weights the visitor can change. Missing values are never treated as zero; criteria that a product lacks are skipped and listed."),
-    ("cart", "Cart & wishlist", "cart.html",
-     "The cart and wishlist share one page with tabs. Quantities are limited by demo stock, the ZONE10 coupon takes 10% off, and all money is calculated in whole halalas to avoid rounding errors. On phones the cart table turns into stacked rows."),
-    ("checkout", "Checkout", "checkout.html",
-     "A practice order form with labelled fields, inline error messages beside each field, focus moved to the first error, a Saudi mobile number pattern, and a demo payment choice. Only the order reference, date, item count and total are stored locally; no personal or payment data is kept."),
-    ("contact", "About & contact", "contact.html",
-     "Project information, the data and image policy, a frequently-asked-questions list built with details/summary, and a contact form that rejects empty fields, invalid e-mail addresses and markup in the message. Nothing is sent anywhere."),
-]
-
-
-def page(content, cls=""):
-    return f'<section class="page {cls}">{content}</section>'
-
-
-def build_report():
-    out = []
-    out.append(page(f"""<div class="cover">{img('images/logo.svg', 'logo')}
-      <div class="kicker">CS3810 · Web Development · Lab 8 · First semester 2026/27</div>
-      <h1>GameZone — Final report</h1><p style="font-size:13pt">A ten-page game and hardware store with sourced data and fair product comparison</p>
-      <div class="idbox"><div><span>Student</span><b>{STUDENT_EN}</b></div><div><span>Student ID</span><b>{SID}</b></div>
-      <div><span>Submission</span><b>Individual — subject to instructor approval</b></div><div><span>Version</span><b>v2.0 RC1 · {TODAY}</b></div></div>
-      <p class="small" style="margin-top:18pt">All prices, stock, offers and orders are demo values. No payment, account or delivery exists.</p></div>"""))
-
-    stats = ""
-    if cov:
-        s = cov["summary"]
-        stats = f"""<div class="grid3"><div class="stat"><b>{s['products']}</b>real products</div><div class="stat"><b>{len(cov['perCat'])}</b>categories</div>
-        <div class="stat"><b>{s['avgCoverage']}%</b>average data coverage</div><div class="stat"><b>{s['values']:,}</b>specification values</div>
-        <div class="stat"><b>{s['tracedPct']}%</b>values linked to a named source</div><div class="stat"><b>10</b>linked pages</div></div>"""
-    out.append(page(f"""<h2>1. Introduction and scope</h2>
-      <p>A player choosing between two graphics cards or two games needs to know what the price difference actually buys. GameZone puts comparable, sourced values in the same row, says plainly when a value is missing, and only compares benchmark results that were measured under the same conditions.</p>
-      <h3>Audience</h3><p>Arabic- and English-speaking players in Saudi Arabia, on phones and desktops. The whole interface is available in Arabic (right-to-left) and English.</p>
-      <h3>Technology</h3><p>HTML5, CSS3 (custom properties, Flexbox, Grid, media queries), Vanilla JavaScript and LocalStorage, with inline SVG icons. No framework, build step, server or API key. The site runs from <code>file://</code> and from a local web server.</p>
-      {stats}
-      <h3>Contents</h3><table><tr><th>Section</th><th>Pages</th></tr>
-      <tr><td>2. Final site map</td><td>3</td></tr><tr><td>3. The ten pages (description and screenshot)</td><td>4–13</td></tr>
-      <tr><td>4. Feature list — HTML, CSS, JavaScript and where each is used</td><td>14</td></tr><tr><td>5. Accessibility — done and not done</td><td>15</td></tr>
-      <tr><td>6. Input validation</td><td>16</td></tr><tr><td>7. Test table (course checklist)</td><td>17</td></tr>
-      <tr><td>8. Validation evidence (W3C)</td><td>18</td></tr><tr><td>9. Data quality, sources and comparison rules</td><td>19</td></tr>
-      <tr><td>10. Work division, AI assistance, conclusion and references</td><td>20</td></tr></table>"""))
-
-    out.append(page(f"""<h2>2. Final site map</h2>{img('docs/Sitemap.svg')}
-      <p>Every page has the same header (logo, mega menu of all categories, main navigation, grouped search, language, theme, wishlist and cart) and the same footer, which links all ten pages and shows the student's name, ID and the current date and time. Product IDs travel in the query string (<code>product.html?id=…</code>, <code>compare.html?ids=a,b</code>), so any view can be bookmarked or shared.</p>"""))
-
-    for key, title, url, text in PAGES:
-        mob = f"docs/screenshots/mobile-{key}.jpg"
-        out.append(page(f"""<h2>3.{PAGES.index((key, title, url, text)) + 1} {esc(title)} <span class="small">({esc(url)})</span></h2><p>{esc(text)}</p>
-          <div class="two"><div>{img(f'docs/screenshots/{key}.jpg')}</div><div>{img(mob, 'shot-m') if P(mob).exists() else ''}</div></div>
-          <p class="small">Captured automatically by the test suite in Chromium (desktop 1440 px wide{', phone 390 px' if P(mob).exists() else ''}).</p>"""))
-
-    out.append(page("""<h2>4. Feature list</h2>
-      <table><tr><th>Technique</th><th>Where it is used</th></tr>
-      <tr><td><b>Semantic HTML</b>: header, nav, main, aside, section, article, footer, h1→h2→h3</td><td>All pages; each page has one h1 and no skipped heading level</td></tr>
-      <tr><td><b>Tables</b> with caption, thead, th scope</td><td>Specification tables (product), comparison table (compare), cart, project info (contact)</td></tr>
-      <tr><td><b>Forms</b>: label, fieldset/legend, input, select, textarea, output, meter</td><td>Filters (catalogue), checkout, contact, coupon (cart), recommendation weights (compare), coverage meter (product)</td></tr>
-      <tr><td><b>details / summary</b>, figure / figcaption, dl, time, bdi</td><td>Spec sections and FAQ, image credits and benchmark charts, key facts, footer clock, right-to-left number isolation</td></tr>
-      <tr><td><b>Inline SVG</b></td><td>Icon set, benchmark and score bars, logo</td></tr>
-      <tr><td><b>CSS custom properties</b> and two themes</td><td>css/base.css (light/dark tokens, contrast-checked)</td></tr>
-      <tr><td><b>Grid</b> and <b>Flexbox</b></td><td>Catalogue grid, product layout, compare tables, footer, header rows, home rails (grid with horizontal scroll-snap)</td></tr>
-      <tr><td><b>Media queries</b></td><td>Breakpoints at 480, 600, 700, 900, 1240 px; stacked cart and spec tables on phones; reduced motion</td></tr>
-      <tr><td><b>Logical properties</b> (inset-inline, padding-inline, text-align:start)</td><td>Right-to-left Arabic layout without a second stylesheet</td></tr>
-      <tr><td><b>Event delegation</b>: one click/change/input/submit/keydown listener</td><td>js/app.js routes every <code>data-act</code> button; no inline handlers anywhere</td></tr>
-      <tr><td><b>DOM rendering</b> from data</td><td>js/ui.js (cards, header, footer), js/pages/*.js (one module per page)</td></tr>
-      <tr><td><b>LocalStorage</b> with safe JSON parsing</td><td>Cart, wishlist, compare list, saved comparisons, theme, language, deals clock, order history</td></tr>
-      <tr><td><b>Comparison engine</b> and weighted recommendation</td><td>js/compare-engine.js, js/recommend.js (min–max scoring, missing criteria skipped)</td></tr>
-      <tr><td><b>Internationalisation</b></td><td>js/i18n.js: one dictionary, Arabic/English, dir switch, localized numbers and dates</td></tr>
-      <tr><td><b>Integer money</b></td><td>All totals in halalas (js/core.js priceOf, js/pages/shop.js totals)</td></tr></table>"""))
-
-    out.append(page("""<h2>5. Accessibility</h2><h3>Done</h3><ul>
-      <li>Skip link, landmarks, one h1 per page, ordered headings, a visible focus ring on every control.</li>
-      <li>Every image has alt text in both languages; decorative images use empty alt; card images are hidden from the tab order because the title link goes to the same place.</li>
-      <li>Every field has a label; errors are written next to the field, linked with aria-describedby, and focus moves to the first error. No alert() is used.</li>
-      <li>The search is an ARIA combobox (arrow keys, Enter, Escape); the mega menu and the mobile drawer close with Escape and return focus.</li>
-      <li>"Show more" moves focus to the first newly shown product; live regions announce result counts and cart changes.</li>
-      <li>Colour contrast is checked automatically with axe-core in both themes; prefers-reduced-motion stops animation.</li>
-      <li>Right-to-left Arabic layout with isolated numbers and units (16 GB, 94/100).</li></ul>
-      <h3>Not done or not verified</h3><ul>
-      <li>No test with a real screen reader (NVDA, VoiceOver) or a real phone was carried out; mobile widths are emulated in Chromium.</li>
-      <li>Firefox and Safari were not tested.</li>
-      <li>Brand and model names stay in Latin script in Arabic mode.</li></ul>"""))
-
-    out.append(page("""<h2>6. Input validation</h2><table><tr><th>Where</th><th>Field</th><th>What is rejected</th></tr>
-      <tr><td rowspan="7">Checkout</td><td>Full name</td><td>Empty; digits or symbols; fewer than two words; over 80 characters</td></tr>
-      <tr><td>E-mail</td><td>Empty; not name@domain.tld; ".." anywhere; over 120 characters</td></tr><tr><td>Saudi mobile</td><td>Anything other than 05 or +9665 followed by 8 digits (spaces and dashes ignored)</td></tr>
-      <tr><td>City, address</td><td>City: not letters or under 2 letters. Address: under 8 or over 160 characters, or no letters</td></tr><tr><td>Postal code</td><td>Anything other than exactly 5 digits</td></tr>
-      <tr><td>Shipping, payment</td><td>A value that is not one of the listed options; payment not chosen</td></tr><tr><td>Empty cart</td><td>The order form is not shown at all</td></tr>
-      <tr><td rowspan="2">Contact</td><td>Name, e-mail, subject</td><td>Same name and e-mail rules; subject under 3 or over 120 characters</td></tr>
-      <tr><td>Message</td><td>Under 10 or over 1000 characters</td></tr>
-      <tr><td>All form fields</td><td>Every field</td><td>Any "&lt;" or "&gt;" character (markup) is refused with its own message</td></tr>
-      <tr><td>Cart</td><td>Quantity, coupon</td><td>Quantity outside 1…stock; unknown coupon codes</td></tr>
-      <tr><td>URL parameters</td><td>id, ids, q, filters</td><td>Unknown IDs are ignored; all text is escaped before display (XSS tests on 5 URLs)</td></tr>
-      <tr><td>LocalStorage</td><td>every key</td><td>Corrupted JSON is replaced by an empty value (tested for 13 keys)</td></tr></table>
-      <p>Errors are shown as text beside the field and the first invalid field receives focus.</p>"""))
-
-    rows = [
-        ("Links", "Every internal link on every page is opened by the test suite", v1_where(" → ")),
-        ("Images", "Every image loads and is not the fallback; full catalogue sweep", v1_where("images")),
-        ("HTML validity", "Nu HTML Checker locally and the official W3C service", "W3C: " + (f"{sum(len(v['errors']) for v in w3c['html'].values())} errors in {len(w3c['html'])} pages" if w3c else "not run")),
-        ("CSS validity", "Official W3C CSS Validator (CSS level 3 + SVG)", "W3C: " + (f"{sum(len(v['errors']) for v in w3c['css'].values())} errors in {len(w3c['css'])} files" if w3c else "not run")),
-        ("Responsiveness", "No sideways scrolling at 320, 375, 390, 768, 1024, 1440, 1920 px", v1_where("viewport")),
-        ("Semantics", "Landmarks, single h1, heading order (axe-core + own checks)", v1_where("heading")),
-        ("alt", "Every img has alt; product alt text in both languages", v1_where("alt")),
-        ("label", "Every form field has a label (axe-core)", v1_where("labels")),
-        ("Keyboard", "Tab order, skip link, Escape closes menus, combobox keys", v1_where("keyboard")),
-        ("Contrast", "axe-core colour-contrast rule, both themes", v1_where("axe")),
-        ("JavaScript", "Every interaction: filters, cart, coupon, compare, checkout", fmt(T_E2E)),
-        ("Validation", "Empty and invalid values are refused", v1_where("reject")),
-        ("Console", "No console errors on any page or product", v1_where("console")),
-    ]
-    trs = "".join(f"<tr><td><b>{a}</b></td><td>{b}</td><td>{c}</td></tr>" for a, b, c in rows)
-    out.append(page(f"""<h2>7. Test table</h2><p>Results below are copied from the files the test scripts wrote; "pass" counts include every width and both <code>file://</code> and <code>http://</code>.</p>
-      <table><tr><th>Check</th><th>How it was verified</th><th>Result</th></tr>{trs}</table>
-      <h3>Test suites</h3><table><tr><th>Suite</th><th>What it covers</th><th>Result</th></tr>
-      <tr><td>tests/check.py</td><td>The original v1 suite (425 checks), ported to v2; its loops now run over every page, width and category</td><td>{fmt(T_V1)}</td></tr>
-      <tr><td>tests/e2e_v2.py</td><td>v2 features, Arabic RTL, XSS, corrupted storage, offline file://, products with and without benchmarks</td><td>{fmt(T_E2E)}</td></tr>
-      <tr><td>tests/catalog_sweep.py</td><td>Every product page (desktop and phone) and every neighbouring comparison, for every goal</td><td>{'not run' if not T_SW else f'{T_SW[1]} / {T_SW[0]} rules passed ({T_SW[3]:,} individual checks)'}</td></tr>
-      <tr><td>tests/data_check.js</td><td>Data rules, sources, image records, translations, engine and money unit tests</td><td>{fmt(T_DATA)}</td></tr>
-      <tr><td>tests/w3c_validate.py</td><td>Official W3C HTML and CSS validators</td><td>{'not run' if not w3c else ('all valid' if all(not v['errors'] for v in w3c['html'].values()) and all(v['valid'] for v in w3c['css'].values()) else 'issues found')}</td></tr></table>
-      <p class="small">Not tested: real phones, Firefox/Safari, screen readers. See docs/KNOWN_LIMITATIONS.md.</p>"""))
-
-    out.append(page(f"""<h2>8. Validation evidence</h2><p>Official W3C result pages ({w3c['date'] if w3c else 'not run'}). The copies sent had the student's name and ID replaced by placeholder text; the markup was otherwise unchanged.</p>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8pt">{img('docs/screenshots/w3c-html-index.jpg')}{img('docs/screenshots/w3c-css.jpg')}{img('docs/screenshots/w3c-html-product.jpg')}{img('docs/screenshots/w3c-html-compare.jpg')}</div>"""))
-
-    catrows = ""
-    if cov:
-        catrows = "".join(f"<tr><td>{esc(c['name'])}</td><td>{c['products']}</td><td>{c['avg']}%</td><td>{'' if c['benchmarked'] is None else str(c['benchmarked']) + '/' + str(c['products'])}</td></tr>" for c in cov["perCat"])
-        srcrows = "".join(f"<tr><td>{esc(r['type'])}</td><td>{r['products']}</td><td>{r['values']}</td></tr>" for r in cov["sourceTypes"])
-        imgrows = "".join(f"<tr><td>{esc(k)}</td><td>{v}</td></tr>" for k, v in sorted(cov["imageSources"].items(), key=lambda x: -x[1]))
-    out.append(page(f"""<h2>9. Data quality, sources and comparison rules</h2>
-      <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:10pt"><div><h3>Coverage per category</h3><table><tr><th>Category</th><th>Products</th><th>Coverage</th><th>Benchmarked</th></tr>{catrows}</table></div>
-      <div><h3>Values per source type</h3><table><tr><th>Type</th><th>Products</th><th>Values</th></tr>{srcrows if cov else ''}</table>
-      <h3>Image sources</h3><table><tr><th>Source</th><th>Images</th></tr>{imgrows if cov else ''}</table></div></div>
-      <ul><li>Products and photos are real; no AI-generated image is used. Every image has a record in docs/IMAGE_LOG.csv (source, owner, licence, verification).</li>
-      <li>Products whose permitted image was not found are kept in docs/PENDING_ASSETS.md with the reason and are not shown.</li>
-      <li>Benchmarks are compared only inside one suite (same source and test system). Missing values are never zero.</li>
-      <li>Full per-field and per-source figures: docs/DATA_COVERAGE.md; audit: docs/DATA_QUALITY_AUDIT.md.</li></ul>"""))
-
-    out.append(page(f"""<h2>10. Work division, AI assistance and conclusion</h2>
-      <h3>Work division</h3><p>Individual submission by <b>{STUDENT_EN} ({SID})</b>, who is responsible for all ten pages, the shared CSS and JavaScript and the submission. Individual work is subject to the instructor's approval.</p>
-      <h3>AI assistance (disclosure)</h3><p>AI coding assistants were used to help build, test and document the project, and to research product data from cited sources. The student reviewed the work and is responsible for explaining it. Details are in docs/AI_TEAM.md.</p>
-      <h3>Conclusion</h3><p>GameZone meets the three course criteria: it works without console errors, it can be used with the keyboard and in two languages, and it refuses unintended input. The test results above come from real runs; the limitations that remain are listed in docs/KNOWN_LIMITATIONS.md.</p>
-      <h3>References</h3><ul class="small"><li>Course: CS3810 Lab 8 project description (W. Alnahari, 2026).</li><li>WebAIM HTML Semantics and Accessibility cheat sheet; MDN Form validation; W3C Nu HTML Checker and CSS Validator.</li>
-      <li>Product data: manufacturers' specification pages and manuals, Wikipedia, Steam store pages, Tom's Hardware GPU and CPU hierarchies (Nov 2026), review sites — full list in docs/Sources.csv.</li>
-      <li>Images: Wikimedia Commons contributors, Steam store artwork, Wikipedia non-free covers, ASUS/ROG and LG Electronics official media — see docs/IMAGE_LOG.csv.</li></ul>"""))
-    return "".join(out)
-
-
-def build_proposal():
-    return page(f"""<div class="kicker">CS3810 · Web Development · Lab 8 · Milestone 1</div><h1>GameZone — Project proposal</h1>
-      <table><tr><th style="width:28%">1. Site name (header)</th><td><b>GameZone</b></td></tr>
-      <tr><th>2. Audience and purpose</th><td>GameZone is for Arabic- and English-speaking players in Saudi Arabia who want to choose a game, console or PC part. It shows real products with sourced specifications and fair side-by-side comparisons, and lets visitors practise a full shopping flow with demo prices in SAR.</td></tr>
-      <tr><th>3. The ten pages</th><td>{img('docs/Sitemap.svg')}</td></tr>
-      <tr><th>4. Team</th><td>Individual submission (subject to instructor approval): {STUDENT_EN} — {SID}</td></tr>
-      <tr><th>5. Leader</th><td>{STUDENT_EN} — contact and submission</td></tr></table>""")
-
-
-def build_ar():
-    def n(t):
-        return "لم يُشغَّل" if not t else f"{t[1]} من {t[0]} ناجح" + (f"، {t[2]} فاشل" if t[2] else "")
-    s = cov["summary"] if cov else {}
-    w = ("كل الصفحات والملفات صالحة (0 أخطاء)" if w3c and all(not v["errors"] for v in w3c["html"].values()) and all(v["valid"] for v in w3c["css"].values()) else "لم يكتمل") if w3c else "لم يُشغَّل"
-    return page(f"""<div class="rtl"><div class="kicker">CS3810 · تطوير الويب · المشروع</div><h1>ملخص جاهزية GameZone v2.0</h1>
-      <p>الطالب: <b>{STUDENT_AR}</b> — الرقم الجامعي: <b>{SID}</b> · {TODAY}</p>
-      <h2>ما تم تنفيذه</h2><ul><li>عشر صفحات مترابطة بالعربية والإنجليزية، وتصميم متجاوب، ووضع فاتح وداكن.</li>
-      <li>{s.get('products', '؟')} منتجًا حقيقيًا بصور حقيقية موثقة المصدر والترخيص، في {len(cov['perCat']) if cov else '؟'} تصنيفًا، ومتوسط تغطية البيانات {s.get('avgCoverage', '؟')}%.</li>
-      <li>مقارنة عادلة: الأداء يُقارن داخل مجموعة اختبار واحدة فقط، والقيمة الناقصة لا تُحسب صفرًا، وتوصية موزونة قابلة للتعديل.</li>
-      <li>سلة ومفضلة وكوبون ZONE10 وحساب بالهللات، ونموذج دفع ونموذج تواصل مع تحقق من المدخلات.</li></ul>
-      <h2>نتائج الاختبارات الفعلية</h2><table><tr><th>الحزمة</th><th>النتيجة</th></tr>
-      <tr><td>الاختبارات الأصلية بعد نقلها (check.py)</td><td>{n(T_V1)}</td></tr><tr><td>اختبارات الإصدار الثاني (e2e_v2.py)</td><td>{n(T_E2E)}</td></tr>
-      <tr><td>مسح كامل الكتالوج (catalog_sweep.py)</td><td>{'لم يُشغَّل' if not T_SW else f'{T_SW[1]} من {T_SW[0]} قاعدة ناجحة ({T_SW[3]:,} فحصًا)'}</td></tr>
-      <tr><td>اختبارات البيانات (data_check.js)</td><td>{n(T_DATA)}</td></tr><tr><td>مدقق W3C الرسمي (HTML وCSS)</td><td>{w}</td></tr></table>
-      <h2>الحدود</h2><ul><li>لم يُختبر هاتف حقيقي ولا قارئ شاشة ولا متصفحا Firefox وSafari.</li><li>الأسعار والمخزون والعروض قيم تجريبية.</li>
-      <li>بعض الحقول غير متوفرة لبعض المنتجات وتظهر "غير متوفر"، والمنتجات بلا صورة مسموحة مدرجة في قائمة الانتظار.</li></ul>
-      <h2>قبل التسليم</h2><p>راجع البيانات في الملفات، وتأكد من موافقة الدكتور على العمل الفردي، وتدرّب على شرح الكود باستخدام دليل المناقشة.</p></div>""")
-
-
-def render(body, out):
-    doc = f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body>{body}</body></html>"
-    tmp = P("docs/.tmp-" + out.replace(".pdf", ".html"))
-    tmp.write_text(doc, encoding="utf-8")
-    with sync_playwright() as w:
-        b = w.chromium.launch(executable_path=os.getenv("CHROME"))
-        p = b.new_page()
-        p.goto(tmp.resolve().as_uri())
-        p.wait_for_timeout(300)
-        p.pdf(path=str(D / out), format="A4", print_background=True, display_header_footer=True,
-              header_template="<span></span>",
-              footer_template=f"<div style='font-size:7pt;width:100%;text-align:center;color:#888'>GameZone · CS3810 · {STUDENT_EN} ({SID}) · <span class='pageNumber'></span>/<span class='totalPages'></span></div>",
-              margin=dict(top="14mm", bottom="16mm", left="14mm", right="14mm"))
-        b.close()
-    tmp.unlink()
-    print("wrote", D / out)
-
-
-if __name__ == "__main__":
-    render(build_report(), "Final_Report.pdf")
-    render(build_proposal(), "Proposal.pdf")
-    render(build_ar(), "Readiness_AR.pdf")
+from test_report import D,head,rows,stats,total,notes,pages,per,warnings,under
+private=os.getenv('TEAM_FILE')
+names=json.loads(P(private).read_text()) if private else ['Team lead','Member 2','Member 3']
+names=[html.escape(x) for x in names]
+roles=['Home · Product · Compare','Games · Consoles · Accessories · Deals','Cart · Checkout · Contact']
+tasks=['Shared navigation, RTL and comparison logic','Responsive grids, filters, sorting and offer timing','Form layout, keyboard focus and cart arithmetic']
+titles=['Home','Games','Consoles','Hardware and accessories','Deals','Product details','Comparison','Cart and wishlist','Checkout','About and contact']
+descs=[
+'Home highlights selected products in a carousel. A search term opens matching groups and leads to a specific product.',
+'Players can narrow the game catalogue by genre and platform. Sorting, list view and more results help them explore the remaining titles.',
+'The console catalogue covers home systems and handheld devices. Selecting a model opens its specifications and links to related alternatives.',
+'This catalogue combines PC components, displays and accessories. The available technical filters change with the selected category.',
+'A countdown shows how long the demo offers last. The catalogue includes discounted items while the offer is active and explains an empty result.',
+'A product ID opens the photo, specifications, price and source notes. Where measured data exists, the page includes test conditions. An unknown ID opens a recovery link.',
+'Visitors compare up to three items, hide identical values and adjust recommendation weights. Mixed categories show shared facts. A missing value cannot win a comparison.',
+'The cart checks quantities against stock and recalculates totals. A separate wishlist allows visitors to save an item without buying it.',
+'Checkout collects sample delivery details and a simulated payment choice. A valid submission creates a local order summary and clears the cart.',
+'This page explains the project and its data policy. Visitors can open FAQs and check a sample message locally without sending email.']
+css="""@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;color:#192340;font:15px/1.49 Arial,sans-serif}section{padding:44px 50px 57px;height:296.8mm;position:relative;break-after:page}section:last-child{break-after:auto}header,footer{display:flex;justify-content:space-between;direction:ltr;color:#5846ab;font:bold 12px Arial;letter-spacing:1px}header{border-top:5px solid #7255db;padding-top:13px;margin-bottom:24px}footer{position:absolute;bottom:25px;left:50px;right:50px;border-top:1px solid #ccc;padding-top:10px}h1{font-size:32px;line-height:1.2;margin:12px 0 18px;letter-spacing:-.6px}h2{font-size:20px;color:#493694;margin:19px 0 5px}p{margin:4px 0 13px}table{border-collapse:collapse;width:100%;font-size:13.5px;margin:14px 0}td,th{padding:8px;text-align:start;vertical-align:top;border-bottom:1px solid #d8d8ed}th{background:#24214c;color:white}tr:nth-child(even),.panel{background:#f2f2ff}.panel{border-inline-start:4px solid #795dd7;padding:15px;margin:16px 0}b{color:#41318d}code,pre{direction:ltr;display:block;text-align:left;white-space:pre-wrap;background:#201d40;color:white;padding:14px;line-height:1.6;font-size:14px}.map{text-align:center;margin:20px 0}.map b,.node{display:inline-block;padding:8px 20px;border-radius:6px;background:#26244e;color:white}.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.cols div{background:#f0efff;border-radius:6px;padding:10px;font-size:14px}.cols span{display:block;border-top:1px solid #ccc;padding:7px 0}.cols strong{display:block;margin:0 0 6px;color:#54429a}svg{display:block;width:100%;height:33px}.cover{background:#171537;color:white}.cover h1{font-size:89px;margin:70px 0 0}.cover header,.cover footer,.cover b,.cover h2{color:#cbc0ff}.cover h2{font-size:25px}.cover td{background:#262452;border-color:#534b80;color:white}.cover table{font-size:15px;margin-top:60px}.cover p{font-size:17px}.media{display:flex;gap:15px;align-items:flex-start}.media img{width:68%;max-height:362px;object-fit:contain;object-position:top}.media img+img{width:30%;height:335px}.caption{font-size:13px;margin:6px 0 16px}.proof{width:100%;height:342px;object-fit:contain;object-position:left top}.small{font-size:13px}.ar{font:15px/1.7 'Noto Sans Arabic',Arial;direction:rtl}.ar h1{font-size:28px;letter-spacing:0;line-height:1.6}.ar h2{font-size:17px;margin:11px 0 1px}.ar p{margin:0 0 9px}.qa{margin:12px 0;padding-bottom:7px;border-bottom:1px solid #dcdcf0}.qa b{display:block}.ar [dir=ltr]{font-family:Arial}.compact td{padding:6px}"""
+def tab(h,rs):
+ return '<table><tr>'+''.join('<th>'+x+'</th>' for x in h)+'</tr>'+''.join('<tr>'+''.join('<td>'+str(x)+'</td>' for x in r)+'</tr>' for r in rs)+'</table>'
+def page(title,body,cls=''):
+ return f'<section class="{cls}"><header><span>GAMEZONE &nbsp; / &nbsp; CS3810</span><span>LAB 08 &nbsp; • &nbsp; 2026/27</span></header><h1>{title}</h1>{body}<footer><span>WEB DEVELOPMENT &nbsp; / &nbsp; SECTION 2 &nbsp; • &nbsp; GROUP 3</span><span>@@</span></footer></section>'
+def export(name,parts):
+ body=''.join(s.replace('@@',f'{i:02}   /   {len(parts):02}') for i,s in enumerate(parts,1))
+ p.goto(D.resolve().as_uri()+'/')
+ p.set_content('<!doctype html><meta charset="utf-8"><style>'+css+'</style>'+body)
+ p.evaluate('()=>document.fonts.ready')
+ bad=p.evaluate("""()=>[...document.querySelectorAll('section')].map((x,i)=>[i+1,Math.round(x.querySelector('footer').getBoundingClientRect().top-x.querySelector('footer').previousElementSibling.getBoundingClientRect().bottom)]).filter(r=>r[1]<4)""")
+ assert p.evaluate('[...document.images].every(i=>i.naturalWidth>0)')
+ print(name,len(parts),'spacing',bad,flush=True)
+ p.pdf(path=str(D/(name+'.pdf')),print_background=True,prefer_css_page_size=True)
+def img(path):return '<img class="proof" src="screenshots/'+path+'">'
+def panel(s):return '<div class="panel">'+s+'</div>'
+site='<div class="map"><b>Home</b><svg viewBox="0 0 690 33"><path d="M345 0V33M115 33V16H575V33" stroke="#6c54c9" stroke-width="2" fill="none"/></svg><div class="cols">'+''.join('<div><strong>'+g+'</strong>'+''.join('<span>'+titles[i]+'</span>' for i in ids)+'</div>' for g,ids in [('Browse',[1,2,3,4]),('Evaluate',[5,6]),('Order and help',[7,8,9])])+'</div></div>'
+site+='<p>Every footer links all ten pages. Product cards open details. A comparison can lead back to a product or into the cart. The cart leads to checkout.</p>'
+purpose='GameZone serves Arabic and English speakers looking for games, consoles and PC hardware. It helps them compare specifications and practise a purchase without making a payment.'
+team=tab(['Member','Responsibility'],[[f'<span dir="auto">{n}</span>','Leader, communication and submission' if not i else 'Team member'] for i,n in enumerate(names)])
+if not private:team+='<p>Public edition. Full names appear in the private course copy.</p>'
+with sync_playwright() as pw:
+ b=pw.chromium.launch(executable_path=os.getenv('CHROME'))
+ p=b.new_page()
+ export('Proposal',[page('GameZone', '<h2>CS3810 · Web Development · Project proposal</h2><h2>Target audience and purpose</h2><p>'+purpose+'</p><h2>Site map</h2>'+site+'<h2>Section 2 · Group 3</h2>'+team)])
+ export('Site_Map',[page('Final site map',site+'<h2>Two routes through the shop</h2>'+panel('Games → Product details → Cart → Checkout')+panel('Hardware and accessories → Comparison → Product details')+'<h2>Direct access</h2><pre>product.html?id=game-elden-ring\ncompare.html?ids=gpu-rx-9070-xt,gpu-rtx-5070-ti</pre>')])
+ tests=[page('7  Testing and evidence',panel(f'{total:,} final checks passed • 0 failed in the recorded runs.')+tab(['File or service','Run','Passed','Failed'],stats)+'<p>'+notes+'</p><h2>Test environment</h2><p>Chromium 158, Playwright Python, axe-core 4.14.1 and local Nu 26.12.12. Tests used local HTTP and offline file URLs. The viewport range was 320, 375, 390, 768, 1024, 1440 and 1920 pixels.</p><p>Tests include negative and empty values, repeated submission, corrupt JSON, blocked storage and markup in text or URL fields. The test scripts and evidence files use the same page names.</p>')]
+ for i in range(0,len(rows),4):
+  block=''
+  for r in rows[i:i+4]:
+   block+=f'<h2>{r[0]} &nbsp; · &nbsp; {r[5]}</h2><p><b>How to verify</b> &nbsp; {r[1]} &nbsp; · &nbsp; <b>Pages tested</b> &nbsp; {r[2]}<br><b>Expected result</b> &nbsp; {r[3]}<br><b>Actual result</b> &nbsp; {r[4]}<br><b>Evidence</b> &nbsp; {r[6]}<br><b>Issues found</b> &nbsp; {r[7]} &nbsp; · &nbsp; <b>Fix applied</b> &nbsp; {r[8]}<br><b>Retest result</b> &nbsp; {r[9]}</p>'
+  if i==12:block+=tab(['Page','Anchors','Matrix checks','Result','Nu errors'],per)
+  tests.append(page('Lab 8 test table &nbsp; / &nbsp; '+str(i//4+1),block))
+ tests.append(page('Retests and limitations','<h2>Navigation and layout</h2><p>Internal links were activated with navigation intercepted, then distinct destinations were loaded. A separate browser test clicked all 100 footer connections. External references were excluded from navigation tests.</p><p>Initial layout readings during cart reflow were repeated after two animation frames. An Arabic section selector needed a narrower grid. A long switch description on the SteelSeries Apex Pro page needed wrapping at 375 px.</p><h2>Accessibility and keyboard</h2><p>Initial axe scans flagged the language switch and two header counters. Their spoken names now include the visible wording. Pressing Enter on the coupon previously triggered an extra activation. The handler now cancels the default action.</p><h2>Execution notes</h2><p>The installed browser launcher lacked its executable. A standalone Chromium build ran the tests. The long catalogue sweep exhausted a browser renderer, so it now opens a fresh tab every 60 visits. It preserves the same context and tests.</p><h2>Validator evidence</h2><p>Direct browser access to the validators failed. The scripts requested results over HTTP and rendered returned HTML locally without scripts. Multipart POST resolved a CSS service error. JSON covers every submitted file.</p>'+panel(f'{warnings} CSS warnings relate to dynamic variables, vendor-specific styling and the text value of background clipping. Those declarations support the existing themes and clipped text. No CSS errors were reported.')))
+ export('Testing_Report',tests)
+ report=[page('GameZone','<h2>Lab 8 · Course Project</h2><p>Umm Al-Qura University<br>CS3810 – Web Development<br>First Semester 2026/27</p><p>Instructor &nbsp; Wael Ghazi Ahmed Alnahari</p>'+team+'<p>Section 2 &nbsp; / &nbsp; Group 3</p>','cover')]
+ sections=['Introduction','Final site map','Website pages','HTML, CSS and JavaScript features','Accessibility','Input validation and safety','Testing','Screenshots','Work division','Known limitations','Conclusion','References']
+ report.append(page('Contents',tab(['Section','Page'],[[f'{i+1:02} &nbsp; {s}',n] for i,(s,n) in enumerate(zip(sections,[3,3,4,6,7,7,8,14,22,22,23,23]))])+panel('The test table is also available in Testing_Report.md. It includes the evidence file for each check.')))
+ report.append(page('1  Introduction','<p>'+purpose+'</p><h2>Objectives</h2><p>Let a visitor narrow a catalogue, understand a comparison and check a basket total. Make the same tasks available with keyboard controls and two reading directions.</p><h2>2 &nbsp; Final site map</h2>'+site+panel('The site runs locally from HTML, four stylesheets and plain JavaScript. The catalogue contains 275 items across 20 categories.')))
+ for i in [0,5]:
+  report.append(page('3  Website pages', ''.join(f'<h2>{titles[j]} &nbsp; · &nbsp; {pages[j]}.html</h2><p>{descs[j]}</p>' for j in range(i,i+5))))
+ report.append(page('4  Implementation','<h2>HTML structure</h2><p>Each shell has a skip link, header, navigation, main landmark, h1 and footer. The scripts add sections and product articles with images and links. Buttons handle actions. Cart and comparison tables use captions and scoped headers. Checkout and contact use labelled forms.</p><h2>External CSS</h2>'+tab(['Sheet','Responsibility'],[['base.css','Custom properties, typography, light and dark selectors and reduced motion.'],['layout.css','Header, navigation, search, drawer and footer.'],['components.css','Reusable buttons, form fields, cards and scrollable tables.'],['pages.css','Grid layouts, Flexbox toolbars, media queries, phone cart and RTL rules.']])+'<h2>JavaScript flow</h2><p>Deferred scripts register product data before app.js calls GZ.loadState and GZ.render. Event listeners read data-act from a clicked control. ui.js renders search suggestions and product cards. catalog.js applies filters, sorting and the grid or list view.</p><p>core.js handles stored selections and escaping. i18n.js supplies text. applyChrome changes direction and theme. compare-engine.js calculates differences and recommend.js evaluates weighted criteria. shop.js manages forms and billing.</p>'+panel('Example: entering a query in the header calls GZ.renderHits. Pressing Enter opens the results on index.html with an encoded query.')))
+ report.append(page('5  Accessibility','<p>The skip link moves focus to main. The mobile drawer returns focus to the trigger on Escape. Search suggestions support arrow keys. Field labels use matching IDs, and decorative images have empty alternatives.</p><p>Both languages and both themes were scanned on each page. The keyboard test placed a demo order and checked contact input. Real assistive technology and all possible colour states remain unverified.</p><h2>6 &nbsp; Input validation and safety</h2>'+tab(['Field','Rule in js/pages/shop.js'],[['Full name','At least two words containing letters. Arabic and English are supported. Maximum 80 characters.'],['Email','A local part and dotted domain. Reject spaces, consecutive dots and malformed addresses. Maximum 120.'],['Phone and postal','Saudi mobile starting 05 or +9665, with eight more digits. Postal code requires five digits.'],['Delivery','City with at least two letters. Address from 8 to 160 characters with a letter. Approved shipping and payment options only.'],['Contact','Subject 3–120 and message 10–1000 characters. Refuse blank input and angle brackets.']])+'<p>GZ.validateForm writes a message next to each invalid field, sets aria-invalid and focuses the first error. Editing reruns validation without moving focus. GZ.esc protects text inserted into templates. Saved IDs must exist and quantities must be positive whole numbers within stock.</p>'+panel('Frontend demo only. A real shop must validate identity, prices, stock and payment on a server. No personal form values are saved in the order history.')))
+ report.extend(tests)
+ for i in range(0,10,2):
+  report.append(page('8  Screenshots &nbsp; / &nbsp; '+str(i//2+1),''.join(f'<div class="media"><img src="screenshots/desktop/{pages[j]}.jpg"><img src="screenshots/mobile/mobile-{pages[j]}.jpg"></div><p class="caption"><b>{titles[j]}</b> &nbsp; Desktop and mobile views. {descs[j].split(". ")[0]}.</p>' for j in [i,i+1])))
+ for title,items in [('Form checks',[('validation/checkout-empty.jpg','Empty checkout and first invalid field'),('validation/success.jpg','Local order confirmation with demo data')]),('W3C results',[('w3c/index.html.png','Nu HTML Checker response for Home'),('w3c/pages.css.png','CSS Validation Service response for pages.css')]),('Accessibility and language',[('validation/home-arabic.jpg','Arabic home page in the light theme'),('accessibility/axe.png','Saved axe results from the four language and theme combinations')])]:
+  report.append(page('8  '+title,''.join(img(path)+f'<p class="caption">{label}</p>' for path,label in items)))
+ report.append(page('9  Work division',panel('The leader confirmed instructor approval for a three-person team. These assignments are proposed responsibilities. Each member must confirm their actual contributions before submission.')+tab(['Team member','Pages','Shared CSS and JavaScript tasks'],[[f'<span dir="auto">{names[i]}</span>',roles[i],tasks[i]] for i in range(3)])+'<p>The four catalogue pages share one renderer. The other two groups have three pages each with comparison or form logic. The leader coordinates the submission.</p><h2>10 &nbsp; Known limitations</h2><p>Inventory, offers, tax and shipping are simulated. Contact does not send email. File storage can differ across browsers. A local HTTP server is recommended. A browser with storage disabled may lose selections when navigating.</p><p>Coverage averages 70%. The catalogue retains missing values and excludes 48 pending records. Image credits are supplied metadata and do not establish redistribution rights. No physical phone or screen reader was tested.</p>'))
+ report.append(page('11  Conclusion','<p>The ten pages support a complete demonstration from filtering to a local order. The final runs covered live interactions, invalid input, keyboard use and responsive layouts. Remaining work includes a manual accessibility review and each member’s individual demonstration.</p><h2>12 &nbsp; References and provenance</h2><p>Wael Ghazi Ahmed Alnahari, CS3810 Web Development, Lab 8 Course Project, First Semester 2026/27. The supplied brief defines the milestones and rubric.</p><p>GameZone supplied source and website archives. Sources.csv contains 678 product-source rows. IMAGE_LOG.csv records image credits. DATA_COVERAGE.md describes the field counting method. These files preserve the supplied citations without independently verifying every publisher claim.</p><p>Examples from the catalogue include Steam store app 1245620, Wikipedia’s Elden Ring entry and the hardware test sources in js/data/benchmarks.js. Product pages link to the recorded sources.</p><h2>Validation services and tools</h2><p>validator.w3.org/nu/ · Nu HTML Checker<br>jigsaw.w3.org/css-validator/ · W3C CSS Validator<br>Deque axe-core · Microsoft Playwright · Chromium · Node.js</p>'+panel('The evidence folder includes screenshots, raw JSON, the test table and validation logs. The source archive includes rerunnable tests.')))
+ export('Final_Report',report)
+ questions=P('tools/guide.txt').read_text().strip().split('\n---\n')
+ guide=[]
+ for i,group in enumerate(questions):
+  body=''
+  for j,line in enumerate(group.splitlines()):
+   q,a=line.split('|')
+   body+='<div class="qa"><b>'+('' if i<2 else str(8*(i-2)+j+1)+' • ')+q+'</b>'+a+'</div>'
+  guide.append(page(['خطة العرض في عشر دقائق','مسارات العرض المقترحة','هيكل الموقع والأحداث','التصميم والتصفح','المقارنة وحفظ البيانات','النماذج والوصول'][i],body,'ar'))
+ guide.append(page('تتبّع أمثلة من المشروع','<h2>اختيار المنتج في js/core.js</h2><pre>GZ.byId = (id) =&gt; byId.get(String(id));</pre><p>المفتاح نص. جرّب معرّفًا صحيحًا ثم معرّفًا غير معروف وشاهد رابط الرجوع.</p><h2>الفاتورة في js/pages/shop.js</h2><pre>const taxable = net - discount;\nconst tax = Math.floor((taxable * 15 + 50) / 100);</pre><p>يُحسب الخصم قبل الضريبة. تمثّل إضافة ٥٠ قبل القسمة تقريبًا لأقرب هللة موجبة.</p><h2>تصحيح الحقول في GZ.validateForm</h2><pre>el.setAttribute("aria-invalid", String(Boolean(msg)));\nif (first &amp;&amp; focusError) first.focus();</pre><p>يوضّح السطر الأول أن الحقل غير صالح عند وجود رسالة. ينقل السطر الآخر التركيز عند الإرسال فقط.</p><h2>خطوة عملية</h2><p>في js/app.js ابحث عن rerender ثم بدّل اللغة أثناء إدخال الاسم. راقب بقاء النص في الذاكرة وتغيّر الاتجاه دون تخزين الاسم في سجل الطلبات.</p>','ar'))
+ export('PRESENTATION_GUIDE_AR',guide)
+ export('Readiness_AR',[page('حالة مشروع GameZone',panel('الشعبة ٢ • المجموعة ٣ • موعد التسليم ٢٤ ديسمبر ٢٠٢٦')+''.join(f'<h2>{names[i]}</h2><p dir="ltr">{roles[i]}</p>' for i in range(3))+'<p>التوزيع مقترح حسب الجهد. أكّد القائد موافقة الدكتور على ثلاثة أعضاء. راجعوا المساهمة الفعلية في الصفحات المشتركة قبل تسليم التقرير.</p><h2>نتيجة الفحص</h2><p>نجح '+str(total)+' فحصًا مسجلًا في الجولة النهائية. لا توجد أخطاء في تحقق HTML وCSS، وبقي '+str(warnings)+' تحذيرًا في التنسيقات. لم يُجر اختبار بقارئ شاشة فعلي أو هاتف حقيقي.</p><h2>قبل التسليم</h2><p>راجعوا أسماء الفريق. لم تُدرج أرقام جامعية غير مؤكدة. افتحوا الموقع عبر خادم محلي واختبروا المقارنة والطلب التجريبي. احتفظوا بالنسخ السابقة وأدلة تسليم المراحل.</p><p>يرفع القائد نسخة التسليم مع التقرير. يستعد كل عضو لشرح عمله في عشر دقائق. لا يوجد إثبات تسليم سابق ضمن الملفات.</p>','ar')])
+ b.close()

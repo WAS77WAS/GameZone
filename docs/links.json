@@ -1,0 +1,864 @@
+[
+ {
+  "test": "accessories.html internal anchors",
+  "passed": true,
+  "count": 226
+ },
+ {
+  "test": "cart.html internal anchors",
+  "passed": true,
+  "count": 165
+ },
+ {
+  "test": "checkout.html internal anchors",
+  "passed": true,
+  "count": 162
+ },
+ {
+  "test": "compare.html internal anchors",
+  "passed": true,
+  "count": 164
+ },
+ {
+  "test": "consoles.html internal anchors",
+  "passed": true,
+  "count": 197
+ },
+ {
+  "test": "contact.html internal anchors",
+  "passed": true,
+  "count": 161
+ },
+ {
+  "test": "deals.html internal anchors",
+  "passed": true,
+  "count": 224
+ },
+ {
+  "test": "games.html internal anchors",
+  "passed": true,
+  "count": 209
+ },
+ {
+  "test": "index.html internal anchors",
+  "passed": true,
+  "count": 251
+ },
+ {
+  "test": "product.html internal anchors",
+  "passed": true,
+  "count": 173
+ },
+ {
+  "test": "accessories.html",
+  "passed": true
+ },
+ {
+  "test": "accessories.html#main",
+  "passed": true
+ },
+ {
+  "test": "accessories.html#top",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=accessory",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=case",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=chair",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=controller",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=controller&sub=nintendo",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=controller&sub=pc",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=controller&sub=playstation",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=controller&sub=xbox",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=cooler",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=cooler&sub=air",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=cooler&sub=liquid",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=cpu",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=cpu&sub=amd",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=cpu&sub=intel",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=gpu",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=gpu&sub=amd",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=gpu&sub=intel",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=gpu&sub=nvidia",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=headset",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=headset&sub=wired",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=headset&sub=wireless",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=keyboard",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=keyboard&sub=magnetic",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=keyboard&sub=mechanical",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=microphone",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=microphone&sub=usb",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=microphone&sub=xlr",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=monitor",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=monitor&sub=ips",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=monitor&sub=oled",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=monitor&sub=portable",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=monitor&sub=qd-oled",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=monitor&sub=tn",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=monitor&sub=va",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=motherboard",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=motherboard&sub=amd",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=motherboard&sub=intel",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=mouse",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=mouse&sub=wired",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=mouse&sub=wireless",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=psu",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=ram",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=ram&sub=ddr4",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=ram&sub=ddr5",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=ssd",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=ssd&sub=external",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=ssd&sub=nvme",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=ssd&sub=sata",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?cat=wheel",
+  "passed": true
+ },
+ {
+  "test": "accessories.html?sort=newest",
+  "passed": true
+ },
+ {
+  "test": "cart.html",
+  "passed": true
+ },
+ {
+  "test": "cart.html#main",
+  "passed": true
+ },
+ {
+  "test": "cart.html#saved",
+  "passed": true
+ },
+ {
+  "test": "cart.html#top",
+  "passed": true
+ },
+ {
+  "test": "checkout.html",
+  "passed": true
+ },
+ {
+  "test": "checkout.html#main",
+  "passed": true
+ },
+ {
+  "test": "checkout.html#top",
+  "passed": true
+ },
+ {
+  "test": "compare.html",
+  "passed": true
+ },
+ {
+  "test": "compare.html#main",
+  "passed": true
+ },
+ {
+  "test": "compare.html#top",
+  "passed": true
+ },
+ {
+  "test": "compare.html?ids=console-xbox-series-x,console-ps5",
+  "passed": true
+ },
+ {
+  "test": "compare.html?ids=game-elden-ring,game-cyberpunk-2077",
+  "passed": true
+ },
+ {
+  "test": "compare.html?ids=game-elden-ring,game-god-of-war-ragnarok",
+  "passed": true
+ },
+ {
+  "test": "compare.html?ids=game-elden-ring,game-red-dead-redemption-2",
+  "passed": true
+ },
+ {
+  "test": "compare.html?ids=game-gta-v,game-red-dead-redemption-2",
+  "passed": true
+ },
+ {
+  "test": "compare.html?ids=gpu-rx-9070-xt,gpu-rtx-4070",
+  "passed": true
+ },
+ {
+  "test": "consoles.html",
+  "passed": true
+ },
+ {
+  "test": "consoles.html#main",
+  "passed": true
+ },
+ {
+  "test": "consoles.html#top",
+  "passed": true
+ },
+ {
+  "test": "consoles.html?cat=console",
+  "passed": true
+ },
+ {
+  "test": "consoles.html?cat=console&sub=nintendo",
+  "passed": true
+ },
+ {
+  "test": "consoles.html?cat=console&sub=playstation",
+  "passed": true
+ },
+ {
+  "test": "consoles.html?cat=console&sub=xbox",
+  "passed": true
+ },
+ {
+  "test": "consoles.html?cat=handheld",
+  "passed": true
+ },
+ {
+  "test": "consoles.html?cat=handheld&sub=asus",
+  "passed": true
+ },
+ {
+  "test": "consoles.html?cat=handheld&sub=lenovo",
+  "passed": true
+ },
+ {
+  "test": "consoles.html?cat=handheld&sub=msi",
+  "passed": true
+ },
+ {
+  "test": "consoles.html?cat=handheld&sub=nintendo",
+  "passed": true
+ },
+ {
+  "test": "consoles.html?cat=handheld&sub=sony",
+  "passed": true
+ },
+ {
+  "test": "consoles.html?cat=handheld&sub=valve",
+  "passed": true
+ },
+ {
+  "test": "contact.html",
+  "passed": true
+ },
+ {
+  "test": "contact.html#main",
+  "passed": true
+ },
+ {
+  "test": "contact.html#top",
+  "passed": true
+ },
+ {
+  "test": "deals.html",
+  "passed": true
+ },
+ {
+  "test": "deals.html#main",
+  "passed": true
+ },
+ {
+  "test": "deals.html#top",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=case",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=console",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=controller",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=cooler",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=cpu",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=game",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=gpu",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=headset",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=keyboard",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=monitor",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=motherboard",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=mouse",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=psu",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=ram",
+  "passed": true
+ },
+ {
+  "test": "deals.html?cat=ssd",
+  "passed": true
+ },
+ {
+  "test": "games.html",
+  "passed": true
+ },
+ {
+  "test": "games.html#main",
+  "passed": true
+ },
+ {
+  "test": "games.html#top",
+  "passed": true
+ },
+ {
+  "test": "games.html?cat=game",
+  "passed": true
+ },
+ {
+  "test": "games.html?sort=rating",
+  "passed": true
+ },
+ {
+  "test": "index.html",
+  "passed": true
+ },
+ {
+  "test": "index.html#main",
+  "passed": true
+ },
+ {
+  "test": "index.html#top",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=accessory-ps-vr2",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=case-corsair-4000d-airflow",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=case-lianli-o11-dynamic-xl",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=console-nintendo-switch",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=console-nintendo-switch-2",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=console-nintendo-switch-oled",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=console-ps5",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=console-ps5-digital",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=console-ps5-pro",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=console-xbox-series-s",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=console-xbox-series-x",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=controller-steam-controller-2026",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=controller-switch-2-pro",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=cooler-noctua-nh-d15",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=cpu-core-i5-13600k",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=cpu-ryzen-5-5600x",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=cpu-ryzen-5-9600x",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=cpu-ryzen-7-5800x3d",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=cpu-ryzen-7-7800x3d",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=cpu-ryzen-9-9950x",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=cpu-ryzen-9-9950x3d",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-age-of-empires-4",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-astro-bot",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-baldurs-gate-3",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-civilization-6",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-cyberpunk-2077",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-dark-souls-3",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-elden-ring",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-elden-ring#main",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-elden-ring#top",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-forza-horizon-5",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-ghost-of-tsushima",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-god-of-war",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-god-of-war-ragnarok",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-gta-v",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-hades",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-hades-2",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-horizon-forbidden-west",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-last-of-us-part-1",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-monster-hunter-wilds",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-monster-hunter-world",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-ratchet-clank-rift-apart",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-red-dead-redemption-2",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-resident-evil-4",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-returnal",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-sekiro",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-spider-man-2",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-spider-man-remastered",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-starfield",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-super-mario-odyssey",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-total-war-warhammer-3",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-witcher-3",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-zelda-botw",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=game-zelda-totk",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=gpu-arc-a770",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=gpu-arc-b580",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=gpu-rtx-3060",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=gpu-rtx-3070",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=gpu-rtx-3080",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=gpu-rtx-3090",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=gpu-rtx-5060",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=gpu-rtx-5060-ti",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=gpu-rtx-5070",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=gpu-rx-6800-xt",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=gpu-rx-9060-xt",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=handheld-asus-rog-ally",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=handheld-asus-rog-ally-x",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=handheld-asus-rog-xbox-ally-x",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=handheld-lenovo-legion-go",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=handheld-msi-claw",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=handheld-nintendo-switch-lite",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=handheld-playstation-portal",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=handheld-steam-deck-lcd",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=handheld-steam-deck-oled",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=headset-asus-rog-delta-ii",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=headset-creative-sound-blasterx-h5",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=keyboard-keychron-k8-non-backlight",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=keyboard-logitech-g316-x-98",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=microphone-shure-mv7",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=monitor-asus-rog-swift-oled-pg49wcd",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=monitor-lg-32gs95ue",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=monitor-lg-45gr95qe",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=mouse-logitech-g305-x-superlight",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=ram-corsair-vengeance-lpx-ddr4-2666-16gb",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=ram-gskill-trident-z-ddr4-3200-16gb",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=ssd-samsung-970-evo-plus-250gb",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=ssd-samsung-980-pro-1tb",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=ssd-samsung-990-evo-plus-2tb",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=ssd-samsung-t9-4tb",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=ssd-wd-black-sn850x-8tb",
+  "passed": true
+ },
+ {
+  "test": "product.html?id=wheel-logitech-g923",
+  "passed": true
+ }
+]

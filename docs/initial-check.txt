@@ -1,0 +1,21 @@
+158.0.8127.0
+FAIL accessories axe dark [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL accessories axe light [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL cart axe dark [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL cart axe light [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL checkout axe dark [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL checkout axe light [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL compare axe dark [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL compare axe light [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL consoles axe dark [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL consoles axe light [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL contact axe dark [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL contact axe light [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL deals axe dark [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL deals axe light [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL games axe dark [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+FAIL games axe light [['label-content-name-mismatch', 3, ['button[data-act="lang"]']]]
+links complete
+['HTML source / 10 files / exit 0\nNo diagnostics.', 'HTML rendered / 10 files / exit 0\nNo diagnostics.', 'CSS / 4 files / exit 0\nNo diagnostics.']
+errors []
+608 592

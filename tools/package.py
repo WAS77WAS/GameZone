@@ -1,10 +1,4 @@
-"""Build the four delivery ZIPs into release/.
-
-GameZone-Website.zip      runnable site only (open index.html)
-GameZone-Source-Code.zip  site + tools + tests + source data (no reports/screenshots)
-GameZone-Submission.zip   site + course documents (reports, PDFs, sitemap, screenshots, results)
-GameZone-v2.0-RC1.zip     the complete project folder
-"""
+"""Package the working site, full source, documentation and final submission."""
 import zipfile, hashlib
 from pathlib import Path
 
@@ -38,16 +32,14 @@ def build(name, names):
 
 
 OUT.mkdir(exist_ok=True)
-everything = [p.name for p in R.iterdir()]
+
 rows = [
     build("GameZone-Website.zip", SITE),
-    build("GameZone-Source-Code.zip", SITE + ["tools", "tests", "CHANGELOG.md", "docs/DATA_FORMAT.md",
-                                               "docs/SOURCE_CODE_INDEX.md", "docs/CODE_EXPLANATION_AR.md",
-                                               "docs/HOW_TO_EDIT_AR.md"]),
-    build("GameZone-Submission.zip", SITE + ["docs", "CHANGELOG.md"]),
-    build("GameZone-v2.0-RC1.zip", everything),
+    build("GameZone-Source-Code.zip", SITE + ["tools","tests","CHANGELOG.md","docs"]),
+    build("GameZone-Documentation.zip", ["docs"]),
+    build("GameZone-Final-Submission.zip", SITE + ["docs"]),
 ]
-lines = ["# Release files", "", "|File|Files inside|Size (MB)|SHA-256|", "|---|---|---|---|"]
+lines = ["# GameZone • CS3810 • Section 2 / Group 3", "", "Milestone 4 uses GameZone-Final-Submission.zip. Extract and open GameZone/index.html. Reports are under GameZone/docs. The source edition includes development tools. Confirm actual contributions before submission.", "", "|File|Files inside|Size (MB)|SHA-256|", "|---|---|---|---|"]
 for n, c, s, h in rows:
     lines.append(f"|{n}|{c}|{s / 1048576:.1f}|`{h}`|")
     print(n, c, f"{s / 1048576:.1f} MB")

@@ -1,0 +1,6 @@
+HTML source / 10 files / exit 0
+No diagnostics.
+HTML rendered / 10 files / exit 0
+No diagnostics.
+CSS / 4 files / exit 0
+No diagnostics.

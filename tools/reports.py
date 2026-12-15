@@ -25,7 +25,7 @@ def main():
     products = json.loads(subprocess.check_output(["node", "-e", JS], cwd=ROOT))
 
     with open(os.path.join(DOCS, "IMAGE_LOG.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["Product ID", "Category", "Exact Product Model", "Image File", "Image Source", "Source Page",
                     "Original URL", "Photographer or Copyright Owner", "License or Usage Permission",
                     "Permission note from supplied metadata (not independently verified)", "Attribution", "Image Verification Status", "Note"])
@@ -38,7 +38,7 @@ def main():
                         im.get("note", "")])
 
     with open(os.path.join(DOCS, "Sources.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["Product ID", "Product", "Source", "URL", "Type", "Accessed", "Fields covered", "Note"])
         for p in products:
             for s in p["sources"]:

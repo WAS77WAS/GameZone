@@ -1,0 +1,3039 @@
+{
+  "rules": [
+    {
+      "category": "accessory",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "accessory",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "accessory",
+      "rule": "image credit and licence shown",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "accessory",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "accessory",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "accessory",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "accessory",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "accessory",
+      "rule": "no horizontal page overflow@375",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "accessory",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "accessory",
+      "rule": "page renders the product name as h1@375",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "accessory",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "compare loads both products",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "compare table present",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "image credit and licence shown",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "no horizontal page overflow@375",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "page renders the product name as h1@375",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "case",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 6,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "chair",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "chair",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "chair",
+      "rule": "image credit and licence shown",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "chair",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "chair",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "chair",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "chair",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "chair",
+      "rule": "no horizontal page overflow@375",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "chair",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "chair",
+      "rule": "page renders the product name as h1@375",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "chair",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "compare loads both products",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "compare table present",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "image credit and licence shown",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "no horizontal page overflow@375",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "page renders the product name as h1@375",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "recommendation is a product name or 'insufficient' (goal 4k)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "recommendation is a product name or 'insufficient' (goal battery)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "recommendation is a product name or 'insufficient' (goal competitive)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "recommendation is a product name or 'insufficient' (goal performance)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "recommendation is a product name or 'insufficient' (goal portability)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "recommendation text has no NaN/undefined (goal 4k)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "recommendation text has no NaN/undefined (goal battery)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "recommendation text has no NaN/undefined (goal competitive)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "recommendation text has no NaN/undefined (goal performance)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "recommendation text has no NaN/undefined (goal portability)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "console",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 8,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "compare loads both products",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "compare table present",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "image credit and licence shown",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "no horizontal page overflow@375",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "page renders the product name as h1@375",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "recommendation is a product name or 'insufficient' (goal battery)",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "recommendation is a product name or 'insufficient' (goal competitive)",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "recommendation is a product name or 'insufficient' (goal performance)",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "recommendation text has no NaN/undefined (goal battery)",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "recommendation text has no NaN/undefined (goal competitive)",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "recommendation text has no NaN/undefined (goal performance)",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "controller",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 13,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "compare loads both products",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "compare table present",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "image credit and licence shown",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "no horizontal page overflow@375",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "page renders the product name as h1@375",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cooler",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "benchmarked: charts with test conditions",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "compare loads both products",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "compare table present",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "image credit and licence shown",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "no horizontal page overflow@375",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "not benchmarked: explicit 'no measured data' note, no chart",
+      "checked": 3,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "page renders the product name as h1@375",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "recommendation is a product name or 'insufficient' (goal competitive)",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "recommendation is a product name or 'insufficient' (goal performance)",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "recommendation text has no NaN/undefined (goal competitive)",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "recommendation text has no NaN/undefined (goal performance)",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "cpu",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 18,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "compare loads both products",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "compare table present",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "critic and player score blocks present",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "image credit and licence shown",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "no horizontal page overflow@375",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "page renders the product name as h1@375",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "playtime block present",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation is a product name or 'insufficient' (goal competitive)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation is a product name or 'insufficient' (goal multiplayer)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation is a product name or 'insufficient' (goal performance)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation is a product name or 'insufficient' (goal playtime)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation is a product name or 'insufficient' (goal ratings)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation is a product name or 'insufficient' (goal story)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation text has no NaN/undefined (goal competitive)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation text has no NaN/undefined (goal multiplayer)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation text has no NaN/undefined (goal performance)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation text has no NaN/undefined (goal playtime)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation text has no NaN/undefined (goal ratings)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation text has no NaN/undefined (goal story)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "game",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 75,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "benchmarked: charts with test conditions",
+      "checked": 29,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "compare loads both products",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "compare table present",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "image credit and licence shown",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "no horizontal page overflow@375",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "not benchmarked: explicit 'no measured data' note, no chart",
+      "checked": 1,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "page renders the product name as h1@375",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "partner card section shown separately",
+      "checked": 12,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "recommendation is a product name or 'insufficient' (goal 4k)",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "recommendation is a product name or 'insufficient' (goal competitive)",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "recommendation is a product name or 'insufficient' (goal performance)",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "recommendation text has no NaN/undefined (goal 4k)",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "recommendation text has no NaN/undefined (goal competitive)",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "recommendation text has no NaN/undefined (goal performance)",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "gpu",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 30,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "compare loads both products",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "compare table present",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "image credit and licence shown",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "no horizontal page overflow@375",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "page renders the product name as h1@375",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "recommendation is a product name or 'insufficient' (goal 4k)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "recommendation is a product name or 'insufficient' (goal battery)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "recommendation is a product name or 'insufficient' (goal competitive)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "recommendation is a product name or 'insufficient' (goal performance)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "recommendation is a product name or 'insufficient' (goal portability)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "recommendation text has no NaN/undefined (goal 4k)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "recommendation text has no NaN/undefined (goal battery)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "recommendation text has no NaN/undefined (goal competitive)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "recommendation text has no NaN/undefined (goal performance)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "recommendation text has no NaN/undefined (goal portability)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "handheld",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 9,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "compare loads both products",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "compare table present",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "image credit and licence shown",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "no horizontal page overflow@375",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "page renders the product name as h1@375",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "recommendation is a product name or 'insufficient' (goal battery)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "recommendation is a product name or 'insufficient' (goal competitive)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "recommendation is a product name or 'insufficient' (goal portability)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "recommendation text has no NaN/undefined (goal battery)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "recommendation text has no NaN/undefined (goal competitive)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "recommendation text has no NaN/undefined (goal portability)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "headset",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "compare loads both products",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "compare table present",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "image credit and licence shown",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "no horizontal page overflow@375",
+      "checked": 15,
+      "failed": 1,
+      "passed": false,
+      "ids": [
+        "keyboard-steelseries-apex-pro"
+      ]
+    },
+    {
+      "category": "keyboard",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "page renders the product name as h1@375",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "recommendation is a product name or 'insufficient' (goal battery)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "recommendation is a product name or 'insufficient' (goal competitive)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "recommendation is a product name or 'insufficient' (goal performance)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "recommendation text has no NaN/undefined (goal battery)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "recommendation text has no NaN/undefined (goal competitive)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "recommendation text has no NaN/undefined (goal performance)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "keyboard",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 15,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "compare loads both products",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "compare table present",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "image credit and licence shown",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "no horizontal page overflow@375",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "page renders the product name as h1@375",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "microphone",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 5,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "compare loads both products",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "compare table present",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "image credit and licence shown",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "no horizontal page overflow@375",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "page renders the product name as h1@375",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "recommendation is a product name or 'insufficient' (goal 4k)",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "recommendation is a product name or 'insufficient' (goal competitive)",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "recommendation is a product name or 'insufficient' (goal performance)",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "recommendation is a product name or 'insufficient' (goal portability)",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "recommendation text has no NaN/undefined (goal 4k)",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "recommendation text has no NaN/undefined (goal competitive)",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "recommendation text has no NaN/undefined (goal performance)",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "recommendation text has no NaN/undefined (goal portability)",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "monitor",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 25,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "compare loads both products",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "compare table present",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "image credit and licence shown",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "no horizontal page overflow@375",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "page renders the product name as h1@375",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "motherboard",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "compare loads both products",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "compare table present",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "image credit and licence shown",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "no horizontal page overflow@375",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "page renders the product name as h1@375",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "recommendation is a product name or 'insufficient' (goal battery)",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "recommendation is a product name or 'insufficient' (goal competitive)",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "recommendation is a product name or 'insufficient' (goal performance)",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "recommendation is a product name or 'insufficient' (goal portability)",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "recommendation text has no NaN/undefined (goal battery)",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "recommendation text has no NaN/undefined (goal competitive)",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "recommendation text has no NaN/undefined (goal performance)",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "recommendation text has no NaN/undefined (goal portability)",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "mouse",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 14,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "compare loads both products",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "compare table present",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "image credit and licence shown",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "no horizontal page overflow@375",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "page renders the product name as h1@375",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "psu",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "compare loads both products",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "compare table present",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "image credit and licence shown",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "no horizontal page overflow@375",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "page renders the product name as h1@375",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "recommendation is a product name or 'insufficient' (goal performance)",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "recommendation text has no NaN/undefined (goal performance)",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ram",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 7,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "compare loads both products",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "compare table present",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "image credit and licence shown",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "no horizontal page overflow@375",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "page renders the product name as h1@375",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "recommendation is a product name or 'insufficient' (goal performance)",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "recommendation text has no NaN/undefined (goal performance)",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "ssd",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 10,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "compare loads both products",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "compare table present",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "compare: no NaN/undefined/raw keys",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "coverage meter 0-100 and matches GZ.coverage",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "every spec row has a value or 'Not available'",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "image credit and licence shown",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "image loads (not the fallback) with alt text",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "no NaN/undefined/null/raw keys in text@1440",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "no NaN/undefined/null/raw keys in text@375",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "no horizontal page overflow@1440",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "no horizontal page overflow@375",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "page renders the product name as h1@1440",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "page renders the product name as h1@375",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "price shown (positive, or 0 only for free-to-play)",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "recommendation is a product name or 'insufficient' (goal price)",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "recommendation is a product name or 'insufficient' (goal value)",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "recommendation text has no NaN/undefined (goal price)",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "category": "wheel",
+      "rule": "recommendation text has no NaN/undefined (goal value)",
+      "checked": 4,
+      "failed": 0,
+      "passed": true
+    }
+  ],
+  "consoleErrors": []
+}

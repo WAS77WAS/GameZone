@@ -1,8 +1,6 @@
-# GameZone data format and collection rules (the brief given to every data agent)
+# GameZone data format
 
-GameZone is a university web-dev project (vanilla HTML/CSS/JS, offline). It is a
-gaming store + technical comparison platform. We are replacing fake products with
-REAL products, REAL freely-licensed photos, and VERIFIED specifications.
+The following collection rules are targets for future additions. The current catalogue preserves supplied attribution metadata. Check image permissions before reuse. Coverage measures presence of values, not independent verification.
 
 The spec schema is in `js/data/specs.js`. Read it.
 Use EXACTLY the field keys of the schema group for your category, with values in

@@ -1,0 +1,8 @@
+en dark cart 320 [561, 'en', 'ltr']
+en light cart 320 [561, 'en', 'ltr']
+ar dark cart 320 [546, 'ar', 'rtl']
+ar dark cart 375 [546, 'ar', 'rtl']
+ar dark cart 390 [546, 'ar', 'rtl']
+ar dark compare 320 [330, 'ar', 'rtl']
+ar light compare 320 [330, 'ar', 'rtl']
+361 354

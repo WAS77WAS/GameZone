@@ -1,0 +1,35 @@
+name: Check published GameZone
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check ten published pages, assets and current JavaScript
+        run: |
+          python - <<'PY'
+          from urllib.request import urlopen
+          from pathlib import Path
+          import time
+          base = 'https://was77was.github.io/GameZone/'
+          for attempt in range(15):
+              try:
+                  for name in ['js/app.js','css/pages.css','images/logo.svg','images/products/game-elden-ring.webp']:
+                      with urlopen(base+name+'?v='+str(int(time.time())), timeout=20) as r:
+                          if r.read()!=Path(name).read_bytes():
+                              raise ValueError('Pending update to '+name)
+                  for f in Path('.').glob('*.html'):
+                      with urlopen(base+f.name, timeout=20) as r:
+                          assert b'GameZone' in r.read() and r.status == 200
+                  print('Live site checks passed', base)
+                  break
+              except Exception as error:
+                  print(error,flush=True)
+                  if attempt==14: raise
+                  time.sleep(15)
+          PY

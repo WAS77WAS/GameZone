@@ -1,0 +1,2434 @@
+[
+  {
+    "test": "accessories landmarks, heading sequence, alt, labels and loaded images",
+    "passed": true
+  },
+  {
+    "test": "accessories axe dark",
+    "passed": true
+  },
+  {
+    "test": "accessories axe light",
+    "passed": true
+  },
+  {
+    "test": "accessories viewport 320",
+    "passed": true
+  },
+  {
+    "test": "accessories viewport 375",
+    "passed": true
+  },
+  {
+    "test": "accessories viewport 390",
+    "passed": true
+  },
+  {
+    "test": "accessories viewport 768",
+    "passed": true
+  },
+  {
+    "test": "accessories viewport 1024",
+    "passed": true
+  },
+  {
+    "test": "accessories viewport 1440",
+    "passed": true
+  },
+  {
+    "test": "accessories viewport 1920",
+    "passed": true
+  },
+  {
+    "test": "accessories → accessories",
+    "passed": true
+  },
+  {
+    "test": "accessories → cart",
+    "passed": true
+  },
+  {
+    "test": "accessories → checkout",
+    "passed": true
+  },
+  {
+    "test": "accessories → compare",
+    "passed": true
+  },
+  {
+    "test": "accessories → consoles",
+    "passed": true
+  },
+  {
+    "test": "accessories → contact",
+    "passed": true
+  },
+  {
+    "test": "accessories → deals",
+    "passed": true
+  },
+  {
+    "test": "accessories → games",
+    "passed": true
+  },
+  {
+    "test": "accessories → index",
+    "passed": true
+  },
+  {
+    "test": "accessories → product",
+    "passed": true
+  },
+  {
+    "test": "cart landmarks, heading sequence, alt, labels and loaded images",
+    "passed": true
+  },
+  {
+    "test": "cart axe dark",
+    "passed": true
+  },
+  {
+    "test": "cart axe light",
+    "passed": true
+  },
+  {
+    "test": "cart viewport 320",
+    "passed": true
+  },
+  {
+    "test": "cart viewport 375",
+    "passed": true
+  },
+  {
+    "test": "cart viewport 390",
+    "passed": true
+  },
+  {
+    "test": "cart viewport 768",
+    "passed": true
+  },
+  {
+    "test": "cart viewport 1024",
+    "passed": true
+  },
+  {
+    "test": "cart viewport 1440",
+    "passed": true
+  },
+  {
+    "test": "cart viewport 1920",
+    "passed": true
+  },
+  {
+    "test": "cart → accessories",
+    "passed": true
+  },
+  {
+    "test": "cart → cart",
+    "passed": true
+  },
+  {
+    "test": "cart → checkout",
+    "passed": true
+  },
+  {
+    "test": "cart → compare",
+    "passed": true
+  },
+  {
+    "test": "cart → consoles",
+    "passed": true
+  },
+  {
+    "test": "cart → contact",
+    "passed": true
+  },
+  {
+    "test": "cart → deals",
+    "passed": true
+  },
+  {
+    "test": "cart → games",
+    "passed": true
+  },
+  {
+    "test": "cart → index",
+    "passed": true
+  },
+  {
+    "test": "cart → product",
+    "passed": true
+  },
+  {
+    "test": "checkout landmarks, heading sequence, alt, labels and loaded images",
+    "passed": true
+  },
+  {
+    "test": "checkout axe dark",
+    "passed": true
+  },
+  {
+    "test": "checkout axe light",
+    "passed": true
+  },
+  {
+    "test": "checkout viewport 320",
+    "passed": true
+  },
+  {
+    "test": "checkout viewport 375",
+    "passed": true
+  },
+  {
+    "test": "checkout viewport 390",
+    "passed": true
+  },
+  {
+    "test": "checkout viewport 768",
+    "passed": true
+  },
+  {
+    "test": "checkout viewport 1024",
+    "passed": true
+  },
+  {
+    "test": "checkout viewport 1440",
+    "passed": true
+  },
+  {
+    "test": "checkout viewport 1920",
+    "passed": true
+  },
+  {
+    "test": "checkout → accessories",
+    "passed": true
+  },
+  {
+    "test": "checkout → cart",
+    "passed": true
+  },
+  {
+    "test": "checkout → checkout",
+    "passed": true
+  },
+  {
+    "test": "checkout → compare",
+    "passed": true
+  },
+  {
+    "test": "checkout → consoles",
+    "passed": true
+  },
+  {
+    "test": "checkout → contact",
+    "passed": true
+  },
+  {
+    "test": "checkout → deals",
+    "passed": true
+  },
+  {
+    "test": "checkout → games",
+    "passed": true
+  },
+  {
+    "test": "checkout → index",
+    "passed": true
+  },
+  {
+    "test": "checkout → product",
+    "passed": true
+  },
+  {
+    "test": "compare landmarks, heading sequence, alt, labels and loaded images",
+    "passed": true
+  },
+  {
+    "test": "compare axe dark",
+    "passed": true
+  },
+  {
+    "test": "compare axe light",
+    "passed": true
+  },
+  {
+    "test": "compare viewport 320",
+    "passed": true
+  },
+  {
+    "test": "compare viewport 375",
+    "passed": true
+  },
+  {
+    "test": "compare viewport 390",
+    "passed": true
+  },
+  {
+    "test": "compare viewport 768",
+    "passed": true
+  },
+  {
+    "test": "compare viewport 1024",
+    "passed": true
+  },
+  {
+    "test": "compare viewport 1440",
+    "passed": true
+  },
+  {
+    "test": "compare viewport 1920",
+    "passed": true
+  },
+  {
+    "test": "compare → accessories",
+    "passed": true
+  },
+  {
+    "test": "compare → cart",
+    "passed": true
+  },
+  {
+    "test": "compare → checkout",
+    "passed": true
+  },
+  {
+    "test": "compare → compare",
+    "passed": true
+  },
+  {
+    "test": "compare → consoles",
+    "passed": true
+  },
+  {
+    "test": "compare → contact",
+    "passed": true
+  },
+  {
+    "test": "compare → deals",
+    "passed": true
+  },
+  {
+    "test": "compare → games",
+    "passed": true
+  },
+  {
+    "test": "compare → index",
+    "passed": true
+  },
+  {
+    "test": "compare → product",
+    "passed": true
+  },
+  {
+    "test": "consoles landmarks, heading sequence, alt, labels and loaded images",
+    "passed": true
+  },
+  {
+    "test": "consoles axe dark",
+    "passed": true
+  },
+  {
+    "test": "consoles axe light",
+    "passed": true
+  },
+  {
+    "test": "consoles viewport 320",
+    "passed": true
+  },
+  {
+    "test": "consoles viewport 375",
+    "passed": true
+  },
+  {
+    "test": "consoles viewport 390",
+    "passed": true
+  },
+  {
+    "test": "consoles viewport 768",
+    "passed": true
+  },
+  {
+    "test": "consoles viewport 1024",
+    "passed": true
+  },
+  {
+    "test": "consoles viewport 1440",
+    "passed": true
+  },
+  {
+    "test": "consoles viewport 1920",
+    "passed": true
+  },
+  {
+    "test": "consoles → accessories",
+    "passed": true
+  },
+  {
+    "test": "consoles → cart",
+    "passed": true
+  },
+  {
+    "test": "consoles → checkout",
+    "passed": true
+  },
+  {
+    "test": "consoles → compare",
+    "passed": true
+  },
+  {
+    "test": "consoles → consoles",
+    "passed": true
+  },
+  {
+    "test": "consoles → contact",
+    "passed": true
+  },
+  {
+    "test": "consoles → deals",
+    "passed": true
+  },
+  {
+    "test": "consoles → games",
+    "passed": true
+  },
+  {
+    "test": "consoles → index",
+    "passed": true
+  },
+  {
+    "test": "consoles → product",
+    "passed": true
+  },
+  {
+    "test": "contact landmarks, heading sequence, alt, labels and loaded images",
+    "passed": true
+  },
+  {
+    "test": "contact axe dark",
+    "passed": true
+  },
+  {
+    "test": "contact axe light",
+    "passed": true
+  },
+  {
+    "test": "contact viewport 320",
+    "passed": true
+  },
+  {
+    "test": "contact viewport 375",
+    "passed": true
+  },
+  {
+    "test": "contact viewport 390",
+    "passed": true
+  },
+  {
+    "test": "contact viewport 768",
+    "passed": true
+  },
+  {
+    "test": "contact viewport 1024",
+    "passed": true
+  },
+  {
+    "test": "contact viewport 1440",
+    "passed": true
+  },
+  {
+    "test": "contact viewport 1920",
+    "passed": true
+  },
+  {
+    "test": "contact → accessories",
+    "passed": true
+  },
+  {
+    "test": "contact → cart",
+    "passed": true
+  },
+  {
+    "test": "contact → checkout",
+    "passed": true
+  },
+  {
+    "test": "contact → compare",
+    "passed": true
+  },
+  {
+    "test": "contact → consoles",
+    "passed": true
+  },
+  {
+    "test": "contact → contact",
+    "passed": true
+  },
+  {
+    "test": "contact → deals",
+    "passed": true
+  },
+  {
+    "test": "contact → games",
+    "passed": true
+  },
+  {
+    "test": "contact → index",
+    "passed": true
+  },
+  {
+    "test": "contact → product",
+    "passed": true
+  },
+  {
+    "test": "deals landmarks, heading sequence, alt, labels and loaded images",
+    "passed": true
+  },
+  {
+    "test": "deals axe dark",
+    "passed": true
+  },
+  {
+    "test": "deals axe light",
+    "passed": true
+  },
+  {
+    "test": "deals viewport 320",
+    "passed": true
+  },
+  {
+    "test": "deals viewport 375",
+    "passed": true
+  },
+  {
+    "test": "deals viewport 390",
+    "passed": true
+  },
+  {
+    "test": "deals viewport 768",
+    "passed": true
+  },
+  {
+    "test": "deals viewport 1024",
+    "passed": true
+  },
+  {
+    "test": "deals viewport 1440",
+    "passed": true
+  },
+  {
+    "test": "deals viewport 1920",
+    "passed": true
+  },
+  {
+    "test": "deals → accessories",
+    "passed": true
+  },
+  {
+    "test": "deals → cart",
+    "passed": true
+  },
+  {
+    "test": "deals → checkout",
+    "passed": true
+  },
+  {
+    "test": "deals → compare",
+    "passed": true
+  },
+  {
+    "test": "deals → consoles",
+    "passed": true
+  },
+  {
+    "test": "deals → contact",
+    "passed": true
+  },
+  {
+    "test": "deals → deals",
+    "passed": true
+  },
+  {
+    "test": "deals → games",
+    "passed": true
+  },
+  {
+    "test": "deals → index",
+    "passed": true
+  },
+  {
+    "test": "deals → product",
+    "passed": true
+  },
+  {
+    "test": "games landmarks, heading sequence, alt, labels and loaded images",
+    "passed": true
+  },
+  {
+    "test": "games axe dark",
+    "passed": true
+  },
+  {
+    "test": "games axe light",
+    "passed": true
+  },
+  {
+    "test": "games viewport 320",
+    "passed": true
+  },
+  {
+    "test": "games viewport 375",
+    "passed": true
+  },
+  {
+    "test": "games viewport 390",
+    "passed": true
+  },
+  {
+    "test": "games viewport 768",
+    "passed": true
+  },
+  {
+    "test": "games viewport 1024",
+    "passed": true
+  },
+  {
+    "test": "games viewport 1440",
+    "passed": true
+  },
+  {
+    "test": "games viewport 1920",
+    "passed": true
+  },
+  {
+    "test": "games → accessories",
+    "passed": true
+  },
+  {
+    "test": "games → cart",
+    "passed": true
+  },
+  {
+    "test": "games → checkout",
+    "passed": true
+  },
+  {
+    "test": "games → compare",
+    "passed": true
+  },
+  {
+    "test": "games → consoles",
+    "passed": true
+  },
+  {
+    "test": "games → contact",
+    "passed": true
+  },
+  {
+    "test": "games → deals",
+    "passed": true
+  },
+  {
+    "test": "games → games",
+    "passed": true
+  },
+  {
+    "test": "games → index",
+    "passed": true
+  },
+  {
+    "test": "games → product",
+    "passed": true
+  },
+  {
+    "test": "index landmarks, heading sequence, alt, labels and loaded images",
+    "passed": true
+  },
+  {
+    "test": "index axe dark",
+    "passed": true
+  },
+  {
+    "test": "index axe light",
+    "passed": true
+  },
+  {
+    "test": "index viewport 320",
+    "passed": true
+  },
+  {
+    "test": "index viewport 375",
+    "passed": true
+  },
+  {
+    "test": "index viewport 390",
+    "passed": true
+  },
+  {
+    "test": "index viewport 768",
+    "passed": true
+  },
+  {
+    "test": "index viewport 1024",
+    "passed": true
+  },
+  {
+    "test": "index viewport 1440",
+    "passed": true
+  },
+  {
+    "test": "index viewport 1920",
+    "passed": true
+  },
+  {
+    "test": "index → accessories",
+    "passed": true
+  },
+  {
+    "test": "index → cart",
+    "passed": true
+  },
+  {
+    "test": "index → checkout",
+    "passed": true
+  },
+  {
+    "test": "index → compare",
+    "passed": true
+  },
+  {
+    "test": "index → consoles",
+    "passed": true
+  },
+  {
+    "test": "index → contact",
+    "passed": true
+  },
+  {
+    "test": "index → deals",
+    "passed": true
+  },
+  {
+    "test": "index → games",
+    "passed": true
+  },
+  {
+    "test": "index → index",
+    "passed": true
+  },
+  {
+    "test": "index → product",
+    "passed": true
+  },
+  {
+    "test": "product landmarks, heading sequence, alt, labels and loaded images",
+    "passed": true
+  },
+  {
+    "test": "product axe dark",
+    "passed": true
+  },
+  {
+    "test": "product axe light",
+    "passed": true
+  },
+  {
+    "test": "product viewport 320",
+    "passed": true
+  },
+  {
+    "test": "product viewport 375",
+    "passed": true
+  },
+  {
+    "test": "product viewport 390",
+    "passed": true
+  },
+  {
+    "test": "product viewport 768",
+    "passed": true
+  },
+  {
+    "test": "product viewport 1024",
+    "passed": true
+  },
+  {
+    "test": "product viewport 1440",
+    "passed": true
+  },
+  {
+    "test": "product viewport 1920",
+    "passed": true
+  },
+  {
+    "test": "product → accessories",
+    "passed": true
+  },
+  {
+    "test": "product → cart",
+    "passed": true
+  },
+  {
+    "test": "product → checkout",
+    "passed": true
+  },
+  {
+    "test": "product → compare",
+    "passed": true
+  },
+  {
+    "test": "product → consoles",
+    "passed": true
+  },
+  {
+    "test": "product → contact",
+    "passed": true
+  },
+  {
+    "test": "product → deals",
+    "passed": true
+  },
+  {
+    "test": "product → games",
+    "passed": true
+  },
+  {
+    "test": "product → index",
+    "passed": true
+  },
+  {
+    "test": "product → product",
+    "passed": true
+  },
+  {
+    "test": "HTML source Nu checker",
+    "passed": true
+  },
+  {
+    "test": "HTML rendered Nu checker",
+    "passed": true
+  },
+  {
+    "test": "CSS Nu checker",
+    "passed": true
+  },
+  {
+    "test": "Product game-elden-ring",
+    "passed": true
+  },
+  {
+    "test": "Product game-cyberpunk-2077",
+    "passed": true
+  },
+  {
+    "test": "Product game-red-dead-redemption-2",
+    "passed": true
+  },
+  {
+    "test": "Product game-gta-v",
+    "passed": true
+  },
+  {
+    "test": "Product game-witcher-3",
+    "passed": true
+  },
+  {
+    "test": "Product game-god-of-war",
+    "passed": true
+  },
+  {
+    "test": "Product game-god-of-war-ragnarok",
+    "passed": true
+  },
+  {
+    "test": "Product game-ghost-of-tsushima",
+    "passed": true
+  },
+  {
+    "test": "Product game-horizon-forbidden-west",
+    "passed": true
+  },
+  {
+    "test": "Product game-spider-man-remastered",
+    "passed": true
+  },
+  {
+    "test": "Product game-spider-man-2",
+    "passed": true
+  },
+  {
+    "test": "Product game-ratchet-clank-rift-apart",
+    "passed": true
+  },
+  {
+    "test": "Product game-returnal",
+    "passed": true
+  },
+  {
+    "test": "Product game-last-of-us-part-1",
+    "passed": true
+  },
+  {
+    "test": "Product game-baldurs-gate-3",
+    "passed": true
+  },
+  {
+    "test": "Product game-starfield",
+    "passed": true
+  },
+  {
+    "test": "Product game-forza-horizon-5",
+    "passed": true
+  },
+  {
+    "test": "Product game-hades",
+    "passed": true
+  },
+  {
+    "test": "Product game-hades-2",
+    "passed": true
+  },
+  {
+    "test": "Product game-sekiro",
+    "passed": true
+  },
+  {
+    "test": "Product game-dark-souls-3",
+    "passed": true
+  },
+  {
+    "test": "Product game-monster-hunter-wilds",
+    "passed": true
+  },
+  {
+    "test": "Product game-monster-hunter-world",
+    "passed": true
+  },
+  {
+    "test": "Product game-resident-evil-4",
+    "passed": true
+  },
+  {
+    "test": "Product game-resident-evil-village",
+    "passed": true
+  },
+  {
+    "test": "Product game-black-myth-wukong",
+    "passed": true
+  },
+  {
+    "test": "Product game-hogwarts-legacy",
+    "passed": true
+  },
+  {
+    "test": "Product game-control",
+    "passed": true
+  },
+  {
+    "test": "Product game-dead-space",
+    "passed": true
+  },
+  {
+    "test": "Product game-jedi-survivor",
+    "passed": true
+  },
+  {
+    "test": "Product game-ea-fc-25",
+    "passed": true
+  },
+  {
+    "test": "Product game-forza-motorsport",
+    "passed": true
+  },
+  {
+    "test": "Product game-f1-24",
+    "passed": true
+  },
+  {
+    "test": "Product game-counter-strike-2",
+    "passed": true
+  },
+  {
+    "test": "Product game-apex-legends",
+    "passed": true
+  },
+  {
+    "test": "Product game-helldivers-2",
+    "passed": true
+  },
+  {
+    "test": "Product game-it-takes-two",
+    "passed": true
+  },
+  {
+    "test": "Product game-split-fiction",
+    "passed": true
+  },
+  {
+    "test": "Product game-stardew-valley",
+    "passed": true
+  },
+  {
+    "test": "Product game-civilization-6",
+    "passed": true
+  },
+  {
+    "test": "Product game-civilization-7",
+    "passed": true
+  },
+  {
+    "test": "Product game-total-war-warhammer-3",
+    "passed": true
+  },
+  {
+    "test": "Product game-age-of-empires-4",
+    "passed": true
+  },
+  {
+    "test": "Product game-flight-simulator-2024",
+    "passed": true
+  },
+  {
+    "test": "Product game-cities-skylines-2",
+    "passed": true
+  },
+  {
+    "test": "Product game-euro-truck-simulator-2",
+    "passed": true
+  },
+  {
+    "test": "Product game-silent-hill-2",
+    "passed": true
+  },
+  {
+    "test": "Product game-alien-isolation",
+    "passed": true
+  },
+  {
+    "test": "Product game-valheim",
+    "passed": true
+  },
+  {
+    "test": "Product game-subnautica",
+    "passed": true
+  },
+  {
+    "test": "Product game-sons-of-the-forest",
+    "passed": true
+  },
+  {
+    "test": "Product game-left-4-dead-2",
+    "passed": true
+  },
+  {
+    "test": "Product game-deep-rock-galactic",
+    "passed": true
+  },
+  {
+    "test": "Product game-diablo-4",
+    "passed": true
+  },
+  {
+    "test": "Product game-doom-the-dark-ages",
+    "passed": true
+  },
+  {
+    "test": "Product game-doom-eternal",
+    "passed": true
+  },
+  {
+    "test": "Product game-assassins-creed-shadows",
+    "passed": true
+  },
+  {
+    "test": "Product game-kingdom-come-2",
+    "passed": true
+  },
+  {
+    "test": "Product game-clair-obscur",
+    "passed": true
+  },
+  {
+    "test": "Product game-death-stranding",
+    "passed": true
+  },
+  {
+    "test": "Product game-street-fighter-6",
+    "passed": true
+  },
+  {
+    "test": "Product game-tekken-8",
+    "passed": true
+  },
+  {
+    "test": "Product game-sea-of-thieves",
+    "passed": true
+  },
+  {
+    "test": "Product game-halo-infinite",
+    "passed": true
+  },
+  {
+    "test": "Product game-final-fantasy-7-rebirth",
+    "passed": true
+  },
+  {
+    "test": "Product game-lies-of-p",
+    "passed": true
+  },
+  {
+    "test": "Product game-zelda-totk",
+    "passed": true
+  },
+  {
+    "test": "Product game-zelda-botw",
+    "passed": true
+  },
+  {
+    "test": "Product game-super-mario-odyssey",
+    "passed": true
+  },
+  {
+    "test": "Product game-super-mario-wonder",
+    "passed": true
+  },
+  {
+    "test": "Product game-animal-crossing-nh",
+    "passed": true
+  },
+  {
+    "test": "Product game-smash-ultimate",
+    "passed": true
+  },
+  {
+    "test": "Product game-mario-kart-world",
+    "passed": true
+  },
+  {
+    "test": "Product game-astro-bot",
+    "passed": true
+  },
+  {
+    "test": "Product game-gran-turismo-7",
+    "passed": true
+  },
+  {
+    "test": "Product console-ps5",
+    "passed": true
+  },
+  {
+    "test": "Product console-ps5-digital",
+    "passed": true
+  },
+  {
+    "test": "Product console-ps5-pro",
+    "passed": true
+  },
+  {
+    "test": "Product handheld-playstation-portal",
+    "passed": true
+  },
+  {
+    "test": "Product console-xbox-series-x",
+    "passed": true
+  },
+  {
+    "test": "Product console-xbox-series-s",
+    "passed": true
+  },
+  {
+    "test": "Product console-nintendo-switch",
+    "passed": true
+  },
+  {
+    "test": "Product console-nintendo-switch-oled",
+    "passed": true
+  },
+  {
+    "test": "Product handheld-nintendo-switch-lite",
+    "passed": true
+  },
+  {
+    "test": "Product console-nintendo-switch-2",
+    "passed": true
+  },
+  {
+    "test": "Product handheld-steam-deck-lcd",
+    "passed": true
+  },
+  {
+    "test": "Product handheld-steam-deck-oled",
+    "passed": true
+  },
+  {
+    "test": "Product handheld-asus-rog-ally",
+    "passed": true
+  },
+  {
+    "test": "Product handheld-asus-rog-ally-x",
+    "passed": true
+  },
+  {
+    "test": "Product handheld-lenovo-legion-go",
+    "passed": true
+  },
+  {
+    "test": "Product handheld-msi-claw",
+    "passed": true
+  },
+  {
+    "test": "Product handheld-asus-rog-xbox-ally-x",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-core-i5-13600k",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-ryzen-5-5600x",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-ryzen-5-9600x",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-ryzen-7-5800x3d",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-ryzen-7-7800x3d",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-ryzen-9-9950x",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-arc-a770",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-arc-b580",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-3060",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-3070",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-3080",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-3090",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-4070-super",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-4070",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-4090",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-5060-ti",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-5060",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-5070-ti",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-5090",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rx-6800-xt",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rx-7900-xt",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rx-7900-xtx",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rx-9060-xt",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rx-9070-xt",
+    "passed": true
+  },
+  {
+    "test": "Product mb-asrock-z890-steel-legend-wifi",
+    "passed": true
+  },
+  {
+    "test": "Product psu-bequiet-straight-power-12-1200w",
+    "passed": true
+  },
+  {
+    "test": "Product psu-nzxt-c850-v2",
+    "passed": true
+  },
+  {
+    "test": "Product psu-coolermaster-mwe-gold-650-v2",
+    "passed": true
+  },
+  {
+    "test": "Product psu-corsair-cx600m",
+    "passed": true
+  },
+  {
+    "test": "Product cooler-noctua-nh-d15",
+    "passed": true
+  },
+  {
+    "test": "Product cooler-bequiet-dark-rock-tf-2",
+    "passed": true
+  },
+  {
+    "test": "Product cooler-coolermaster-hyper-212-evo",
+    "passed": true
+  },
+  {
+    "test": "Product cooler-deepcool-ak400",
+    "passed": true
+  },
+  {
+    "test": "Product cooler-nzxt-kraken-x52",
+    "passed": true
+  },
+  {
+    "test": "Product case-lianli-o11-dynamic-evo-xl",
+    "passed": true
+  },
+  {
+    "test": "Product case-lianli-o11-dynamic-xl",
+    "passed": true
+  },
+  {
+    "test": "Product case-nzxt-h500i",
+    "passed": true
+  },
+  {
+    "test": "Product case-fractal-focus-g",
+    "passed": true
+  },
+  {
+    "test": "Product case-coolermaster-cosmos-c700p-black",
+    "passed": true
+  },
+  {
+    "test": "Product ram-corsair-vengeance-rgb-ddr5-6000-32gb",
+    "passed": true
+  },
+  {
+    "test": "Product ram-gskill-trident-z-ddr4-3200-16gb",
+    "passed": true
+  },
+  {
+    "test": "Product ram-patriot-viper-elite-ddr4-2133-16gb",
+    "passed": true
+  },
+  {
+    "test": "Product ram-hyperx-fury-rgb-ddr4-3200-32gb",
+    "passed": true
+  },
+  {
+    "test": "Product ram-corsair-vengeance-lpx-ddr4-2666-16gb",
+    "passed": true
+  },
+  {
+    "test": "Product ram-crucial-ballistix-sport-ddr4-2400-8gb",
+    "passed": true
+  },
+  {
+    "test": "Product ram-kingston-fury-impact-ddr5-5600-64gb",
+    "passed": true
+  },
+  {
+    "test": "Product ssd-samsung-990-pro-4tb",
+    "passed": true
+  },
+  {
+    "test": "Product ssd-samsung-990-evo-plus-2tb",
+    "passed": true
+  },
+  {
+    "test": "Product ssd-samsung-980-pro-1tb",
+    "passed": true
+  },
+  {
+    "test": "Product ssd-samsung-970-evo-plus-250gb",
+    "passed": true
+  },
+  {
+    "test": "Product ssd-samsung-t7-shield-4tb",
+    "passed": true
+  },
+  {
+    "test": "Product ssd-wd-black-sn850x-8tb",
+    "passed": true
+  },
+  {
+    "test": "Product ssd-kingston-nv2-2tb",
+    "passed": true
+  },
+  {
+    "test": "Product ssd-samsung-870-qvo-8tb",
+    "passed": true
+  },
+  {
+    "test": "Product ssd-samsung-t9-4tb",
+    "passed": true
+  },
+  {
+    "test": "Product ssd-samsung-t5-evo-8tb",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-5080",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-5070",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-4080-super",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-4080",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-4070-ti-super",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rx-7800-xt",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rx-7600",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-ryzen-9-9950x3d",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-ryzen-7-9700x",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-ryzen-5-7600",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-core-ultra-9-285k",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-core-ultra-7-265k",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-core-i9-14900k",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-core-i7-13700k",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-core-i7-12700k",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-ryzen-7-7700x",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-ryzen-9-7900x",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-ryzen-7-5700x",
+    "passed": true
+  },
+  {
+    "test": "Product mb-asus-rog-strix-x870e-e-gaming-wifi",
+    "passed": true
+  },
+  {
+    "test": "Product mb-asus-rog-crosshair-x870e-hero",
+    "passed": true
+  },
+  {
+    "test": "Product mb-asus-tuf-gaming-x870-plus-wifi",
+    "passed": true
+  },
+  {
+    "test": "Product mb-asus-rog-strix-b850-f-gaming-wifi",
+    "passed": true
+  },
+  {
+    "test": "Product mb-asus-rog-strix-z890-e-gaming-wifi",
+    "passed": true
+  },
+  {
+    "test": "Product mb-asus-rog-maximus-z890-hero",
+    "passed": true
+  },
+  {
+    "test": "Product mb-asus-rog-strix-z790-e-gaming-wifi-ii",
+    "passed": true
+  },
+  {
+    "test": "Product mb-asrock-z890-taichi",
+    "passed": true
+  },
+  {
+    "test": "Product mb-asus-rog-strix-b860-f-gaming-wifi",
+    "passed": true
+  },
+  {
+    "test": "Product case-corsair-4000d-airflow",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-4060",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-4060-ti",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rx-9070",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rx-7700-xt",
+    "passed": true
+  },
+  {
+    "test": "Product cpu-ryzen-7-9800x3d",
+    "passed": true
+  },
+  {
+    "test": "Product gpu-rtx-4070-ti",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-msi-mpg-272urx-qd-oled",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-msi-mag-272up-qd-oled-x24",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-msi-optix-mpg341cqr",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-asus-rog-strix-xg32vqr",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-gigabyte-aorus-ad27qd",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-acer-nitro-xv322qk-v",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-acer-nitro-vg270",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-asus-zenscreen-mb16ac",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-acer-gd245hq",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-eizo-foris-fg2421",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-lg-32gs95ue",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-lg-45gr95qe",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-lg-27gr95qe",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-lg-39gs95qe",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-lg-27gl850",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-samsung-c27f591",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-asus-rog-swift-oled-pg32ucdm",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-asus-rog-swift-oled-pg27aqdm",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-asus-rog-strix-oled-xg27aqdmg",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-asus-rog-swift-oled-pg27ucdm",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-asus-rog-swift-oled-pg34wcdm",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-asus-rog-swift-oled-pg49wcd",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-asus-rog-swift-pro-pg248qp",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-asus-rog-swift-pg27aqn",
+    "passed": true
+  },
+  {
+    "test": "Product monitor-asus-rog-strix-xg27acs",
+    "passed": true
+  },
+  {
+    "test": "Product accessory-ps-vr2",
+    "passed": true
+  },
+  {
+    "test": "Product controller-dualsense",
+    "passed": true
+  },
+  {
+    "test": "Product controller-dualsense-edge",
+    "passed": true
+  },
+  {
+    "test": "Product controller-xbox-elite-series-2",
+    "passed": true
+  },
+  {
+    "test": "Product controller-switch-pro",
+    "passed": true
+  },
+  {
+    "test": "Product controller-joy-con",
+    "passed": true
+  },
+  {
+    "test": "Product controller-steam-controller-2026",
+    "passed": true
+  },
+  {
+    "test": "Product controller-8bitdo-pro-2",
+    "passed": true
+  },
+  {
+    "test": "Product controller-8bitdo-ultimate-2c",
+    "passed": true
+  },
+  {
+    "test": "Product controller-xbox-wireless",
+    "passed": true
+  },
+  {
+    "test": "Product controller-switch-2-pro",
+    "passed": true
+  },
+  {
+    "test": "Product controller-turtle-beach-stealth-ultra",
+    "passed": true
+  },
+  {
+    "test": "Product wheel-logitech-g29",
+    "passed": true
+  },
+  {
+    "test": "Product wheel-logitech-g923",
+    "passed": true
+  },
+  {
+    "test": "Product chair-thermaltake-argent-e700",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-corsair-k65-rgb",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-keychron-k4",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-keychron-k8-non-backlight",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-keychron-q6",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-logitech-g512-x-98",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-razer-blackwidow-chroma",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-razer-blackwidow-v4-75",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-razer-ornata-chroma",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-steelseries-apex-5",
+    "passed": true
+  },
+  {
+    "test": "Product mouse-logitech-g-pro-x-superlight-2",
+    "passed": true
+  },
+  {
+    "test": "Product mouse-logitech-g305-lightspeed",
+    "passed": true
+  },
+  {
+    "test": "Product mouse-logitech-g305-x-superlight",
+    "passed": true
+  },
+  {
+    "test": "Product mouse-logitech-g403-prodigy",
+    "passed": true
+  },
+  {
+    "test": "Product mouse-logitech-g502-hero",
+    "passed": true
+  },
+  {
+    "test": "Product mouse-logitech-g502-x-plus",
+    "passed": true
+  },
+  {
+    "test": "Product mouse-logitech-g900-chaos-spectrum",
+    "passed": true
+  },
+  {
+    "test": "Product mouse-logitech-g903-lightspeed",
+    "passed": true
+  },
+  {
+    "test": "Product mouse-razer-basilisk-v3",
+    "passed": true
+  },
+  {
+    "test": "Product mouse-razer-deathadder-elite",
+    "passed": true
+  },
+  {
+    "test": "Product mouse-razer-deathadder-v2-pro",
+    "passed": true
+  },
+  {
+    "test": "Product mouse-razer-lancehead-te",
+    "passed": true
+  },
+  {
+    "test": "Product mouse-razer-mamba-te",
+    "passed": true
+  },
+  {
+    "test": "Product mouse-razer-naga-chroma",
+    "passed": true
+  },
+  {
+    "test": "Product headset-razer-manowar-7-1",
+    "passed": true
+  },
+  {
+    "test": "Product headset-logitech-g733",
+    "passed": true
+  },
+  {
+    "test": "Product headset-logitech-g35",
+    "passed": true
+  },
+  {
+    "test": "Product headset-logitech-g230",
+    "passed": true
+  },
+  {
+    "test": "Product headset-asus-rog-delta-gundam",
+    "passed": true
+  },
+  {
+    "test": "Product microphone-blue-yeti",
+    "passed": true
+  },
+  {
+    "test": "Product microphone-elgato-wave-3",
+    "passed": true
+  },
+  {
+    "test": "Product microphone-rode-nt-usb",
+    "passed": true
+  },
+  {
+    "test": "Product headset-asus-rog-delta-ii",
+    "passed": true
+  },
+  {
+    "test": "Product headset-asus-rog-pelta",
+    "passed": true
+  },
+  {
+    "test": "Product headset-asus-rog-fusion-ii-500",
+    "passed": true
+  },
+  {
+    "test": "Product headset-asus-rog-delta-s",
+    "passed": true
+  },
+  {
+    "test": "Product headset-asus-rog-delta-s-animate",
+    "passed": true
+  },
+  {
+    "test": "Product headset-asus-rog-delta-s-core",
+    "passed": true
+  },
+  {
+    "test": "Product headset-asus-rog-strix-go-core",
+    "passed": true
+  },
+  {
+    "test": "Product headset-asus-rog-strix-go-2-4",
+    "passed": true
+  },
+  {
+    "test": "Product headset-creative-sound-blasterx-h5",
+    "passed": true
+  },
+  {
+    "test": "Product headset-steelseries-3h",
+    "passed": true
+  },
+  {
+    "test": "Product microphone-shure-mv7",
+    "passed": true
+  },
+  {
+    "test": "Product microphone-shure-sm7b",
+    "passed": true
+  },
+  {
+    "test": "Product controller-scuf-envision-pro",
+    "passed": true
+  },
+  {
+    "test": "Product controller-xbox-adaptive-controller",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-corsair-gaming-k70-rgb",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-ducky-shine-3",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-logitech-g316-x-98",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-logitech-g515-lightspeed-tkl",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-logitech-g910-orion-spectrum",
+    "passed": true
+  },
+  {
+    "test": "Product keyboard-steelseries-apex-pro",
+    "passed": true
+  },
+  {
+    "test": "Product wheel-hori-mario-kart-pro-deluxe",
+    "passed": true
+  },
+  {
+    "test": "Product wheel-thrustmaster-tx-leather",
+    "passed": true
+  },
+  {
+    "test": "1440 keyboard skip",
+    "passed": true
+  },
+  {
+    "test": "1440 spotlight",
+    "passed": true
+  },
+  {
+    "test": "1440 global search",
+    "passed": true
+  },
+  {
+    "test": "1440 filters",
+    "passed": true
+  },
+  {
+    "test": "1440 persistent mixed basket",
+    "passed": true
+  },
+  {
+    "test": "1440 quantity -1",
+    "passed": true
+  },
+  {
+    "test": "1440 quantity 999",
+    "passed": true
+  },
+  {
+    "test": "1440 quantity 2",
+    "passed": true
+  },
+  {
+    "test": "1440 reject coupon",
+    "passed": true
+  },
+  {
+    "test": "1440 discount tax shipping",
+    "passed": true
+  },
+  {
+    "test": "1440 empty focus",
+    "passed": true
+  },
+  {
+    "test": "1440 invalid fields",
+    "passed": true
+  },
+  {
+    "test": "1440 one order, empty cart, no personal fields",
+    "passed": true
+  },
+  {
+    "test": "1440 wishlist",
+    "passed": true
+  },
+  {
+    "test": "1440 clear wishlist",
+    "passed": true
+  },
+  {
+    "test": "1440 reject markup",
+    "passed": true
+  },
+  {
+    "test": "1440 local contact",
+    "passed": true
+  },
+  {
+    "test": "1440 bad product",
+    "passed": true
+  },
+  {
+    "test": "1440 compare game",
+    "passed": true
+  },
+  {
+    "test": "1440 compare console",
+    "passed": true
+  },
+  {
+    "test": "1440 compare handheld",
+    "passed": true
+  },
+  {
+    "test": "1440 compare cpu",
+    "passed": true
+  },
+  {
+    "test": "1440 compare gpu",
+    "passed": true
+  },
+  {
+    "test": "1440 compare motherboard",
+    "passed": true
+  },
+  {
+    "test": "1440 compare psu",
+    "passed": true
+  },
+  {
+    "test": "1440 compare cooler",
+    "passed": true
+  },
+  {
+    "test": "1440 compare case",
+    "passed": true
+  },
+  {
+    "test": "1440 compare ram",
+    "passed": true
+  },
+  {
+    "test": "1440 compare ssd",
+    "passed": true
+  },
+  {
+    "test": "1440 compare monitor",
+    "passed": true
+  },
+  {
+    "test": "1440 compare controller",
+    "passed": true
+  },
+  {
+    "test": "1440 compare wheel",
+    "passed": true
+  },
+  {
+    "test": "1440 compare keyboard",
+    "passed": true
+  },
+  {
+    "test": "1440 compare mouse",
+    "passed": true
+  },
+  {
+    "test": "1440 compare headset",
+    "passed": true
+  },
+  {
+    "test": "1440 compare microphone",
+    "passed": true
+  },
+  {
+    "test": "1440 invalid and duplicate IDs",
+    "passed": true
+  },
+  {
+    "test": "1440 missing, percent, zero baseline",
+    "passed": true
+  },
+  {
+    "test": "1440 differences",
+    "passed": true
+  },
+  {
+    "test": "1440 mixed general only",
+    "passed": true
+  },
+  {
+    "test": "1440 shared order",
+    "passed": true
+  },
+  {
+    "test": "1440 restore comparison",
+    "passed": true
+  },
+  {
+    "test": "1440 recommendation",
+    "passed": true
+  },
+  {
+    "test": "1440 free game filter",
+    "passed": true
+  },
+  {
+    "test": "1440 price sort",
+    "passed": true
+  },
+  {
+    "test": "1440 sale sort and countdown",
+    "passed": true
+  },
+  {
+    "test": "1440 sold out",
+    "passed": true
+  },
+  {
+    "test": "1440 card comparison",
+    "passed": true
+  },
+  {
+    "test": "1440 reject duplicate button",
+    "passed": true
+  },
+  {
+    "test": "1440 group filter",
+    "passed": true
+  },
+  {
+    "test": "1440 collapse",
+    "passed": true
+  },
+  {
+    "test": "1440 delete cart item",
+    "passed": true
+  },
+  {
+    "test": "1440 same suite GPU recommendation",
+    "passed": true
+  },
+  {
+    "test": "1440 no unsupported winner",
+    "passed": true
+  },
+  {
+    "test": "1440 zero missing result",
+    "passed": true
+  },
+  {
+    "test": "1440 related available alongside sold out",
+    "passed": true
+  },
+  {
+    "test": "1440 three item cap",
+    "passed": true
+  },
+  {
+    "test": "1440 empty cart message",
+    "passed": true
+  },
+  {
+    "test": "1440 empty checkout blocked",
+    "passed": true
+  },
+  {
+    "test": "1440 empty results",
+    "passed": true
+  },
+  {
+    "test": "1440 keyboard field order",
+    "passed": true
+  },
+  {
+    "test": "1440 persist RTL and theme",
+    "passed": true
+  },
+  {
+    "test": "1440 clear comparison",
+    "passed": true
+  },
+  {
+    "test": "1440 corruption and expiry",
+    "passed": true
+  },
+  {
+    "test": "320 keyboard skip",
+    "passed": true
+  },
+  {
+    "test": "320 spotlight",
+    "passed": true
+  },
+  {
+    "test": "320 global search",
+    "passed": true
+  },
+  {
+    "test": "320 filters",
+    "passed": true
+  },
+  {
+    "test": "320 persistent mixed basket",
+    "passed": true
+  },
+  {
+    "test": "320 quantity -1",
+    "passed": true
+  },
+  {
+    "test": "320 quantity 999",
+    "passed": true
+  },
+  {
+    "test": "320 quantity 2",
+    "passed": true
+  },
+  {
+    "test": "320 reject coupon",
+    "passed": true
+  },
+  {
+    "test": "320 discount tax shipping",
+    "passed": true
+  },
+  {
+    "test": "320 empty focus",
+    "passed": true
+  },
+  {
+    "test": "320 invalid fields",
+    "passed": true
+  },
+  {
+    "test": "320 one order, empty cart, no personal fields",
+    "passed": true
+  },
+  {
+    "test": "320 wishlist",
+    "passed": true
+  },
+  {
+    "test": "320 clear wishlist",
+    "passed": true
+  },
+  {
+    "test": "320 reject markup",
+    "passed": true
+  },
+  {
+    "test": "320 local contact",
+    "passed": true
+  },
+  {
+    "test": "320 bad product",
+    "passed": true
+  },
+  {
+    "test": "320 compare game",
+    "passed": true
+  },
+  {
+    "test": "320 compare console",
+    "passed": true
+  },
+  {
+    "test": "320 compare handheld",
+    "passed": true
+  },
+  {
+    "test": "320 compare cpu",
+    "passed": true
+  },
+  {
+    "test": "320 compare gpu",
+    "passed": true
+  },
+  {
+    "test": "320 compare motherboard",
+    "passed": true
+  },
+  {
+    "test": "320 compare psu",
+    "passed": true
+  },
+  {
+    "test": "320 compare cooler",
+    "passed": true
+  },
+  {
+    "test": "320 compare case",
+    "passed": true
+  },
+  {
+    "test": "320 compare ram",
+    "passed": true
+  },
+  {
+    "test": "320 compare ssd",
+    "passed": true
+  },
+  {
+    "test": "320 compare monitor",
+    "passed": true
+  },
+  {
+    "test": "320 compare controller",
+    "passed": true
+  },
+  {
+    "test": "320 compare wheel",
+    "passed": true
+  },
+  {
+    "test": "320 compare keyboard",
+    "passed": true
+  },
+  {
+    "test": "320 compare mouse",
+    "passed": true
+  },
+  {
+    "test": "320 compare headset",
+    "passed": true
+  },
+  {
+    "test": "320 compare microphone",
+    "passed": true
+  },
+  {
+    "test": "320 invalid and duplicate IDs",
+    "passed": true
+  },
+  {
+    "test": "320 missing, percent, zero baseline",
+    "passed": true
+  },
+  {
+    "test": "320 differences",
+    "passed": true
+  },
+  {
+    "test": "320 mixed general only",
+    "passed": true
+  },
+  {
+    "test": "320 shared order",
+    "passed": true
+  },
+  {
+    "test": "320 restore comparison",
+    "passed": true
+  },
+  {
+    "test": "320 recommendation",
+    "passed": true
+  },
+  {
+    "test": "320 free game filter",
+    "passed": true
+  },
+  {
+    "test": "320 price sort",
+    "passed": true
+  },
+  {
+    "test": "320 sale sort and countdown",
+    "passed": true
+  },
+  {
+    "test": "320 sold out",
+    "passed": true
+  },
+  {
+    "test": "320 card comparison",
+    "passed": true
+  },
+  {
+    "test": "320 reject duplicate button",
+    "passed": true
+  },
+  {
+    "test": "320 group filter",
+    "passed": true
+  },
+  {
+    "test": "320 collapse",
+    "passed": true
+  },
+  {
+    "test": "320 delete cart item",
+    "passed": true
+  },
+  {
+    "test": "320 mobile menu",
+    "passed": true
+  },
+  {
+    "test": "320 same suite GPU recommendation",
+    "passed": true
+  },
+  {
+    "test": "320 no unsupported winner",
+    "passed": true
+  },
+  {
+    "test": "320 zero missing result",
+    "passed": true
+  },
+  {
+    "test": "320 related available alongside sold out",
+    "passed": true
+  },
+  {
+    "test": "320 three item cap",
+    "passed": true
+  },
+  {
+    "test": "320 empty cart message",
+    "passed": true
+  },
+  {
+    "test": "320 empty checkout blocked",
+    "passed": true
+  },
+  {
+    "test": "320 empty results",
+    "passed": true
+  },
+  {
+    "test": "320 keyboard field order",
+    "passed": true
+  },
+  {
+    "test": "320 persist RTL and theme",
+    "passed": true
+  },
+  {
+    "test": "320 clear comparison",
+    "passed": true
+  },
+  {
+    "test": "320 corruption and expiry",
+    "passed": true
+  },
+  {
+    "test": "Browser console and page exceptions",
+    "passed": true
+  }
+]

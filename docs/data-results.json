@@ -1,0 +1,1389 @@
+{
+  "summary": {
+    "products": 275,
+    "byCategory": {
+      "game": 75,
+      "console": 8,
+      "handheld": 9,
+      "cpu": 18,
+      "gpu": 30,
+      "motherboard": 10,
+      "psu": 4,
+      "cooler": 5,
+      "case": 6,
+      "ram": 7,
+      "ssd": 10,
+      "monitor": 25,
+      "accessory": 1,
+      "controller": 13,
+      "wheel": 4,
+      "chair": 1,
+      "keyboard": 15,
+      "mouse": 14,
+      "headset": 15,
+      "microphone": 5
+    },
+    "specValues": 5117,
+    "sources": 678,
+    "benchmarkSuites": 9,
+    "benchmarkResultsMapped": 213,
+    "games": 75,
+    "gamesWithCriticScore": 75,
+    "gamesWithPlaytime": 38,
+    "gamesWithArabicInfo": 66,
+    "averageCoverage": 70
+  },
+  "total": 337,
+  "passed": 337,
+  "failed": 0,
+  "results": [
+    {
+      "test": "catalogue has products",
+      "passed": true
+    },
+    {
+      "test": "no fake 'Zone Labs' products remain",
+      "passed": true
+    },
+    {
+      "test": "no placeholder text (lorem/TBD/xxx)",
+      "passed": true
+    },
+    {
+      "test": "product ids unique",
+      "passed": true
+    },
+    {
+      "test": "product game-elden-ring data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-cyberpunk-2077 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-red-dead-redemption-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-gta-v data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-witcher-3 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-god-of-war data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-god-of-war-ragnarok data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-ghost-of-tsushima data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-horizon-forbidden-west data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-spider-man-remastered data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-spider-man-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-ratchet-clank-rift-apart data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-returnal data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-last-of-us-part-1 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-baldurs-gate-3 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-starfield data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-forza-horizon-5 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-hades data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-hades-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-sekiro data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-dark-souls-3 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-monster-hunter-wilds data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-monster-hunter-world data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-resident-evil-4 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-resident-evil-village data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-black-myth-wukong data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-hogwarts-legacy data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-control data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-dead-space data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-jedi-survivor data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-ea-fc-25 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-forza-motorsport data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-f1-24 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-counter-strike-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-apex-legends data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-helldivers-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-it-takes-two data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-split-fiction data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-stardew-valley data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-civilization-6 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-civilization-7 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-total-war-warhammer-3 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-age-of-empires-4 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-flight-simulator-2024 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-cities-skylines-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-euro-truck-simulator-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-silent-hill-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-alien-isolation data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-valheim data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-subnautica data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-sons-of-the-forest data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-left-4-dead-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-deep-rock-galactic data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-diablo-4 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-doom-the-dark-ages data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-doom-eternal data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-assassins-creed-shadows data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-kingdom-come-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-clair-obscur data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-death-stranding data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-street-fighter-6 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-tekken-8 data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-sea-of-thieves data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-halo-infinite data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-final-fantasy-7-rebirth data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-lies-of-p data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-zelda-totk data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-zelda-botw data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-super-mario-odyssey data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-super-mario-wonder data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-animal-crossing-nh data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-smash-ultimate data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-mario-kart-world data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-astro-bot data rules",
+      "passed": true
+    },
+    {
+      "test": "product game-gran-turismo-7 data rules",
+      "passed": true
+    },
+    {
+      "test": "product console-ps5 data rules",
+      "passed": true
+    },
+    {
+      "test": "product console-ps5-digital data rules",
+      "passed": true
+    },
+    {
+      "test": "product console-ps5-pro data rules",
+      "passed": true
+    },
+    {
+      "test": "product handheld-playstation-portal data rules",
+      "passed": true
+    },
+    {
+      "test": "product console-xbox-series-x data rules",
+      "passed": true
+    },
+    {
+      "test": "product console-xbox-series-s data rules",
+      "passed": true
+    },
+    {
+      "test": "product console-nintendo-switch data rules",
+      "passed": true
+    },
+    {
+      "test": "product console-nintendo-switch-oled data rules",
+      "passed": true
+    },
+    {
+      "test": "product handheld-nintendo-switch-lite data rules",
+      "passed": true
+    },
+    {
+      "test": "product console-nintendo-switch-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product handheld-steam-deck-lcd data rules",
+      "passed": true
+    },
+    {
+      "test": "product handheld-steam-deck-oled data rules",
+      "passed": true
+    },
+    {
+      "test": "product handheld-asus-rog-ally data rules",
+      "passed": true
+    },
+    {
+      "test": "product handheld-asus-rog-ally-x data rules",
+      "passed": true
+    },
+    {
+      "test": "product handheld-lenovo-legion-go data rules",
+      "passed": true
+    },
+    {
+      "test": "product handheld-msi-claw data rules",
+      "passed": true
+    },
+    {
+      "test": "product handheld-asus-rog-xbox-ally-x data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-core-i5-13600k data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-ryzen-5-5600x data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-ryzen-5-9600x data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-ryzen-7-5800x3d data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-ryzen-7-7800x3d data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-ryzen-9-9950x data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-arc-a770 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-arc-b580 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-3060 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-3070 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-3080 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-3090 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-4070-super data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-4070 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-4090 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-5060-ti data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-5060 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-5070-ti data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-5090 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rx-6800-xt data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rx-7900-xt data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rx-7900-xtx data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rx-9060-xt data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rx-9070-xt data rules",
+      "passed": true
+    },
+    {
+      "test": "product mb-asrock-z890-steel-legend-wifi data rules",
+      "passed": true
+    },
+    {
+      "test": "product psu-bequiet-straight-power-12-1200w data rules",
+      "passed": true
+    },
+    {
+      "test": "product psu-nzxt-c850-v2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product psu-coolermaster-mwe-gold-650-v2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product psu-corsair-cx600m data rules",
+      "passed": true
+    },
+    {
+      "test": "product cooler-noctua-nh-d15 data rules",
+      "passed": true
+    },
+    {
+      "test": "product cooler-bequiet-dark-rock-tf-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product cooler-coolermaster-hyper-212-evo data rules",
+      "passed": true
+    },
+    {
+      "test": "product cooler-deepcool-ak400 data rules",
+      "passed": true
+    },
+    {
+      "test": "product cooler-nzxt-kraken-x52 data rules",
+      "passed": true
+    },
+    {
+      "test": "product case-lianli-o11-dynamic-evo-xl data rules",
+      "passed": true
+    },
+    {
+      "test": "product case-lianli-o11-dynamic-xl data rules",
+      "passed": true
+    },
+    {
+      "test": "product case-nzxt-h500i data rules",
+      "passed": true
+    },
+    {
+      "test": "product case-fractal-focus-g data rules",
+      "passed": true
+    },
+    {
+      "test": "product case-coolermaster-cosmos-c700p-black data rules",
+      "passed": true
+    },
+    {
+      "test": "product ram-corsair-vengeance-rgb-ddr5-6000-32gb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ram-gskill-trident-z-ddr4-3200-16gb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ram-patriot-viper-elite-ddr4-2133-16gb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ram-hyperx-fury-rgb-ddr4-3200-32gb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ram-corsair-vengeance-lpx-ddr4-2666-16gb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ram-crucial-ballistix-sport-ddr4-2400-8gb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ram-kingston-fury-impact-ddr5-5600-64gb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ssd-samsung-990-pro-4tb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ssd-samsung-990-evo-plus-2tb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ssd-samsung-980-pro-1tb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ssd-samsung-970-evo-plus-250gb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ssd-samsung-t7-shield-4tb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ssd-wd-black-sn850x-8tb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ssd-kingston-nv2-2tb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ssd-samsung-870-qvo-8tb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ssd-samsung-t9-4tb data rules",
+      "passed": true
+    },
+    {
+      "test": "product ssd-samsung-t5-evo-8tb data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-5080 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-5070 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-4080-super data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-4080 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-4070-ti-super data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rx-7800-xt data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rx-7600 data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-ryzen-9-9950x3d data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-ryzen-7-9700x data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-ryzen-5-7600 data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-core-ultra-9-285k data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-core-ultra-7-265k data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-core-i9-14900k data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-core-i7-13700k data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-core-i7-12700k data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-ryzen-7-7700x data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-ryzen-9-7900x data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-ryzen-7-5700x data rules",
+      "passed": true
+    },
+    {
+      "test": "product mb-asus-rog-strix-x870e-e-gaming-wifi data rules",
+      "passed": true
+    },
+    {
+      "test": "product mb-asus-rog-crosshair-x870e-hero data rules",
+      "passed": true
+    },
+    {
+      "test": "product mb-asus-tuf-gaming-x870-plus-wifi data rules",
+      "passed": true
+    },
+    {
+      "test": "product mb-asus-rog-strix-b850-f-gaming-wifi data rules",
+      "passed": true
+    },
+    {
+      "test": "product mb-asus-rog-strix-z890-e-gaming-wifi data rules",
+      "passed": true
+    },
+    {
+      "test": "product mb-asus-rog-maximus-z890-hero data rules",
+      "passed": true
+    },
+    {
+      "test": "product mb-asus-rog-strix-z790-e-gaming-wifi-ii data rules",
+      "passed": true
+    },
+    {
+      "test": "product mb-asrock-z890-taichi data rules",
+      "passed": true
+    },
+    {
+      "test": "product mb-asus-rog-strix-b860-f-gaming-wifi data rules",
+      "passed": true
+    },
+    {
+      "test": "product case-corsair-4000d-airflow data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-4060 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-4060-ti data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rx-9070 data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rx-7700-xt data rules",
+      "passed": true
+    },
+    {
+      "test": "product cpu-ryzen-7-9800x3d data rules",
+      "passed": true
+    },
+    {
+      "test": "product gpu-rtx-4070-ti data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-msi-mpg-272urx-qd-oled data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-msi-mag-272up-qd-oled-x24 data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-msi-optix-mpg341cqr data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-asus-rog-strix-xg32vqr data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-gigabyte-aorus-ad27qd data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-acer-nitro-xv322qk-v data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-acer-nitro-vg270 data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-asus-zenscreen-mb16ac data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-acer-gd245hq data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-eizo-foris-fg2421 data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-lg-32gs95ue data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-lg-45gr95qe data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-lg-27gr95qe data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-lg-39gs95qe data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-lg-27gl850 data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-samsung-c27f591 data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-asus-rog-swift-oled-pg32ucdm data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-asus-rog-swift-oled-pg27aqdm data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-asus-rog-strix-oled-xg27aqdmg data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-asus-rog-swift-oled-pg27ucdm data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-asus-rog-swift-oled-pg34wcdm data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-asus-rog-swift-oled-pg49wcd data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-asus-rog-swift-pro-pg248qp data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-asus-rog-swift-pg27aqn data rules",
+      "passed": true
+    },
+    {
+      "test": "product monitor-asus-rog-strix-xg27acs data rules",
+      "passed": true
+    },
+    {
+      "test": "product accessory-ps-vr2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product controller-dualsense data rules",
+      "passed": true
+    },
+    {
+      "test": "product controller-dualsense-edge data rules",
+      "passed": true
+    },
+    {
+      "test": "product controller-xbox-elite-series-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product controller-switch-pro data rules",
+      "passed": true
+    },
+    {
+      "test": "product controller-joy-con data rules",
+      "passed": true
+    },
+    {
+      "test": "product controller-steam-controller-2026 data rules",
+      "passed": true
+    },
+    {
+      "test": "product controller-8bitdo-pro-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product controller-8bitdo-ultimate-2c data rules",
+      "passed": true
+    },
+    {
+      "test": "product controller-xbox-wireless data rules",
+      "passed": true
+    },
+    {
+      "test": "product controller-switch-2-pro data rules",
+      "passed": true
+    },
+    {
+      "test": "product controller-turtle-beach-stealth-ultra data rules",
+      "passed": true
+    },
+    {
+      "test": "product wheel-logitech-g29 data rules",
+      "passed": true
+    },
+    {
+      "test": "product wheel-logitech-g923 data rules",
+      "passed": true
+    },
+    {
+      "test": "product chair-thermaltake-argent-e700 data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-corsair-k65-rgb data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-keychron-k4 data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-keychron-k8-non-backlight data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-keychron-q6 data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-logitech-g512-x-98 data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-razer-blackwidow-chroma data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-razer-blackwidow-v4-75 data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-razer-ornata-chroma data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-steelseries-apex-5 data rules",
+      "passed": true
+    },
+    {
+      "test": "product mouse-logitech-g-pro-x-superlight-2 data rules",
+      "passed": true
+    },
+    {
+      "test": "product mouse-logitech-g305-lightspeed data rules",
+      "passed": true
+    },
+    {
+      "test": "product mouse-logitech-g305-x-superlight data rules",
+      "passed": true
+    },
+    {
+      "test": "product mouse-logitech-g403-prodigy data rules",
+      "passed": true
+    },
+    {
+      "test": "product mouse-logitech-g502-hero data rules",
+      "passed": true
+    },
+    {
+      "test": "product mouse-logitech-g502-x-plus data rules",
+      "passed": true
+    },
+    {
+      "test": "product mouse-logitech-g900-chaos-spectrum data rules",
+      "passed": true
+    },
+    {
+      "test": "product mouse-logitech-g903-lightspeed data rules",
+      "passed": true
+    },
+    {
+      "test": "product mouse-razer-basilisk-v3 data rules",
+      "passed": true
+    },
+    {
+      "test": "product mouse-razer-deathadder-elite data rules",
+      "passed": true
+    },
+    {
+      "test": "product mouse-razer-deathadder-v2-pro data rules",
+      "passed": true
+    },
+    {
+      "test": "product mouse-razer-lancehead-te data rules",
+      "passed": true
+    },
+    {
+      "test": "product mouse-razer-mamba-te data rules",
+      "passed": true
+    },
+    {
+      "test": "product mouse-razer-naga-chroma data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-razer-manowar-7-1 data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-logitech-g733 data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-logitech-g35 data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-logitech-g230 data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-asus-rog-delta-gundam data rules",
+      "passed": true
+    },
+    {
+      "test": "product microphone-blue-yeti data rules",
+      "passed": true
+    },
+    {
+      "test": "product microphone-elgato-wave-3 data rules",
+      "passed": true
+    },
+    {
+      "test": "product microphone-rode-nt-usb data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-asus-rog-delta-ii data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-asus-rog-pelta data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-asus-rog-fusion-ii-500 data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-asus-rog-delta-s data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-asus-rog-delta-s-animate data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-asus-rog-delta-s-core data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-asus-rog-strix-go-core data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-asus-rog-strix-go-2-4 data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-creative-sound-blasterx-h5 data rules",
+      "passed": true
+    },
+    {
+      "test": "product headset-steelseries-3h data rules",
+      "passed": true
+    },
+    {
+      "test": "product microphone-shure-mv7 data rules",
+      "passed": true
+    },
+    {
+      "test": "product microphone-shure-sm7b data rules",
+      "passed": true
+    },
+    {
+      "test": "product controller-scuf-envision-pro data rules",
+      "passed": true
+    },
+    {
+      "test": "product controller-xbox-adaptive-controller data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-corsair-gaming-k70-rgb data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-ducky-shine-3 data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-logitech-g316-x-98 data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-logitech-g515-lightspeed-tkl data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-logitech-g910-orion-spectrum data rules",
+      "passed": true
+    },
+    {
+      "test": "product keyboard-steelseries-apex-pro data rules",
+      "passed": true
+    },
+    {
+      "test": "product wheel-hori-mario-kart-pro-deluxe data rules",
+      "passed": true
+    },
+    {
+      "test": "product wheel-thrustmaster-tx-leather data rules",
+      "passed": true
+    },
+    {
+      "test": "review scores stay on their original scales",
+      "passed": true
+    },
+    {
+      "test": "playtime: main ≤ main+extras ≤ completionist, all > 0",
+      "passed": true
+    },
+    {
+      "test": "every game has a genre and a platform",
+      "passed": true
+    },
+    {
+      "test": "playtime always cites its source",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-raster-1080p: documented source and conditions",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-raster-1080p: results only for catalogue products of one group",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-raster-1080p: values are positive numbers",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-raster-1440p: documented source and conditions",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-raster-1440p: results only for catalogue products of one group",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-raster-1440p: values are positive numbers",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-raster-4k: documented source and conditions",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-raster-4k: results only for catalogue products of one group",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-raster-4k: values are positive numbers",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-rt-1080p: documented source and conditions",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-rt-1080p: results only for catalogue products of one group",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-rt-1080p: values are positive numbers",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-rt-1440p: documented source and conditions",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-rt-1440p: results only for catalogue products of one group",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-rt-1440p: values are positive numbers",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-rt-4k: documented source and conditions",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-rt-4k: results only for catalogue products of one group",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-gpu-rt-4k: values are positive numbers",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-cpu-gaming-1080p: documented source and conditions",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-cpu-gaming-1080p: results only for catalogue products of one group",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-cpu-gaming-1080p: values are positive numbers",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-cpu-single: documented source and conditions",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-cpu-single: results only for catalogue products of one group",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-cpu-single: values are positive numbers",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-cpu-multi: documented source and conditions",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-cpu-multi: results only for catalogue products of one group",
+      "passed": true
+    },
+    {
+      "test": "benchmark toms-cpu-multi: values are positive numbers",
+      "passed": true
+    },
+    {
+      "test": "every UI string has English and Arabic text",
+      "passed": true
+    },
+    {
+      "test": "every t(\"key\") used in the code exists in the dictionary",
+      "passed": true
+    },
+    {
+      "test": "every dynamic translation key (goal./src./kind./page./err.) exists",
+      "passed": true
+    },
+    {
+      "test": "every spec section and field has English and Arabic labels",
+      "passed": true
+    },
+    {
+      "test": "every category has English and Arabic names",
+      "passed": true
+    },
+    {
+      "test": "engine: delta(32,16) = +16 (100%)",
+      "passed": true
+    },
+    {
+      "test": "engine: delta(3,0) has no percentage (zero baseline)",
+      "passed": true
+    },
+    {
+      "test": "engine: delta with a missing value is empty",
+      "passed": true
+    },
+    {
+      "test": "engine: percentDiff(120,100) = 20",
+      "passed": true
+    },
+    {
+      "test": "engine: percentDiff with zero baseline is null",
+      "passed": true
+    },
+    {
+      "test": "engine: missing is not zero (0 is a real value)",
+      "passed": true
+    },
+    {
+      "test": "engine: higher-is-better winner",
+      "passed": true
+    },
+    {
+      "test": "engine: lower-is-better winner",
+      "passed": true
+    },
+    {
+      "test": "engine: a lone value never wins",
+      "passed": true
+    },
+    {
+      "test": "engine: equal values have no winner",
+      "passed": true
+    },
+    {
+      "test": "engine: neutral fields have no winner",
+      "passed": true
+    },
+    {
+      "test": "engine: allSame false when one value is missing",
+      "passed": true
+    },
+    {
+      "test": "engine: commonGroup of two GPUs is gpu",
+      "passed": true
+    },
+    {
+      "test": "engine: commonGroup of mixed categories is null",
+      "passed": true
+    },
+    {
+      "test": "engine: only suites that tested both products are offered",
+      "passed": true
+    },
+    {
+      "test": "engine: benchmark suites never mix test systems",
+      "passed": true
+    },
+    {
+      "test": "recommend: produces a winner when data exists",
+      "passed": true
+    },
+    {
+      "test": "recommend: unsupported goal gives 'insufficient data', never a winner",
+      "passed": true
+    },
+    {
+      "test": "recommend: a criterion missing for one product is skipped, not scored as 0",
+      "passed": true
+    },
+    {
+      "test": "money: halalas format",
+      "passed": true
+    },
+    {
+      "test": "money: whole riyals have no decimals",
+      "passed": true
+    },
+    {
+      "test": "money: totals() available without DOM",
+      "passed": true
+    }
+  ]
+}

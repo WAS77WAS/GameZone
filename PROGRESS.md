@@ -1,9 +1,11 @@
 # GameZone • Development progress
 
-Last update 15 December 2026. 0 of 20 requested stages complete (0%). Each stage counts once.
+Last update 15 December 2026. 1 of 20 requested stages complete (5%). Each stage counts once.
 
-Original file import in progress. 80 of 277 image assets included in this checkpoint. The site is not on main yet.
+Original import proceeding on import/gamezone. Development branch holds the changes below. Main will be updated after a complete baseline and verification.
 
-Local tests identified a narrow product overflow. Full baseline and corrections pending.
+- fix: link ten HTML shells to real product and comparison examples
+
+Remaining: finish importing images, retest long product data, publish evidence, review documentation and verify deployment. Earlier runs: 337 data checks, 608 core checks and 361 matrix checks passed. Catalogue sweep found one 375px overflow.
 
 GitHub Pages pending live verification. Development started locally before GitHub access. Imported changes have their actual publication dates.

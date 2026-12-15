@@ -1,0 +1,3373 @@
+[
+ {
+  "id": "cpu-ryzen-9-9900x",
+  "cat": "cpu",
+  "sub": "amd",
+  "name": "Ryzen 9 9900X",
+  "brand": "AMD",
+  "model": "AMD Ryzen 9 9900X",
+  "released": "2024-08-15",
+  "msrpUsd": 499,
+  "desc": {
+   "en": "12-core Zen 5 processor for AM5 with a 120 W TDP and boost clocks up to 5.6 GHz.",
+   "ar": "معالج بـ12 نواة بمعمارية Zen 5 لمنصة AM5 باستهلاك TDP يبلغ 120 واط وتردد يصل إلى 5.6 غيغاهرتز."
+  },
+  "compat": [
+   "PC",
+   "Socket AM5"
+  ],
+  "specs": {
+   "arch": "Zen 5",
+   "codename": "Granite Ridge",
+   "process": "TSMC N4X (CCD) + N6 (I/O die)",
+   "socket": "AM5",
+   "released": "2024-08-15",
+   "msrpUsd": 499,
+   "cores": 12,
+   "threads": 24,
+   "pCores": 12,
+   "eCores": 0,
+   "baseClock": 4.4,
+   "boostClock": 5.6,
+   "l2": 12,
+   "l3": 64,
+   "memSupport": "DDR5-5600 (dual channel)",
+   "memSpeed": 5600,
+   "pcie": "PCIe 5.0 (28 lanes, 24 usable)",
+   "igpu": "AMD Radeon Graphics (RDNA 2, 2 CUs)",
+   "tdp": 120
+  },
+  "sources": [
+   {
+    "name": "Wikipedia — Zen 5 (Ryzen 9000 desktop table)",
+    "url": "https://en.wikipedia.org/wiki/Zen_5",
+    "type": "reference",
+    "covers": [
+     "arch",
+     "codename",
+     "process",
+     "socket",
+     "released",
+     "msrpUsd",
+     "cores",
+     "threads",
+     "pCores",
+     "eCores",
+     "baseClock",
+     "boostClock",
+     "l3",
+     "l2",
+     "tdp",
+     "memSupport",
+     "memSpeed",
+     "pcie",
+     "igpu"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "unverified": [],
+  "image": null,
+  "pending": {
+   "reason": "No free photo of the exact model on Commons/Openverse (category contains only a video file). AMD Media Library images require accepting AMD Brand Assets T&C (trademark licence limited to marketing products containing AMD processors) via a click-through; not accepted on the owner's behalf.",
+   "searched": [
+    "commons (file search + category)",
+    "openverse",
+    "flickr (via openverse)",
+    "AMD newsroom / media library",
+    "Intel newsroom"
+   ],
+   "candidates": [
+    "Category:AMD Ryzen 9 9900X — only a .webm review video"
+   ]
+  }
+ },
+ {
+  "id": "cpu-ryzen-9-7950x",
+  "cat": "cpu",
+  "sub": "amd",
+  "name": "Ryzen 9 7950X",
+  "brand": "AMD",
+  "model": "AMD Ryzen 9 7950X",
+  "released": "2022-09-27",
+  "msrpUsd": 699,
+  "desc": {
+   "en": "First-generation AM5 flagship with 16 Zen 4 cores, 32 threads and DDR5 support.",
+   "ar": "المعالج الرائد للجيل الأول من منصة AM5 بـ16 نواة Zen 4 و32 مساراً ودعم ذاكرة DDR5."
+  },
+  "compat": [
+   "PC",
+   "Socket AM5"
+  ],
+  "specs": {
+   "arch": "Zen 4",
+   "codename": "Raphael",
+   "process": "TSMC N5 (CCD) + N6 (I/O die)",
+   "socket": "AM5",
+   "released": "2022-09-27",
+   "msrpUsd": 699,
+   "cores": 16,
+   "threads": 32,
+   "pCores": 16,
+   "eCores": 0,
+   "baseClock": 4.5,
+   "boostClock": 5.7,
+   "l2": 16,
+   "l3": 64,
+   "memSupport": "DDR5-5200 (dual channel)",
+   "memSpeed": 5200,
+   "pcie": "PCIe 5.0 (28 lanes, 24 usable)",
+   "igpu": "AMD Radeon Graphics (RDNA 2, 2 CUs)",
+   "tdp": 170
+  },
+  "sources": [
+   {
+    "name": "Wikipedia — Zen 4 (Ryzen 7000 desktop table)",
+    "url": "https://en.wikipedia.org/wiki/Zen_4",
+    "type": "reference",
+    "covers": [
+     "arch",
+     "codename",
+     "process",
+     "socket",
+     "released",
+     "msrpUsd",
+     "cores",
+     "threads",
+     "pCores",
+     "eCores",
+     "baseClock",
+     "boostClock",
+     "l3",
+     "l2",
+     "tdp",
+     "memSupport",
+     "memSpeed",
+     "pcie",
+     "igpu"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "unverified": [],
+  "image": null,
+  "pending": {
+   "reason": "No free photo of the exact chip; only Commons frames of a German video comparison where the chip is not identifiable. AMD Media Library images require accepting AMD Brand Assets T&C (trademark licence limited to marketing products containing AMD processors) via a click-through; not accepted on the owner's behalf.",
+   "searched": [
+    "commons (file search + category)",
+    "openverse",
+    "flickr (via openverse)",
+    "AMD newsroom / media library",
+    "Intel newsroom"
+   ],
+   "candidates": [
+    "File:AMD Ryzen 7000-Serie - Der ultimative CPU und Mainboard Vergleich (Memory PC) 04/05/18.png — chips not identifiable"
+   ]
+  }
+ },
+ {
+  "id": "cpu-ryzen-5-7600x",
+  "cat": "cpu",
+  "sub": "amd",
+  "name": "Ryzen 5 7600X",
+  "brand": "AMD",
+  "model": "AMD Ryzen 5 7600X",
+  "released": "2022-09-27",
+  "msrpUsd": 299,
+  "desc": {
+   "en": "6-core Zen 4 processor for AM5 with boost clocks up to 5.3 GHz and a 105 W TDP.",
+   "ar": "معالج بست أنوية بمعمارية Zen 4 لمنصة AM5 بتردد يصل إلى 5.3 غيغاهرتز واستهلاك 105 واط."
+  },
+  "compat": [
+   "PC",
+   "Socket AM5"
+  ],
+  "specs": {
+   "arch": "Zen 4",
+   "codename": "Raphael",
+   "process": "TSMC N5 (CCD) + N6 (I/O die)",
+   "socket": "AM5",
+   "released": "2022-09-27",
+   "msrpUsd": 299,
+   "cores": 6,
+   "threads": 12,
+   "pCores": 6,
+   "eCores": 0,
+   "baseClock": 4.7,
+   "boostClock": 5.3,
+   "l2": 6,
+   "l3": 32,
+   "memSupport": "DDR5-5200 (dual channel)",
+   "memSpeed": 5200,
+   "pcie": "PCIe 5.0 (28 lanes, 24 usable)",
+   "igpu": "AMD Radeon Graphics (RDNA 2, 2 CUs)",
+   "tdp": 105
+  },
+  "sources": [
+   {
+    "name": "Wikipedia — Zen 4 (Ryzen 7000 desktop table)",
+    "url": "https://en.wikipedia.org/wiki/Zen_4",
+    "type": "reference",
+    "covers": [
+     "arch",
+     "codename",
+     "process",
+     "socket",
+     "released",
+     "msrpUsd",
+     "cores",
+     "threads",
+     "pCores",
+     "eCores",
+     "baseClock",
+     "boostClock",
+     "l3",
+     "l2",
+     "tdp",
+     "memSupport",
+     "memSpeed",
+     "pcie",
+     "igpu"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "unverified": [],
+  "image": null,
+  "pending": {
+   "reason": "No free photo of the exact model found (only a 7600 non-X photo, used for that product). AMD Media Library images require accepting AMD Brand Assets T&C (trademark licence limited to marketing products containing AMD processors) via a click-through; not accepted on the owner's behalf.",
+   "searched": [
+    "commons (file search + category)",
+    "openverse",
+    "flickr (via openverse)",
+    "AMD newsroom / media library",
+    "Intel newsroom"
+   ],
+   "candidates": []
+  }
+ },
+ {
+  "id": "cpu-core-ultra-5-245k",
+  "cat": "cpu",
+  "sub": "intel",
+  "name": "Core Ultra 5 245K",
+  "brand": "Intel",
+  "model": "Intel Core Ultra 5 Processor 245K",
+  "released": "2024-10-24",
+  "msrpUsd": 309,
+  "desc": {
+   "en": "14-core Arrow Lake processor (6 P-cores + 8 E-cores) for mainstream LGA 1851 builds.",
+   "ar": "معالج من جيل Arrow Lake بـ14 نواة (6 أداء + 8 كفاءة) لتجميعات LGA 1851 المتوسطة."
+  },
+  "compat": [
+   "PC",
+   "Socket LGA 1851"
+  ],
+  "specs": {
+   "arch": "Lion Cove (P) + Skymont (E)",
+   "codename": "Arrow Lake-S",
+   "process": "TSMC N3B (compute tile)",
+   "socket": "LGA 1851",
+   "released": "2024-10-24",
+   "msrpUsd": 309,
+   "cores": 14,
+   "threads": 14,
+   "pCores": 6,
+   "eCores": 8,
+   "baseClock": 4.2,
+   "boostClock": 5.2,
+   "l3": 24,
+   "memSupport": "DDR5-6400 (dual channel)",
+   "memSpeed": 6400,
+   "pcie": "PCIe 5.0 (20 lanes) + PCIe 4.0 (4 lanes)",
+   "igpu": "Intel Graphics (4 Xe cores)",
+   "unlocked": true,
+   "tdp": 125,
+   "maxPower": 159,
+   "l2": 26
+  },
+  "sources": [
+   {
+    "name": "Wikipedia — Arrow Lake (microprocessor)",
+    "url": "https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor)",
+    "type": "reference",
+    "covers": [
+     "arch",
+     "codename",
+     "process",
+     "socket",
+     "released",
+     "msrpUsd",
+     "cores",
+     "threads",
+     "pCores",
+     "eCores",
+     "baseClock",
+     "boostClock",
+     "l3",
+     "l2",
+     "tdp",
+     "maxPower",
+     "memSupport",
+     "memSpeed",
+     "pcie",
+     "igpu",
+     "unlocked"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "unverified": [],
+  "image": null,
+  "pending": {
+   "reason": "Only ZMASLO CC BY video stills are categorised under the 245K on Commons; the ones checked show the retail box or a 285K. newsroom.intel.com / www.intel.com / download.intel.com unreachable from this environment (Akamai 403 / proxy-blocked).",
+   "searched": [
+    "commons (file search + category)",
+    "openverse",
+    "flickr (via openverse)",
+    "AMD newsroom / media library",
+    "Intel newsroom"
+   ],
+   "candidates": [
+    "File:Czy nowe procesory Intela to ULTRA rozczarowanie¿ (...)-00.01.16.400.png — retail box shot only",
+    "File:Czy nowe procesory Intela to ULTRA rozczarowanie¿ (...)-00.01.50.800.png — chip is a 285K (SRQD5), not a 245K, despite being in Category:Intel Core Ultra 5 245K"
+   ]
+  }
+ },
+ {
+  "id": "cpu-core-i7-14700k",
+  "cat": "cpu",
+  "sub": "intel",
+  "name": "Core i7-14700K",
+  "brand": "Intel",
+  "model": "Intel Core i7-14700K",
+  "released": "2023-10-17",
+  "msrpUsd": 409,
+  "desc": {
+   "en": "20-core (8P + 12E) Raptor Lake Refresh processor, adding four extra E-cores over the i7-13700K.",
+   "ar": "معالج من جيل Raptor Lake Refresh بـ20 نواة (8 أداء + 12 كفاءة)، بزيادة أربع أنوية كفاءة عن i7-13700K."
+  },
+  "compat": [
+   "PC",
+   "Socket LGA 1700"
+  ],
+  "specs": {
+   "arch": "Raptor Cove (P) + Gracemont (E)",
+   "codename": "Raptor Lake-S Refresh",
+   "process": "Intel 7",
+   "socket": "LGA 1700",
+   "released": "2023-10-17",
+   "msrpUsd": 409,
+   "cores": 20,
+   "threads": 28,
+   "pCores": 8,
+   "eCores": 12,
+   "baseClock": 3.4,
+   "boostClock": 5.6,
+   "l3": 33,
+   "memSupport": "DDR5-5600 / DDR4-3200 (dual channel)",
+   "memSpeed": 5600,
+   "pcie": "PCIe 5.0 x16 + PCIe 4.0 x4",
+   "igpu": "Intel UHD Graphics 770",
+   "unlocked": true,
+   "tdp": 125,
+   "maxPower": 253
+  },
+  "sources": [
+   {
+    "name": "Wikipedia — Raptor Lake",
+    "url": "https://en.wikipedia.org/wiki/Raptor_Lake",
+    "type": "reference",
+    "covers": [
+     "arch",
+     "codename",
+     "process",
+     "socket",
+     "released",
+     "msrpUsd",
+     "cores",
+     "threads",
+     "pCores",
+     "eCores",
+     "baseClock",
+     "boostClock",
+     "l3",
+     "tdp",
+     "maxPower",
+     "memSupport",
+     "memSpeed",
+     "pcie",
+     "igpu",
+     "unlocked"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "unverified": [],
+  "image": null,
+  "pending": {
+   "reason": "No free photo of the exact model; Commons has only frames of Russian review videos showing other chips. newsroom.intel.com / www.intel.com / download.intel.com unreachable from this environment (Akamai 403 / proxy-blocked).",
+   "searched": [
+    "commons (file search + category)",
+    "openverse",
+    "flickr (via openverse)",
+    "AMD newsroom / media library",
+    "Intel newsroom"
+   ],
+   "candidates": []
+  }
+ },
+ {
+  "id": "cpu-core-i5-14600k",
+  "cat": "cpu",
+  "sub": "intel",
+  "name": "Core i5-14600K",
+  "brand": "Intel",
+  "model": "Intel Core i5-14600K",
+  "released": "2023-10-17",
+  "msrpUsd": 319,
+  "desc": {
+   "en": "14-core (6P + 8E) unlocked processor for LGA 1700 gaming builds.",
+   "ar": "معالج بـ14 نواة (6 أداء + 8 كفاءة) قابل لكسر السرعة لتجميعات الألعاب على مقبس LGA 1700."
+  },
+  "compat": [
+   "PC",
+   "Socket LGA 1700"
+  ],
+  "specs": {
+   "arch": "Raptor Cove (P) + Gracemont (E)",
+   "codename": "Raptor Lake-S Refresh",
+   "process": "Intel 7",
+   "socket": "LGA 1700",
+   "released": "2023-10-17",
+   "msrpUsd": 319,
+   "cores": 14,
+   "threads": 20,
+   "pCores": 6,
+   "eCores": 8,
+   "baseClock": 3.5,
+   "boostClock": 5.3,
+   "l3": 24,
+   "memSupport": "DDR5-5600 / DDR4-3200 (dual channel)",
+   "memSpeed": 5600,
+   "pcie": "PCIe 5.0 x16 + PCIe 4.0 x4",
+   "igpu": "Intel UHD Graphics 770",
+   "unlocked": true,
+   "tdp": 125,
+   "maxPower": 181
+  },
+  "sources": [
+   {
+    "name": "Wikipedia — Raptor Lake",
+    "url": "https://en.wikipedia.org/wiki/Raptor_Lake",
+    "type": "reference",
+    "covers": [
+     "arch",
+     "codename",
+     "process",
+     "socket",
+     "released",
+     "msrpUsd",
+     "cores",
+     "threads",
+     "pCores",
+     "eCores",
+     "baseClock",
+     "boostClock",
+     "l3",
+     "tdp",
+     "maxPower",
+     "memSupport",
+     "memSpeed",
+     "pcie",
+     "igpu",
+     "unlocked"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "unverified": [],
+  "image": null,
+  "pending": {
+   "reason": "Only candidate 'File:Intel Core i5-14600K (INVADERPC) 01.png' actually shows an i9-14900K (marking visible), so it was rejected. newsroom.intel.com / www.intel.com / download.intel.com unreachable from this environment (Akamai 403 / proxy-blocked).",
+   "searched": [
+    "commons (file search + category)",
+    "openverse",
+    "flickr (via openverse)",
+    "AMD newsroom / media library",
+    "Intel newsroom"
+   ],
+   "candidates": [
+    "File:Intel Core i5-14600K (INVADERPC) 01.png — mislabelled, shows i9-14900K (used for that product)",
+    "Category:Intel Core i5-14600KF — only video stills of the KF variant / other chips"
+   ]
+  }
+ },
+ {
+  "id": "cpu-core-i5-14400f",
+  "cat": "cpu",
+  "sub": "intel",
+  "name": "Core i5-14400F",
+  "brand": "Intel",
+  "model": "Intel Core i5-14400F",
+  "released": "2024-01-08",
+  "msrpUsd": 196,
+  "desc": {
+   "en": "Budget 10-core (6P + 4E) processor without integrated graphics, requiring a dedicated graphics card.",
+   "ar": "معالج اقتصادي بـ10 أنوية (6 أداء + 4 كفاءة) دون رسوميات مدمجة، ويتطلب بطاقة رسوميات منفصلة."
+  },
+  "compat": [
+   "PC",
+   "Socket LGA 1700"
+  ],
+  "specs": {
+   "arch": "Raptor Cove (P) + Gracemont (E)",
+   "codename": "Raptor Lake-S Refresh",
+   "process": "Intel 7",
+   "socket": "LGA 1700",
+   "released": "2024-01-08",
+   "msrpUsd": 196,
+   "cores": 10,
+   "threads": 16,
+   "pCores": 6,
+   "eCores": 4,
+   "baseClock": 2.5,
+   "boostClock": 4.7,
+   "l3": 20,
+   "memSupport": "DDR5-5600 / DDR4-3200 (dual channel)",
+   "memSpeed": 5600,
+   "pcie": "PCIe 5.0 x16 + PCIe 4.0 x4",
+   "igpu": false,
+   "unlocked": false,
+   "tdp": 65,
+   "maxPower": 148
+  },
+  "sources": [
+   {
+    "name": "Wikipedia — Raptor Lake",
+    "url": "https://en.wikipedia.org/wiki/Raptor_Lake",
+    "type": "reference",
+    "covers": [
+     "arch",
+     "codename",
+     "process",
+     "socket",
+     "released",
+     "msrpUsd",
+     "cores",
+     "threads",
+     "pCores",
+     "eCores",
+     "baseClock",
+     "boostClock",
+     "l3",
+     "tdp",
+     "maxPower",
+     "memSupport",
+     "memSpeed",
+     "pcie",
+     "igpu",
+     "unlocked"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "unverified": [],
+  "image": null,
+  "pending": {
+   "reason": "No free photo of the i5-14400F (Category:Intel Core i5-14400 has only a video frame). newsroom.intel.com / www.intel.com / download.intel.com unreachable from this environment (Akamai 403 / proxy-blocked).",
+   "searched": [
+    "commons (file search + category)",
+    "openverse",
+    "flickr (via openverse)",
+    "AMD newsroom / media library",
+    "Intel newsroom"
+   ],
+   "candidates": []
+  }
+ },
+ {
+  "id": "cpu-core-i9-13900k",
+  "cat": "cpu",
+  "sub": "intel",
+  "name": "Core i9-13900K",
+  "brand": "Intel",
+  "model": "Intel Core i9-13900K",
+  "released": "2022-10-20",
+  "msrpUsd": 589,
+  "desc": {
+   "en": "13th-generation flagship with 24 cores (8P + 16E) and boost clocks up to 5.8 GHz.",
+   "ar": "المعالج الرائد من الجيل الثالث عشر بـ24 نواة (8 أداء + 16 كفاءة) وتردد يصل إلى 5.8 غيغاهرتز."
+  },
+  "compat": [
+   "PC",
+   "Socket LGA 1700"
+  ],
+  "specs": {
+   "arch": "Raptor Cove (P) + Gracemont (E)",
+   "codename": "Raptor Lake-S",
+   "process": "Intel 7",
+   "socket": "LGA 1700",
+   "released": "2022-10-20",
+   "msrpUsd": 589,
+   "cores": 24,
+   "threads": 32,
+   "pCores": 8,
+   "eCores": 16,
+   "baseClock": 3.0,
+   "boostClock": 5.8,
+   "l3": 36,
+   "memSupport": "DDR5-5600 / DDR4-3200 (dual channel)",
+   "memSpeed": 5600,
+   "pcie": "PCIe 5.0 x16 + PCIe 4.0 x4",
+   "igpu": "Intel UHD Graphics 770",
+   "unlocked": true,
+   "tdp": 125,
+   "maxPower": 253
+  },
+  "sources": [
+   {
+    "name": "Wikipedia — Raptor Lake",
+    "url": "https://en.wikipedia.org/wiki/Raptor_Lake",
+    "type": "reference",
+    "covers": [
+     "arch",
+     "codename",
+     "process",
+     "socket",
+     "released",
+     "msrpUsd",
+     "cores",
+     "threads",
+     "pCores",
+     "eCores",
+     "baseClock",
+     "boostClock",
+     "l3",
+     "tdp",
+     "maxPower",
+     "memSupport",
+     "memSpeed",
+     "pcie",
+     "igpu",
+     "unlocked"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "unverified": [],
+  "image": null,
+  "pending": {
+   "reason": "Only CC0 photos of an engineering sample (ES, not retail marking) and die shots by FritzchensFritz; not the retail product. newsroom.intel.com / www.intel.com / download.intel.com unreachable from this environment (Akamai 403 / proxy-blocked).",
+   "searched": [
+    "commons (file search + category)",
+    "openverse",
+    "flickr (via openverse)",
+    "AMD newsroom / media library",
+    "Intel newsroom"
+   ],
+   "candidates": [
+    "File:Intel@intel7(10nmESF)@RaptorLake@RPL(8P+16E)@i9-13900K@ES DSCx01@VIS.jpg — engineering sample",
+    "File:Intel Core i9-13900K Labelled Die Shot.jpg — die shot"
+   ]
+  }
+ },
+ {
+  "id": "cpu-ryzen-7-9850x3d",
+  "cat": "cpu",
+  "sub": "amd",
+  "name": "Ryzen 7 9850X3D",
+  "brand": "AMD",
+  "model": "AMD Ryzen 7 9850X3D",
+  "released": "2026-01-29",
+  "desc": {
+   "en": "8-core Zen 5 gaming processor with 96 MB of L3 cache (3D V-Cache) and boost clocks up to 5.6 GHz, a faster-clocked successor to the 9800X3D.",
+   "ar": "معالج ألعاب بثماني أنوية بمعمارية Zen 5 مع 96 ميغابايت من ذاكرة L3 بتقنية 3D V-Cache وتردد يصل إلى 5.6 غيغاهرتز، وهو خليفة أعلى ترددًا لمعالج 9800X3D."
+  },
+  "compat": [
+   "PC",
+   "Socket AM5"
+  ],
+  "specs": {
+   "arch": "Zen 5",
+   "codename": "Granite Ridge",
+   "process": "TSMC N4X (CCD) + N6 (I/O die)",
+   "socket": "AM5",
+   "released": "2026-01-29",
+   "cores": 8,
+   "threads": 16,
+   "pCores": 8,
+   "eCores": 0,
+   "baseClock": 4.7,
+   "boostClock": 5.6,
+   "l2": 8,
+   "l3": 96,
+   "memSupport": "DDR5-5600 (dual channel)",
+   "memSpeed": 5600,
+   "pcie": "PCIe 5.0 (28 lanes, 24 usable)",
+   "igpu": "AMD Radeon Graphics (RDNA 2, 2 CUs)",
+   "tdp": 120,
+   "tjmax": 95
+  },
+  "sources": [
+   {
+    "name": "Wikipedia — Zen 5 (Ryzen 9000 desktop table)",
+    "url": "https://en.wikipedia.org/wiki/Zen_5",
+    "type": "reference",
+    "covers": [
+     "arch",
+     "codename",
+     "process",
+     "socket",
+     "released",
+     "cores",
+     "threads",
+     "pCores",
+     "eCores",
+     "baseClock",
+     "boostClock",
+     "l3",
+     "l2",
+     "tdp",
+     "memSupport",
+     "memSpeed",
+     "pcie",
+     "igpu"
+    ],
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "AMD — Ryzen 7 9850X3D product page",
+    "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9850x3d.html",
+    "type": "official",
+    "covers": [
+     "cores",
+     "threads",
+     "baseClock",
+     "boostClock",
+     "l2",
+     "l3",
+     "tdp",
+     "tjmax",
+     "socket",
+     "memSpeed",
+     "pcie",
+     "igpu",
+     "released"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "unverified": [],
+  "image": null,
+  "pending": {
+   "reason": "Released Jan 2026; no free photo on Commons/Openverse. Specs from AMD official product page. AMD Media Library images require accepting AMD Brand Assets T&C (trademark licence limited to marketing products containing AMD processors) via a click-through; not accepted on the owner's behalf.",
+   "searched": [
+    "commons (file search + category)",
+    "openverse",
+    "flickr (via openverse)",
+    "AMD newsroom / media library",
+    "Intel newsroom"
+   ],
+   "candidates": []
+  }
+ },
+ {
+  "id": "cpu-core-ultra-7-270k-plus",
+  "cat": "cpu",
+  "sub": "intel",
+  "name": "Core Ultra 7 270K Plus",
+  "brand": "Intel",
+  "model": "Intel Core Ultra 7 Processor 270K Plus",
+  "released": "2026-03-26",
+  "msrpUsd": 299,
+  "desc": {
+   "en": "Arrow Lake Refresh processor for LGA 1851 with 24 cores (8P + 16E), launched in 2026 as a cheaper alternative to the Core Ultra 9 285K.",
+   "ar": "معالج من جيل Arrow Lake Refresh لمقبس LGA 1851 بـ24 نواة (8 أداء + 16 كفاءة)، طُرح عام 2026 كبديل أرخص لمعالج Core Ultra 9 285K."
+  },
+  "compat": [
+   "PC",
+   "Socket LGA 1851"
+  ],
+  "specs": {
+   "codename": "Arrow Lake-S Refresh",
+   "socket": "LGA 1851",
+   "released": "2026-03-26",
+   "msrpUsd": 299,
+   "cores": 24,
+   "threads": 24,
+   "pCores": 8,
+   "eCores": 16,
+   "baseClock": 3.7,
+   "boostClock": 5.5,
+   "l3": 36,
+   "unlocked": true,
+   "tdp": 125,
+   "maxPower": 250,
+   "l2": 40
+  },
+  "sources": [
+   {
+    "name": "Wikipedia — Arrow Lake (microprocessor), Arrow Lake Refresh desktop table",
+    "url": "https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor)",
+    "type": "reference",
+    "covers": [
+     "codename",
+     "socket",
+     "released",
+     "msrpUsd",
+     "cores",
+     "threads",
+     "pCores",
+     "eCores",
+     "baseClock",
+     "boostClock",
+     "l3",
+     "l2",
+     "tdp",
+     "maxPower",
+     "unlocked"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "unverified": [],
+  "image": null,
+  "pending": {
+   "reason": "Released Mar 2026; no free photo found on Commons/Openverse. Specs from Wikipedia (Arrow Lake Refresh table); memory/PCIe/iGPU/process omitted (not verified, may differ from Arrow Lake). newsroom.intel.com / www.intel.com / download.intel.com unreachable from this environment (Akamai 403 / proxy-blocked).",
+   "searched": [
+    "commons (file search + category)",
+    "openverse",
+    "flickr (via openverse)",
+    "AMD newsroom / media library",
+    "Intel newsroom"
+   ],
+   "candidates": []
+  }
+ },
+ {
+  "id": "cpu-core-ultra-5-250k-plus",
+  "cat": "cpu",
+  "sub": "intel",
+  "name": "Core Ultra 5 250K Plus",
+  "brand": "Intel",
+  "model": "Intel Core Ultra 5 Processor 250K Plus",
+  "released": "2026-03-26",
+  "msrpUsd": 199,
+  "desc": {
+   "en": "Arrow Lake Refresh processor for LGA 1851 with 18 cores (6P + 12E) for mainstream gaming builds.",
+   "ar": "معالج من جيل Arrow Lake Refresh لمقبس LGA 1851 بـ18 نواة (6 أداء + 12 كفاءة) لتجميعات الألعاب المتوسطة."
+  },
+  "compat": [
+   "PC",
+   "Socket LGA 1851"
+  ],
+  "specs": {
+   "codename": "Arrow Lake-S Refresh",
+   "socket": "LGA 1851",
+   "released": "2026-03-26",
+   "msrpUsd": 199,
+   "cores": 18,
+   "threads": 18,
+   "pCores": 6,
+   "eCores": 12,
+   "baseClock": 4.2,
+   "boostClock": 5.3,
+   "l3": 30,
+   "unlocked": true,
+   "tdp": 125,
+   "maxPower": 159,
+   "l2": 30
+  },
+  "sources": [
+   {
+    "name": "Wikipedia — Arrow Lake (microprocessor), Arrow Lake Refresh desktop table",
+    "url": "https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor)",
+    "type": "reference",
+    "covers": [
+     "codename",
+     "socket",
+     "released",
+     "msrpUsd",
+     "cores",
+     "threads",
+     "pCores",
+     "eCores",
+     "baseClock",
+     "boostClock",
+     "l3",
+     "l2",
+     "tdp",
+     "maxPower",
+     "unlocked"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "unverified": [],
+  "image": null,
+  "pending": {
+   "reason": "Released Mar 2026; no free photo found on Commons/Openverse. Specs from Wikipedia (Arrow Lake Refresh table); memory/PCIe/iGPU/process omitted (not verified, may differ from Arrow Lake). newsroom.intel.com / www.intel.com / download.intel.com unreachable from this environment (Akamai 403 / proxy-blocked).",
+   "searched": [
+    "commons (file search + category)",
+    "openverse",
+    "flickr (via openverse)",
+    "AMD newsroom / media library",
+    "Intel newsroom"
+   ],
+   "candidates": []
+  }
+ },
+ {
+  "id": "monitor-samsung-odyssey-oled-g8-g80sd",
+  "cat": "monitor",
+  "sub": "qd-oled",
+  "name": "Samsung Odyssey OLED G8 (G80SD)",
+  "brand": "Samsung",
+  "model": "Odyssey OLED G8 G80SD (LS32DG80xS)",
+  "released": "2024",
+  "desc": {
+   "en": "32-inch 4K 240 Hz QD-OLED smart gaming monitor with 0.03 ms GtG and Samsung OLED Safeguard+ burn-in protection.",
+   "ar": "شاشة ألعاب ذكية QD-OLED بقياس 32 بوصة ودقة 4K وتردد 240 هرتز وزمن استجابة 0.03 مللي ثانية مع حماية Samsung OLED Safeguard+ من احتراق الشاشة."
+  },
+  "compat": [
+   "PC"
+  ],
+  "specs": {
+   "size": 32,
+   "resolution": "3840x2160",
+   "refresh": 240,
+   "panel": "QD-OLED",
+   "aspect": "16:9",
+   "response": 0.03,
+   "brightness": 250,
+   "gsync": "G-SYNC Compatible",
+   "oledCare": "Samsung OLED Safeguard+",
+   "released": "2024"
+  },
+  "unverified": [
+   "size"
+  ],
+  "sources": [
+   {
+    "name": "Samsung Canada — Odyssey OLED G8 G80SD (2024)",
+    "url": "https://www.samsung.com/ca/business/monitors/gaming/odyssey-oled-g8-g80sd-ls32dg802snxza/",
+    "type": "official",
+    "accessed": "2026-12-09",
+    "covers": [
+     "resolution",
+     "refresh",
+     "response",
+     "brightness",
+     "aspect",
+     "released"
+    ],
+    "note": "Read via search-engine extract."
+   },
+   {
+    "name": "Samsung US — LS32DG800SNXZA",
+    "url": "https://www.samsung.com/us/monitors/gaming/odyssey-oled-g8-g80sd-32-inch-240hz-oled-uhd-ls32dg800snxza/",
+    "type": "official",
+    "accessed": "2026-12-09",
+    "covers": [
+     "gsync",
+     "oledCare"
+    ]
+   }
+  ],
+  "image": null,
+  "pending": {
+   "reason": "No Samsung Odyssey G8/G7/G9 photo with a free licence found; samsung.com / news.samsung.com are blocked by the proxy.",
+   "searched": [
+    "commons",
+    "openverse (incl. license-filtered)",
+    "flickr (via openverse)",
+    "manufacturer site (blocked by proxy)",
+    "samsung newsroom (blocked)"
+   ],
+   "candidates": [
+    "Commons 'Samsung Odyssey City booth at Gamescom 2022' — booth photo, monitor model not identifiable"
+   ]
+  }
+ },
+ {
+  "id": "monitor-alienware-aw2725df",
+  "cat": "monitor",
+  "sub": "qd-oled",
+  "name": "Alienware AW2725DF",
+  "brand": "Dell / Alienware",
+  "model": "Alienware 27 360Hz QD-OLED Gaming Monitor AW2725DF",
+  "released": "2024",
+  "desc": {
+   "en": "26.7-inch 1440p QD-OLED esports monitor at 360 Hz with 0.03 ms GtG and DisplayHDR True Black 400.",
+   "ar": "شاشة رياضات إلكترونية QD-OLED بقياس 26.7 بوصة ودقة 1440p وتردد 360 هرتز وزمن استجابة 0.03 مللي ثانية وشهادة DisplayHDR True Black 400."
+  },
+  "compat": [
+   "PC"
+  ],
+  "specs": {
+   "size": 26.7,
+   "resolution": "2560x1440",
+   "refresh": 360,
+   "panel": "QD-OLED",
+   "aspect": "16:9",
+   "response": 0.03,
+   "gamut": "99.3% DCI-P3",
+   "hdr": "VESA DisplayHDR True Black 400",
+   "displayPort": "2 × DisplayPort 1.4",
+   "released": "2024"
+  },
+  "msrpUsd": 899.99,
+  "unverified": [
+   "gamut",
+   "msrpUsd"
+  ],
+  "sources": [
+   {
+    "name": "Dell — AW2725DF configurator page",
+    "url": "https://www.dell.com/en-us/shop/p/APD/210-BLJD/",
+    "type": "official",
+    "accessed": "2026-12-09",
+    "covers": [
+     "refresh",
+     "response",
+     "displayPort"
+    ],
+    "note": "Read via search-engine extract (dell.com blocked)."
+   },
+   {
+    "name": "Dell EU spec sheet (igor'sLAB mirror)",
+    "url": "https://igorslab.de/wp-content/uploads/2024/06/EU_Spec-Sheet_AW2725DF-Alienware-27-360Hz-QD-OLED-Gaming-Monitor.pptx.pdf",
+    "type": "official",
+    "accessed": "2026-12-09",
+    "covers": [
+     "hdr",
+     "size",
+     "resolution"
+    ]
+   },
+   {
+    "name": "Adorama listing / GamesRadar review",
+    "url": "https://gamesradar.com/hardware/tvs-monitors/alienware-aw2725df-review",
+    "type": "review",
+    "accessed": "2026-12-09",
+    "covers": [
+     "gamut",
+     "msrpUsd",
+     "released"
+    ]
+   }
+  ],
+  "image": null,
+  "pending": {
+   "reason": "No free-licence photo; dell.com / Alienware media pages blocked by proxy.",
+   "searched": [
+    "commons",
+    "openverse (incl. license-filtered)",
+    "flickr (via openverse)",
+    "manufacturer site (blocked by proxy)",
+    "dell.com (blocked)"
+   ],
+   "candidates": []
+  }
+ },
+ {
+  "id": "monitor-benq-zowie-xl2546k",
+  "cat": "monitor",
+  "sub": "tn",
+  "name": "BenQ ZOWIE XL2546K",
+  "brand": "BenQ ZOWIE",
+  "model": "ZOWIE XL2546K",
+  "desc": {
+   "en": "24.5-inch Full HD 240 Hz TN esports monitor with DyAc+ motion-blur reduction, used widely in competitive shooters.",
+   "ar": "شاشة رياضات إلكترونية TN بقياس 24.5 بوصة ودقة Full HD وتردد 240 هرتز مع تقنية DyAc+ لتقليل ضبابية الحركة، شائعة في ألعاب التصويب التنافسية."
+  },
+  "compat": [
+   "PC",
+   "PlayStation 5",
+   "Xbox Series X|S"
+  ],
+  "specs": {
+   "size": 24.5,
+   "resolution": "1920x1080",
+   "refresh": 240,
+   "panel": "TN",
+   "aspect": "16:9",
+   "brightness": 320,
+   "contrast": "1000:1",
+   "hdmi": "3 × HDMI 2.0",
+   "displayPort": "1 × DisplayPort 1.2"
+  },
+  "unverified": [],
+  "sources": [
+   {
+    "name": "ZOWIE EU — XL2546K",
+    "url": "https://zowie.benq.eu/en-eu/monitor/xl2546k.html",
+    "type": "official",
+    "accessed": "2026-12-09",
+    "covers": [
+     "size",
+     "resolution",
+     "refresh",
+     "panel",
+     "brightness",
+     "contrast",
+     "hdmi",
+     "displayPort"
+    ],
+    "note": "Read via search-engine extract (zowie.benq.com blocked)."
+   }
+  ],
+  "image": null,
+  "pending": {
+   "reason": "No free-licence photo of the XL2546K found; BenQ/ZOWIE sites blocked.",
+   "searched": [
+    "commons",
+    "openverse (incl. license-filtered)",
+    "flickr (via openverse)",
+    "manufacturer site (blocked by proxy)",
+    "zowie.benq.com (blocked)"
+   ],
+   "candidates": []
+  }
+ },
+ {
+  "id": "headset-hyperx-cloud-ii",
+  "cat": "headset",
+  "sub": "wired",
+  "name": "HyperX Cloud II",
+  "brand": "HyperX",
+  "model": "Cloud II (KHX-HSCP)",
+  "desc": {
+   "en": "Popular wired gaming headset with 53 mm drivers, memory-foam ear cushions, a detachable noise-cancelling mic and a USB sound card with virtual 7.1 surround.",
+   "ar": "سماعة ألعاب سلكية شهيرة بمشغلات 53 مم ووسائد من الإسفنج الذكي وميكروفون قابل للفصل بإلغاء الضوضاء وبطاقة صوت USB بصوت محيطي افتراضي 7.1."
+  },
+  "compat": [
+   "PC",
+   "Mac",
+   "PlayStation",
+   "Xbox",
+   "Mobile"
+  ],
+  "specs": {
+   "connection": "Wired: 3.5 mm + USB sound card",
+   "driver": 53,
+   "frequency": "15 Hz – 25 kHz",
+   "surround": "Virtual 7.1 (USB sound card)",
+   "anc": "No",
+   "mic": "Detachable unidirectional noise-cancelling mic",
+   "weight": 320
+  },
+  "unverified": [
+   "weight"
+  ],
+  "sources": [
+   {
+    "name": "Kingston — HyperX Cloud II datasheet KHX-HSCP",
+    "url": "https://www.kingston.com/datasheets/KHX-HSCP_us.pdf",
+    "type": "official",
+    "accessed": "2026-12-09",
+    "covers": [
+     "driver",
+     "frequency",
+     "connection",
+     "surround",
+     "mic"
+    ],
+    "note": "Read via search-engine extract."
+   },
+   {
+    "name": "Micro Center listings",
+    "url": "https://Microcenter.Com/quickView/644671/hyperx-cloud-ii-gaming-headset-black-red",
+    "type": "review",
+    "accessed": "2026-12-09",
+    "covers": [
+     "weight"
+    ],
+    "note": "Listings disagree (320 g vs 350 g by colour), so weight is unverified."
+   }
+  ],
+  "image": null,
+  "pending": {
+   "reason": "No free-licence photo of the Cloud II (Openverse only has a 'Cloud Silver Pro' review set; Commons only has event photos where the headset is incidental); hyperx.com blocked.",
+   "searched": [
+    "commons",
+    "openverse (incl. license-filtered)",
+    "flickr (via openverse)",
+    "manufacturer site (blocked by proxy)",
+    "hyperx.com (blocked)"
+   ],
+   "candidates": [
+    "Openverse GEEK KAZU 'Kingston HyperX Cloud Sliver Pro' set — different model, not used"
+   ]
+  }
+ },
+ {
+  "id": "headset-sony-inzone-h9",
+  "cat": "headset",
+  "sub": "wireless",
+  "name": "Sony INZONE H9",
+  "brand": "Sony",
+  "model": "INZONE H9 (WH-G900N)",
+  "released": "2022",
+  "desc": {
+   "en": "Wireless noise-cancelling gaming headset with 40 mm drivers, 360 Spatial Sound for gaming and up to 32 hours of battery.",
+   "ar": "سماعة ألعاب لاسلكية بعزل ضوضاء نشط ومشغلات 40 مم وصوت مكاني 360 للألعاب وبطارية تصل إلى 32 ساعة."
+  },
+  "compat": [
+   "PC",
+   "PlayStation 5"
+  ],
+  "specs": {
+   "connection": "Wireless (USB transceiver) + Bluetooth",
+   "driver": 40,
+   "frequency": "5 Hz – 20 kHz",
+   "anc": "Yes",
+   "batteryLife": 32,
+   "weight": 330,
+   "released": "2022"
+  },
+  "unverified": [
+   "connection"
+  ],
+  "sources": [
+   {
+    "name": "Sony Canada — INZONE H9 specifications",
+    "url": "https://www.sony.ca/en/electronics/gaming-headsets-headphones/inzone-h9/specifications",
+    "type": "official",
+    "accessed": "2026-12-09",
+    "covers": [
+     "driver",
+     "weight",
+     "anc"
+    ],
+    "note": "Read via search-engine extract; 330 g white / 335 g black."
+   },
+   {
+    "name": "Tom's Hardware — INZONE H9/H3 review",
+    "url": "https://www.tomshardware.com/reviews/sony-inzone-h9-h3-gaming-headset",
+    "type": "review",
+    "accessed": "2026-12-09",
+    "covers": [
+     "frequency",
+     "batteryLife"
+    ]
+   },
+   {
+    "name": "Notebookcheck — INZONE H9 II article",
+    "url": "https://www.notebookcheck.net/Sony-Inzone-H9-II-specs-leak-as-wireless-gaming-headset-with-WH-1000XM6-drivers-adds-Xbox-support.1088018.0.html",
+    "type": "review",
+    "accessed": "2026-12-09",
+    "covers": [
+     "released"
+    ]
+   }
+  ],
+  "image": null,
+  "pending": {
+   "reason": "No free-licence photo found; sony.com media blocked.",
+   "searched": [
+    "commons",
+    "openverse (incl. license-filtered)",
+    "flickr (via openverse)",
+    "manufacturer site (blocked by proxy)",
+    "sony.com (blocked)"
+   ],
+   "candidates": []
+  }
+ },
+ {
+  "id": "headset-steelseries-arctis-nova-pro-wireless",
+  "cat": "headset",
+  "sub": "wireless",
+  "name": "SteelSeries Arctis Nova Pro Wireless",
+  "brand": "SteelSeries",
+  "model": "Arctis Nova Pro Wireless",
+  "desc": {
+   "en": "Flagship wireless gaming headset with active noise cancellation, a hot-swappable dual-battery system and a base station with DAC.",
+   "ar": "سماعة ألعاب لاسلكية رائدة بعزل ضوضاء نشط ونظام بطاريتين قابلتين للتبديل أثناء التشغيل ومحطة قاعدة مع محوّل DAC."
+  },
+  "compat": [
+   "PC",
+   "PlayStation 5"
+  ],
+  "specs": {
+   "connection": "Wireless + USB",
+   "wireless": "2.4 GHz + Bluetooth",
+   "driver": 40,
+   "frequency": "10 Hz – 22 kHz (wireless); 10 Hz – 40 kHz (wired)",
+   "anc": "Yes",
+   "mic": "ClearCast Gen 2 retractable bidirectional mic with AI noise cancelling"
+  },
+  "unverified": [],
+  "sources": [
+   {
+    "name": "Tom's Hardware — Arctis Nova Pro Wireless review",
+    "url": "https://www.tomshardware.com/reviews/steelseries-arctis-nova-pro-wireless-headset",
+    "type": "review",
+    "accessed": "2026-12-09",
+    "covers": [
+     "driver",
+     "frequency",
+     "anc",
+     "mic"
+    ]
+   },
+   {
+    "name": "Memory Express / CDW listings",
+    "url": "https://memoryexpress.com/Products/MX00123196",
+    "type": "review",
+    "accessed": "2026-12-09",
+    "covers": [
+     "connection",
+     "wireless"
+    ]
+   }
+  ],
+  "image": null,
+  "pending": {
+   "reason": "No free-licence photo found; steelseries.com blocked. Specs come only from reviews/retailers — re-check against SteelSeries before publishing.",
+   "searched": [
+    "commons",
+    "openverse (incl. license-filtered)",
+    "flickr (via openverse)",
+    "manufacturer site (blocked by proxy)",
+    "steelseries.com (blocked)"
+   ],
+   "candidates": []
+  }
+ },
+ {
+  "id": "gpu-rx-6700-xt",
+  "cat": "gpu",
+  "sub": "amd",
+  "name": "Radeon RX 6700 XT",
+  "brand": "AMD",
+  "model": "Radeon RX 6700 XT",
+  "released": "2021-03-18",
+  "msrpUsd": 479,
+  "desc": {
+   "en": "RDNA 2 graphics card for 1440p gaming with 40 compute units, 12 GB of GDDR6 on a 192-bit bus and 96 MB of Infinity Cache.",
+   "ar": "بطاقة رسوميات بمعمارية RDNA 2 للعب بدقة 1440p تضم 40 وحدة حوسبة و12 غيغابايت من ذاكرة GDDR6 على ناقل 192 بت و96 ميغابايت من Infinity Cache."
+  },
+  "compat": [
+   "PC",
+   "PCI Express x16 slot"
+  ],
+  "specs": {
+   "arch": "RDNA 2",
+   "chip": "Navi 22",
+   "process": "TSMC N7",
+   "released": "2021-03-18",
+   "msrpUsd": 479,
+   "shaders": 2560,
+   "computeUnits": 40,
+   "rtCores": 40,
+   "baseClock": 2321,
+   "boostClock": 2581,
+   "fp32": 13.22,
+   "vram": 12,
+   "memType": "GDDR6",
+   "memSpeed": 16,
+   "memBus": 192,
+   "bandwidth": 384,
+   "cache": 96,
+   "tbp": 230,
+   "pcie": "PCIe 4.0 x16"
+  },
+  "unverified": [],
+  "sources": [
+   {
+    "name": "Wikipedia — Radeon RX 6000 series (desktop table)",
+    "url": "https://en.wikipedia.org/wiki/Radeon_RX_6000_series",
+    "type": "reference",
+    "accessed": "2026-12-09",
+    "covers": [
+     "arch",
+     "chip",
+     "process",
+     "released",
+     "msrpUsd",
+     "shaders",
+     "computeUnits",
+     "rtCores",
+     "baseClock",
+     "boostClock",
+     "fp32",
+     "vram",
+     "memType",
+     "memSpeed",
+     "memBus",
+     "bandwidth",
+     "cache",
+     "tbp",
+     "pcie"
+    ]
+   }
+  ],
+  "image": null,
+  "pending": {
+   "reason": "Commons only has die shots (FritzchensFritz SWIR series) of the Navi 22 chip, not the card; the 2021 AMD press release page/image could not be located on amd.com.",
+   "searched": [
+    "commons",
+    "openverse (rate-limited, HTTP 429)",
+    "nvidia newsroom (images on iprsoftwaremedia.com - blocked)",
+    "amd.com newsroom",
+    "intel newsroom (blocked/redirect)",
+    "asus/rog",
+    "gigabyte/aorus (Akamai block)",
+    "msi (Akamai block)",
+    "sapphiretech.com"
+   ],
+   "candidates": [
+    "File:AMD@7nm@RDNA 2nd gen@Navi22@Radeon RX 6700 XT@215-0932396@ DSCx01@SWIR.jpg - GPU die only, not a card"
+   ]
+  }
+ },
+ {
+  "id": "gpu-arc-b570",
+  "cat": "gpu",
+  "sub": "intel",
+  "name": "Arc B570",
+  "brand": "Intel",
+  "model": "Arc B570",
+  "released": "2025-01-16",
+  "msrpUsd": 219,
+  "desc": {
+   "en": "Battlemage (Xe2) Intel Arc card with 18 Xe2-cores and 10 GB of GDDR6 on a 160-bit bus, launched at $219.",
+   "ar": "بطاقة Intel Arc من جيل Battlemage (Xe2) تضم 18 نواة Xe2 و10 غيغابايت من ذاكرة GDDR6 على ناقل 160 بت، أطلقت بسعر 219 دولاراً."
+  },
+  "compat": [
+   "PC",
+   "PCI Express x16 slot"
+  ],
+  "specs": {
+   "arch": "Xe2-HPG (Battlemage)",
+   "chip": "BMG-G21",
+   "process": "TSMC N5",
+   "released": "2025-01-16",
+   "msrpUsd": 219,
+   "shaders": 2304,
+   "computeUnits": 18,
+   "rtCores": 18,
+   "baseClock": 1700,
+   "boostClock": 2500,
+   "fp32": 11.52,
+   "vram": 10,
+   "memType": "GDDR6",
+   "memSpeed": 19,
+   "memBus": 160,
+   "bandwidth": 380,
+   "cache": 10,
+   "upscaling": "XeSS",
+   "tbp": 150,
+   "pcie": "PCIe 4.0 x8"
+  },
+  "unverified": [],
+  "sources": [
+   {
+    "name": "Wikipedia — Intel Arc (Battlemage table, Template:Intel Arc Battlemage)",
+    "url": "https://en.wikipedia.org/wiki/Intel_Arc",
+    "type": "reference",
+    "accessed": "2026-12-09",
+    "covers": [
+     "arch",
+     "chip",
+     "process",
+     "released",
+     "msrpUsd",
+     "shaders",
+     "computeUnits",
+     "rtCores",
+     "baseClock",
+     "boostClock",
+     "fp32",
+     "vram",
+     "memType",
+     "memSpeed",
+     "memBus",
+     "bandwidth",
+     "cache",
+     "tbp",
+     "pcie"
+    ]
+   }
+  ],
+  "image": null,
+  "pending": {
+   "reason": "No Intel Limited Edition exists (partner cards only); no Commons photo; Intel newsroom and intel.com are not reachable (Akamai block / redirect).",
+   "searched": [
+    "commons",
+    "openverse (rate-limited, HTTP 429)",
+    "nvidia newsroom (images on iprsoftwaremedia.com - blocked)",
+    "amd.com newsroom",
+    "intel newsroom (blocked/redirect)",
+    "asus/rog",
+    "gigabyte/aorus (Akamai block)",
+    "msi (Akamai block)",
+    "sapphiretech.com"
+   ],
+   "candidates": []
+  }
+ },
+ {
+  "id": "gpu-arc-a750",
+  "cat": "gpu",
+  "sub": "intel",
+  "name": "Arc A750",
+  "brand": "Intel",
+  "model": "Arc A750",
+  "released": "2022-10-14",
+  "msrpUsd": 289,
+  "desc": {
+   "en": "First-generation (Alchemist) Intel Arc card with 28 Xe-cores and 8 GB of GDDR6 on a 256-bit bus.",
+   "ar": "بطاقة Intel Arc من الجيل الأول (Alchemist) تضم 28 نواة Xe و8 غيغابايت من ذاكرة GDDR6 على ناقل 256 بت."
+  },
+  "compat": [
+   "PC",
+   "PCI Express x16 slot"
+  ],
+  "specs": {
+   "arch": "Xe-HPG (Alchemist)",
+   "chip": "ACM-G10",
+   "process": "TSMC N6",
+   "released": "2022-10-14",
+   "msrpUsd": 289,
+   "shaders": 3584,
+   "computeUnits": 28,
+   "rtCores": 28,
+   "baseClock": 2050,
+   "boostClock": 2400,
+   "fp32": 17.2,
+   "vram": 8,
+   "memType": "GDDR6",
+   "memSpeed": 16,
+   "memBus": 256,
+   "bandwidth": 512,
+   "cache": 16,
+   "upscaling": "XeSS",
+   "av1": true,
+   "tbp": 225,
+   "pcie": "PCIe 4.0 x16"
+  },
+  "unverified": [],
+  "sources": [
+   {
+    "name": "Wikipedia — Intel Arc (Alchemist table, Template:Intel Arc Alchemist)",
+    "url": "https://en.wikipedia.org/wiki/Intel_Arc",
+    "type": "reference",
+    "accessed": "2026-12-09",
+    "covers": [
+     "arch",
+     "chip",
+     "process",
+     "released",
+     "msrpUsd",
+     "shaders",
+     "computeUnits",
+     "rtCores",
+     "baseClock",
+     "boostClock",
+     "fp32",
+     "vram",
+     "memType",
+     "memSpeed",
+     "memBus",
+     "bandwidth",
+     "cache",
+     "tbp",
+     "pcie"
+    ]
+   }
+  ],
+  "image": null,
+  "pending": {
+   "reason": "No Commons photo of an A750 (searches return the French A750 motorway); Intel newsroom/intel.com not reachable.",
+   "searched": [
+    "commons",
+    "openverse (rate-limited, HTTP 429)",
+    "nvidia newsroom (images on iprsoftwaremedia.com - blocked)",
+    "amd.com newsroom",
+    "intel newsroom (blocked/redirect)",
+    "asus/rog",
+    "gigabyte/aorus (Akamai block)",
+    "msi (Akamai block)",
+    "sapphiretech.com"
+   ],
+   "candidates": []
+  }
+ },
+ {
+  "id": "mb-asrock-b850-steel-legend-wifi",
+  "cat": "motherboard",
+  "sub": "amd",
+  "name": "B850 Steel Legend WiFi",
+  "brand": "ASRock",
+  "model": "ASRock B850 Steel Legend WiFi",
+  "desc": {
+   "en": "White-themed ATX B850 board for AMD Ryzen 9000/8000/7000 (AM5) processors with four DDR5 slots, a PCIe 5.0 x16 slot, four M.2 slots (one PCIe 5.0), 2.5 Gb/s Ethernet and Wi-Fi 7.",
+   "ar": "لوحة أم بحجم ATX وشريحة B850 بتصميم أبيض لمعالجات AMD Ryzen 9000/8000/7000 (مقبس AM5)، مع أربعة منافذ DDR5 ومنفذ PCIe 5.0 x16 وأربعة منافذ M.2 (أحدها PCIe 5.0) وشبكة سلكية 2.5 غيغابت/ث وWi-Fi 7."
+  },
+  "compat": [
+   "AMD AM5",
+   "AMD Ryzen 9000/8000/7000",
+   "DDR5",
+   "ATX case"
+  ],
+  "specs": {
+   "socket": "AM5",
+   "chipset": "AMD B850",
+   "formFactor": "ATX",
+   "memSlots": 4,
+   "memType": "DDR5",
+   "memMax": 256,
+   "pcieSlots": "1x PCIe 5.0 x16 (CPU), 1x PCIe 4.0 x16 (x4 mode, chipset)",
+   "m2": 4,
+   "lan": "2.5 Gb/s (Realtek Dragon RTL8125BG)",
+   "wifi": "Wi-Fi 7 (802.11be 2x2, 160 MHz), Bluetooth 5.4",
+   "usb": "11 rear: 2x USB 3.2 Gen2 Type-C (10 Gb/s), 2x USB 3.2 Gen2 Type-A (10 Gb/s), 3x USB 3.2 Gen1 Type-A, 4x USB 2.0"
+  },
+  "unverified": [],
+  "sources": [
+   {
+    "name": "ASRock — B850 Steel Legend WiFi user manual (English, PDF), section 1.2 Specifications",
+    "url": "https://download.asrock.com/Manual/B850%20Steel%20Legend%20WiFi.pdf",
+    "type": "official",
+    "accessed": "2026-12-09",
+    "covers": [
+     "socket",
+     "chipset",
+     "formFactor",
+     "memSlots",
+     "memType",
+     "memMax",
+     "pcieSlots",
+     "m2",
+     "lan",
+     "wifi",
+     "usb"
+    ],
+    "note": "PCIE2 is disabled when M2_4 is occupied. VRM not stated in the manual; www.asrock.com returned an anti-bot challenge, so vrm is omitted."
+   }
+  ],
+  "image": null,
+  "pending": {
+   "reason": "No freely licensed photo found and the ASRock website/press pages (www.asrock.com) are behind an Incapsula anti-bot challenge, so no official product/press image could be obtained without bypassing it.",
+   "searched": [
+    "Wikimedia Commons (B850 motherboard, Steel Legend, motherboard sample 2024/2025)",
+    "Openverse / Flickr CC",
+    "www.asrock.com (Incapsula challenge — not bypassed)",
+    "download.asrock.com (manuals only, no images)"
+   ],
+   "candidates": []
+  }
+ },
+ {
+  "id": "case-fractal-meshify-2",
+  "cat": "case",
+  "sub": "atx",
+  "name": "Fractal Design Meshify 2",
+  "brand": "Fractal Design",
+  "model": "Meshify 2 (black, tempered glass)",
+  "released": "2020-11",
+  "desc": {
+   "en": "Mesh-fronted mid-tower with a very flexible interior: E-ATX support, up to 467 mm GPUs, room for many drives and three included 140 mm fans with a fan hub.",
+   "ar": "صندوق متوسط الحجم بواجهة شبكية ومساحة داخلية مرنة جداً: يدعم E-ATX وكروت شاشة حتى 467 مم ومساحة لأقراص كثيرة، ومعه ثلاث مراوح 140 مم وموزّع للمراوح."
+  },
+  "compat": [
+   "E-ATX",
+   "ATX",
+   "Micro-ATX",
+   "Mini-ITX"
+  ],
+  "specs": {
+   "formFactor": "Mid-tower ATX",
+   "mobo": "Mini-ITX, Micro-ATX, ATX, E-ATX (up to 285 mm)",
+   "gpuMax": 467,
+   "coolerMax": 185,
+   "radiators": "Front up to 3× 140/120 mm; top up to 4× 140 mm fan positions",
+   "fansIncluded": "2× 140 mm front, 1× 140 mm rear",
+   "frontIo": "2× USB 3.0, 1× USB-C, headphone and mic jacks",
+   "dimensions": "474 × 240 × 542 mm (H × W × D)"
+  },
+  "unverified": [
+   "msrpUsd"
+  ],
+  "sources": [
+   {
+    "name": "Tom's Hardware — Fractal Design Meshify 2 review (2020-11-11, spec table)",
+    "url": "https://www.tomshardware.com/reviews/fractal-design-meshify-2-review",
+    "type": "review",
+    "covers": [
+     "formFactor",
+     "mobo",
+     "gpuMax",
+     "coolerMax",
+     "radiators",
+     "fansIncluded",
+     "frontIo",
+     "dimensions",
+     "released"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence or reachable press photo of the Meshify 2.",
+   "searched": [
+    "commons ('Meshify', 'Fractal Meshify', 'Fractal Design case')",
+    "openverse ('fractal meshify')"
+   ],
+   "candidates": [
+    "https://www.flickr.com/photos/26577740@N07/50048641388 — rejected: CC BY-NC-SA"
+   ]
+  },
+  "image": null
+ },
+ {
+  "id": "case-lianli-lancool-216",
+  "cat": "case",
+  "sub": "atx",
+  "name": "Lian Li Lancool 216",
+  "brand": "Lian Li",
+  "model": "Lancool 216 (black)",
+  "released": "2022",
+  "msrpUsd": 100,
+  "desc": {
+   "en": "Budget-friendly airflow mid-tower with two 160 mm front fans and a 120 mm rear fan included, a rotatable PCIe bracket for vertical GPUs and E-ATX support.",
+   "ar": "صندوق متوسط الحجم بسعر مناسب يركّز على تدفق الهواء، مع مروحتين أماميتين 160 مم ومروحة خلفية 120 مم مرفقة، وحامل PCIe قابل للتدوير لتركيب كرت الشاشة عمودياً، ودعم لوحات E-ATX."
+  },
+  "compat": [
+   "E-ATX",
+   "ATX",
+   "Micro-ATX",
+   "Mini-ITX"
+  ],
+  "specs": {
+   "formFactor": "ATX mid-tower",
+   "mobo": "Mini-ITX, Micro-ATX, ATX, E-ATX",
+   "gpuMax": 391,
+   "coolerMax": 180,
+   "fansIncluded": "2× 160 mm front, 1× 120 mm rear",
+   "frontIo": "1× USB-C (10 Gbps), 2× USB 3.0 Type-A, audio"
+  },
+  "sources": [
+   {
+    "name": "Tom's Hardware — Lian Li Lancool 216 review (2022-12-02, spec table)",
+    "url": "https://www.tomshardware.com/reviews/lian-li-lancool-216-review",
+    "type": "review",
+    "covers": [
+     "formFactor",
+     "mobo",
+     "gpuMax",
+     "coolerMax",
+     "fansIncluded",
+     "frontIo",
+     "msrpUsd",
+     "released"
+    ],
+    "note": "gpuMax/coolerMax converted from the review's 15.4 in / 7.1 in.",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence photo of a Lancool 216 found.",
+   "searched": [
+    "commons ('Lancool', 'Lian Li Lancool')",
+    "openverse ('lian li lancool')"
+   ],
+   "candidates": [
+    "https://commons.wikimedia.org/wiki/File:Pea_sant_pc.jpg — not checked in detail: a built PC, case model not identified"
+   ]
+  },
+  "image": null,
+  "unverified": []
+ },
+ {
+  "id": "case-nzxt-h7-flow",
+  "cat": "case",
+  "sub": "atx",
+  "name": "NZXT H7 Flow",
+  "brand": "NZXT",
+  "model": "H7 Flow (2022)",
+  "released": "2022-05",
+  "msrpUsd": 130,
+  "desc": {
+   "en": "Mesh-front mid-tower with a tempered-glass side, E-ATX support, a large cable-management channel and two included 120 mm fans.",
+   "ar": "صندوق متوسط الحجم بواجهة شبكية وجانب من الزجاج المقسّى ودعم لوحات E-ATX وممر واسع لترتيب الكابلات ومروحتين 120 مم مرفقتين."
+  },
+  "compat": [
+   "E-ATX",
+   "ATX",
+   "Micro-ATX",
+   "Mini-ITX"
+  ],
+  "specs": {
+   "formFactor": "ATX mid-tower",
+   "mobo": "Mini-ITX, Micro-ATX, ATX, E-ATX",
+   "gpuMax": 400,
+   "coolerMax": 185,
+   "fansIncluded": "1× 120 mm front, 1× 120 mm rear",
+   "frontIo": "2× USB 3.2 Gen 1 Type-A, 1× USB-C, 3.5 mm audio"
+  },
+  "sources": [
+   {
+    "name": "Tom's Hardware — NZXT H7 Flow review (2022-05-25, spec table)",
+    "url": "https://www.tomshardware.com/reviews/nzxt-h7-flow-atx-mid-tower",
+    "type": "review",
+    "covers": [
+     "formFactor",
+     "mobo",
+     "gpuMax",
+     "coolerMax",
+     "fansIncluded",
+     "frontIo",
+     "msrpUsd",
+     "released"
+    ],
+    "note": "gpuMax/coolerMax converted from 15.74 in / 7.28 in.",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "Only booth photos of custom-painted NZXT cases on Commons (model not identifiable); no reachable press photo.",
+   "searched": [
+    "commons ('NZXT H7', 'NZXT case')",
+    "openverse ('nzxt h7', 'nzxt h5')"
+   ],
+   "candidates": [
+    "https://commons.wikimedia.org/wiki/File:Aphro_Lin_and_Chainsaw_Man_computer_cases_at_NZXT_booth_20221218a.jpg — rejected: event photo with person, custom-themed cases"
+   ]
+  },
+  "image": null,
+  "unverified": []
+ },
+ {
+  "id": "chair-secretlab-titan-evo",
+  "cat": "chair",
+  "sub": "gaming",
+  "name": "Secretlab TITAN Evo",
+  "brand": "Secretlab",
+  "model": "TITAN Evo (2022 Series), size Regular",
+  "released": "2021-07",
+  "msrpUsd": 449,
+  "desc": {
+   "en": "Popular gaming chair in three sizes with a built-in L-ADAPT 4-way lumbar system, magnetic memory-foam head pillow, 4D armrests, multi-tilt recline and a cold-cure foam seat.",
+   "ar": "كرسي ألعاب شهير بثلاثة مقاسات مع نظام دعم أسفل الظهر L-ADAPT المدمج رباعي الاتجاهات، ووسادة رأس مغناطيسية من الإسفنج الذكي، ومساند ذراع رباعية الأبعاد، وآلية إمالة متعددة، ومقعد من إسفنج مصبوب على البارد."
+  },
+  "compat": [],
+  "specs": {
+   "material": "Secretlab NEO Hybrid Leatherette or SoftWeave Plus fabric",
+   "maxLoad": 130,
+   "recline": "Multi-tilt mechanism with forward and backward recline",
+   "armrests": "4D adjustable",
+   "lumbar": "Built-in L-ADAPT 4-way lumbar support (height and firmness)",
+   "warranty": "3 years, extendable to 5 years"
+  },
+  "unverified": [],
+  "sources": [
+   {
+    "name": "Tom's Hardware — Secretlab Titan Evo 2022 review (2021-07-16, spec table)",
+    "url": "https://www.tomshardware.com/reviews/secretlab-titan-evo-2022-review-superior-gaming-chair",
+    "type": "review",
+    "covers": [
+     "material",
+     "maxLoad",
+     "recline",
+     "armrests",
+     "lumbar",
+     "warranty",
+     "msrpUsd",
+     "released"
+    ],
+    "note": "Regular size: max 130 kg (XL: 180 kg). Launch price $449 faux leather / $469 fabric.",
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "Secretlab — FAQ (weight limits, warranty)",
+    "url": "https://secretlab.co/pages/faq",
+    "type": "official",
+    "covers": [
+     "maxLoad",
+     "warranty"
+    ],
+    "note": "Search summary: Small/Regular 130 kg, XL 180 kg; up to 5-year extended warranty.",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "Only non-commercial (BY-NC-SA) or ND desk photos where the chair is not the subject; no Commons photo; secretlab.co press kit not reachable.",
+   "searched": [
+    "commons ('Secretlab', 'Secretlab TITAN', 'gaming chair')",
+    "openverse ('secretlab', 'secretlab titan')"
+   ],
+   "candidates": [
+    "https://www.flickr.com/photos/ (6eorges) 'S.O.T.A seating #Secretlab' — rejected: CC BY-NC-SA",
+    "Flickr JoshDMcK 'Updated The Workstation #secretlab' — rejected: whole workstation, CC BY-ND, chair not the subject"
+   ]
+  },
+  "image": null
+ },
+ {
+  "id": "console-ps5-slim-digital",
+  "cat": "console",
+  "sub": "playstation",
+  "name": "PlayStation 5 Slim Digital Edition",
+  "brand": "Sony",
+  "model": "PlayStation 5 Digital Edition (2023 slim revision, CFI-2000 series)",
+  "released": "2023-11",
+  "msrpUsd": 449.99,
+  "desc": {
+   "en": "Disc-less version of the 2023 slim PlayStation 5; launched with a 1 TB SSD (reduced to 825 GB on units sold from late 2025) and accepts the optional detachable disc drive.",
+   "ar": "النسخة الرقمية بدون مشغل أقراص من بلايستيشن 5 النحيف لعام 2023؛ أُطلقت بقرص SSD سعته 1 تيرابايت (خُفّض إلى 825 غيغابايت في الوحدات المبيعة منذ أواخر 2025) وتقبل مشغل الأقراص الاختياري القابل للتركيب."
+  },
+  "compat": [
+   "PS5",
+   "PS4 games (digital)"
+  ],
+  "specs": {
+   "formFactor": "Home console (vertical or horizontal)",
+   "cpu": "Custom AMD Zen 2, 8 cores",
+   "cpuArch": "Zen 2 (x86-64)",
+   "cpuCores": 8,
+   "cpuClock": 3.5,
+   "gpuArch": "Custom AMD RDNA 2",
+   "gpuCu": 36,
+   "gpuClock": 2230,
+   "tflops": 10.28,
+   "rayTracing": true,
+   "ram": 16,
+   "ramType": "GDDR6",
+   "unifiedMemory": true,
+   "storageType": "Custom PCIe 4.0 NVMe SSD",
+   "expansion": "M.2 NVMe PCIe Gen4 slot (up to 8 TB)",
+   "maxOutput": "4K",
+   "hdmi": "HDMI 2.1",
+   "wifi": "Wi-Fi 6",
+   "bluetooth": "5.1",
+   "ports": "Front: 2× USB-C (one USB 2.0-speed); rear: 2× USB-A (10 Gbps), HDMI 2.1, Gigabit Ethernet",
+   "backCompat": "Most PS4 games and PS VR games",
+   "subscriptions": "PlayStation Plus",
+   "released": "2023-11",
+   "msrpUsd": 449.99,
+   "storage": 1000,
+   "disc": "None (optional detachable Ultra HD Blu-ray drive sold separately, US$79.99/80)",
+   "dimensions": "358 × 216 × 80 mm"
+  },
+  "unverified": [
+   "weight"
+  ],
+  "sources": [
+   {
+    "name": "Wikipedia — PlayStation 5 (infobox and 'PlayStation 5 Slim' / 'Internal storage reduction' sections)",
+    "url": "https://en.wikipedia.org/wiki/PlayStation_5",
+    "type": "reference",
+    "accessed": "2026-12-09",
+    "covers": [
+     "formFactor",
+     "cpu",
+     "cpuArch",
+     "cpuCores",
+     "cpuClock",
+     "gpuArch",
+     "gpuCu",
+     "gpuClock",
+     "tflops",
+     "rayTracing",
+     "ram",
+     "ramType",
+     "unifiedMemory",
+     "storageType",
+     "expansion",
+     "maxOutput",
+     "hdmi",
+     "wifi",
+     "bluetooth",
+     "ports",
+     "backCompat",
+     "subscriptions",
+     "released",
+     "msrpUsd",
+     "storage",
+     "disc",
+     "weight",
+     "dimensions"
+    ],
+    "note": "Infobox lists Slim Digital 825 GB (formerly 1 TB) and 2.6 kg; article text also gives 2.6 kg. Launch price $50 above the original $399 Digital Edition."
+   },
+   {
+    "name": "TechRadar — PS5 Slim: where to buy, design and specs",
+    "url": "https://www.techradar.com/news/ps5-slim",
+    "type": "review",
+    "accessed": "2026-12-09",
+    "covers": [
+     "msrpUsd"
+    ]
+   }
+  ],
+  "image": null,
+  "pending": {
+   "reason": "No usable free or press photo of the PS5 Slim found: Commons has only a 304×487 low-quality cut-out; other Commons PS5 photos show the original 2020 chassis; Sony press site not reachable through the proxy.",
+   "searched": [
+    "commons (search 'PS5 Slim', 'PlayStation 5 slim', 'CFI-2000'; Category:PlayStation 5 / PlayStation 5 models)",
+    "openverse ('ps5 slim', 'playstation 5 slim')",
+    "flickr via openverse"
+   ],
+   "candidates": [
+    "https://commons.wikimedia.org/wiki/File:Playstation_5_mod%C3%A8le_slim_(%C3%A9dition_standard_avec_lecteur_de_disque_amovible.png — rejected: 304×487 px, blurry cut-out with artefacts",
+    "Commons 'Playstation 5.jpg', 'Immagine Playstation 5.jpg', 'Used Playstation 5 displayed at game store' — rejected: original 2020 model"
+   ]
+  }
+ },
+ {
+  "id": "console-ps5-slim",
+  "cat": "console",
+  "sub": "playstation",
+  "name": "PlayStation 5 Slim",
+  "brand": "Sony",
+  "model": "PlayStation 5 (2023 slim revision, CFI-2000 series) with disc drive",
+  "released": "2023-11",
+  "msrpUsd": 499.99,
+  "desc": {
+   "en": "The smaller 2023 revision of the PlayStation 5 with the same processor and graphics, a 1 TB SSD and a detachable Ultra HD Blu-ray disc drive.",
+   "ar": "النسخة الأصغر حجماً لعام 2023 من بلايستيشن 5 بنفس المعالج والرسوميات، مع قرص SSD بسعة 1 تيرابايت ومشغل أقراص Ultra HD Blu-ray قابل للفصل."
+  },
+  "compat": [
+   "PS5",
+   "PS4 games"
+  ],
+  "specs": {
+   "formFactor": "Home console (vertical or horizontal)",
+   "cpu": "Custom AMD Zen 2, 8 cores",
+   "cpuArch": "Zen 2 (x86-64)",
+   "cpuCores": 8,
+   "cpuClock": 3.5,
+   "gpuArch": "Custom AMD RDNA 2",
+   "gpuCu": 36,
+   "gpuClock": 2230,
+   "tflops": 10.28,
+   "rayTracing": true,
+   "ram": 16,
+   "ramType": "GDDR6",
+   "unifiedMemory": true,
+   "storageType": "Custom PCIe 4.0 NVMe SSD",
+   "expansion": "M.2 NVMe PCIe Gen4 slot (up to 8 TB)",
+   "maxOutput": "4K",
+   "hdmi": "HDMI 2.1",
+   "wifi": "Wi-Fi 6",
+   "bluetooth": "5.1",
+   "ports": "Front: 2× USB-C (one USB 2.0-speed); rear: 2× USB-A (10 Gbps), HDMI 2.1, Gigabit Ethernet",
+   "backCompat": "Most PS4 games and PS VR games",
+   "subscriptions": "PlayStation Plus",
+   "released": "2023-11",
+   "msrpUsd": 499.99,
+   "storage": 1000,
+   "disc": "Ultra HD Blu-ray (detachable drive)",
+   "weight": 3200,
+   "dimensions": "358 × 216 × 96 mm"
+  },
+  "unverified": [],
+  "sources": [
+   {
+    "name": "Wikipedia — PlayStation 5 (infobox and 'PlayStation 5 Slim' / 'Internal storage reduction' sections)",
+    "url": "https://en.wikipedia.org/wiki/PlayStation_5",
+    "type": "reference",
+    "accessed": "2026-12-09",
+    "covers": [
+     "formFactor",
+     "cpu",
+     "cpuArch",
+     "cpuCores",
+     "cpuClock",
+     "gpuArch",
+     "gpuCu",
+     "gpuClock",
+     "tflops",
+     "rayTracing",
+     "ram",
+     "ramType",
+     "unifiedMemory",
+     "storageType",
+     "expansion",
+     "maxOutput",
+     "hdmi",
+     "wifi",
+     "bluetooth",
+     "ports",
+     "backCompat",
+     "subscriptions",
+     "released",
+     "msrpUsd",
+     "storage",
+     "disc",
+     "weight",
+     "dimensions"
+    ]
+   },
+   {
+    "name": "TechRadar — PS5 Slim: where to buy, design and specs",
+    "url": "https://www.techradar.com/news/ps5-slim",
+    "type": "review",
+    "accessed": "2026-12-09",
+    "covers": [
+     "weight",
+     "dimensions",
+     "msrpUsd"
+    ],
+    "note": "Official spec list quoted in results: approx. 358 × 96 × 216 mm, approx. 3.2 kg."
+   }
+  ],
+  "image": null,
+  "pending": {
+   "reason": "No usable free or press photo of the PS5 Slim found: Commons has only a 304×487 low-quality cut-out; other Commons PS5 photos show the original 2020 chassis; Sony press site not reachable through the proxy.",
+   "searched": [
+    "commons (search 'PS5 Slim', 'PlayStation 5 slim', 'CFI-2000'; Category:PlayStation 5 / PlayStation 5 models)",
+    "openverse ('ps5 slim', 'playstation 5 slim')",
+    "flickr via openverse"
+   ],
+   "candidates": [
+    "https://commons.wikimedia.org/wiki/File:Playstation_5_mod%C3%A8le_slim_(%C3%A9dition_standard_avec_lecteur_de_disque_amovible.png — rejected: 304×487 px, blurry cut-out with artefacts",
+    "Commons 'Playstation 5.jpg', 'Immagine Playstation 5.jpg', 'Used Playstation 5 displayed at game store' — rejected: original 2020 model"
+   ]
+  }
+ },
+ {
+  "id": "controller-razer-wolverine-v3-pro",
+  "cat": "controller",
+  "sub": "xbox",
+  "name": "Razer Wolverine V3 Pro",
+  "brand": "Razer",
+  "model": "Wolverine V3 Pro wireless controller for Xbox & PC (RZ06-0520)",
+  "released": "2024-08",
+  "msrpUsd": 199.99,
+  "desc": {
+   "en": "Licensed wireless Xbox/PC pro controller with Hall-effect thumbsticks, four rear 'mouse-click' paddles, HyperSpeed wireless and USB-C wired mode.",
+   "ar": "يد تحكم احترافية لاسلكية مرخّصة لأجهزة Xbox والحاسوب بعصي تحكم بتأثير هول وأربعة مجاديف خلفية بنقرة تشبه الفأرة، واتصال HyperSpeed اللاسلكي ووضع سلكي عبر USB-C."
+  },
+  "compat": [
+   "Xbox Series X|S",
+   "Xbox One",
+   "PC"
+  ],
+  "specs": {
+   "platforms": "Xbox Series X|S, Xbox One, Windows PC",
+   "connection": "Razer HyperSpeed wireless, wired USB-C",
+   "released": "2024-08",
+   "sticks": "Hall-effect",
+   "backButtons": "4 rear paddles",
+   "polling": 250,
+   "batteryLife": 20
+  },
+  "unverified": [
+   "weight"
+  ],
+  "sources": [
+   {
+    "name": "Razer Support — At a Glance: Razer Wolverine V3 Pro (RZ06-0520)",
+    "url": "https://mysupport.razer.com/app/answers/detail/a_id/14588",
+    "type": "official",
+    "covers": [
+     "polling",
+     "platforms"
+    ],
+    "note": "250 Hz polling on wireless and when connected to Xbox (search summary); PC wired mode may be higher.",
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "TechRadar — Razer Wolverine V3 Pro review",
+    "url": "https://www.techradar.com/gaming/razer-wolverine-v3-pro-review",
+    "type": "review",
+    "covers": [
+     "msrpUsd",
+     "released"
+    ],
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "Tom's Guide — Razer Wolverine V3 Pro review",
+    "url": "https://www.tomsguide.com/gaming/gaming-peripherals/razer-wolverine-v3-pro-review",
+    "type": "review",
+    "covers": [
+     "sticks",
+     "batteryLife",
+     "weight",
+     "connection"
+    ],
+    "note": "Weight given as 10.7 oz (≈303 g); not an official Razer figure.",
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "Razer — Wolverine V3 Pro product page",
+    "url": "https://razer.com/console-controllers/razer-wolverine-v3-pro",
+    "type": "official",
+    "covers": [
+     "backButtons"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence photo of any Razer Wolverine controller found; razer.com press images not reachable.",
+   "searched": [
+    "commons ('Razer Wolverine')",
+    "openverse ('razer wolverine')"
+   ],
+   "candidates": []
+  },
+  "image": null
+ },
+ {
+  "id": "cooler-arctic-liquid-freezer-iii-360",
+  "cat": "cooler",
+  "sub": "liquid",
+  "name": "Arctic Liquid Freezer III 360",
+  "brand": "Arctic",
+  "model": "Liquid Freezer III 360 (black)",
+  "released": "2024",
+  "msrpUsd": 90.08,
+  "desc": {
+   "en": "Value 360 mm all-in-one liquid cooler with three Arctic P12 PWM fans, a copper base, an offset mounting option and an included LGA 1700 contact frame.",
+   "ar": "مبرد مائي متكامل بقياس 360 مم بسعر اقتصادي مع ثلاث مراوح Arctic P12 PWM وقاعدة نحاسية وخيار تثبيت بإزاحة وإطار تلامس مرفق لمقبس LGA 1700."
+  },
+  "compat": [
+   "LGA1700",
+   "AM5",
+   "AM4"
+  ],
+  "specs": {
+   "type": "All-in-one liquid cooler",
+   "radiator": 360,
+   "fans": "3× Arctic P12 PWM 120 mm (up to 1800 rpm)",
+   "sockets": "Intel LGA 1700; AMD AM5/AM4"
+  },
+  "sources": [
+   {
+    "name": "Tom's Hardware — Arctic Liquid Freezer III AIO review (2024, spec tables)",
+    "url": "https://www.tomshardware.com/pc-components/liquid-cooling/arctic-liquid-freezer-iii-aio-review",
+    "type": "review",
+    "covers": [
+     "type",
+     "radiator",
+     "fans",
+     "sockets",
+     "msrpUsd",
+     "released"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence or reachable press photo of the Liquid Freezer III.",
+   "searched": [
+    "commons ('Liquid Freezer', 'Arctic Liquid Freezer')",
+    "openverse ('arctic liquid freezer')"
+   ],
+   "candidates": []
+  },
+  "image": null,
+  "unverified": []
+ },
+ {
+  "id": "cooler-corsair-h150i-elite-capellix",
+  "cat": "cooler",
+  "sub": "liquid",
+  "name": "Corsair iCUE H150i Elite Capellix",
+  "brand": "Corsair",
+  "model": "iCUE H150i ELITE CAPELLIX 360 mm AIO",
+  "released": "2020-09",
+  "msrpUsd": 180,
+  "desc": {
+   "en": "360 mm all-in-one liquid cooler with three 120 mm PWM fans, a Capellix LED pump head and the iCUE Commander CORE controller for fan and lighting control.",
+   "ar": "مبرد مائي متكامل بقياس 360 مم مع ثلاث مراوح PWM مقاس 120 مم ورأس مضخة بإضاءة Capellix LED ووحدة التحكم iCUE Commander CORE للتحكم في المراوح والإضاءة."
+  },
+  "compat": [
+   "LGA1200",
+   "LGA115x",
+   "LGA2066",
+   "AM4",
+   "sTRX4"
+  ],
+  "specs": {
+   "type": "All-in-one liquid cooler",
+   "radiator": 360,
+   "fans": "3× 120 × 25 mm PWM",
+   "sockets": "Intel 115x, 1200, 2011x, 2066; AMD AM4, sTR4, sTRX4 (at launch)"
+  },
+  "sources": [
+   {
+    "name": "Tom's Hardware — Corsair H150i Elite Capellix review (2020-09-15, spec table)",
+    "url": "https://www.tomshardware.com/reviews/corsair-h150i-elite-capellix",
+    "type": "review",
+    "covers": [
+     "type",
+     "radiator",
+     "fans",
+     "sockets",
+     "msrpUsd",
+     "released"
+    ],
+    "note": "Socket list is from launch; newer brackets may add LGA1700/AM5.",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence or reachable press photo of the H150i Elite Capellix.",
+   "searched": [
+    "commons ('Corsair H150i', 'Corsair iCUE H150i')",
+    "openverse ('corsair h150i')"
+   ],
+   "candidates": []
+  },
+  "image": null,
+  "unverified": []
+ },
+ {
+  "id": "cooler-noctua-nh-u12s",
+  "cat": "cooler",
+  "sub": "air",
+  "name": "Noctua NH-U12S",
+  "brand": "Noctua",
+  "model": "NH-U12S (single NF-F12 fan)",
+  "desc": {
+   "en": "Slim 120 mm single-tower air cooler with five heatpipes and Noctua's NF-F12 fan; at 158 mm tall it fits most mid-tower cases and clears tall memory.",
+   "ar": "مبرد هوائي نحيف ببرج واحد مقاس 120 مم بخمسة أنابيب حرارية ومروحة NF-F12 من Noctua؛ ويناسب ارتفاعه البالغ 158 مم معظم الصناديق المتوسطة ولا يعيق شرائح الذاكرة الطويلة."
+  },
+  "compat": [
+   "AM5",
+   "AM4",
+   "LGA1700",
+   "LGA1851",
+   "LGA1200",
+   "LGA115x"
+  ],
+  "specs": {
+   "type": "Single-tower air cooler, 5 heatpipes",
+   "fans": "1× Noctua NF-F12 120 mm PWM",
+   "noise": 22.4,
+   "height": 158,
+   "sockets": "AM5, AM4, LGA1851, LGA1700, LGA1200, LGA1156/1155/1150/1151"
+  },
+  "unverified": [
+   "released",
+   "msrpUsd"
+  ],
+  "sources": [
+   {
+    "name": "Noctua — NH-U12S specification page",
+    "url": "https://noctua.at/fr/products/cpu-cooler-retail/nh-u12s/specification",
+    "type": "official",
+    "covers": [
+     "type",
+     "fans",
+     "noise",
+     "height",
+     "sockets"
+    ],
+    "note": "Read via search summary (host not reachable for direct fetch).",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "Commons has Noctua photos (NH-D15 already used) but none confirmed of the NH-U12S; Openverse blocked by rate limit during search; noctua.at press images not reachable.",
+   "searched": [
+    "commons ('Noctua NH-U12S', 'Noctua cooler')",
+    "openverse ('noctua nh-u12s')"
+   ],
+   "candidates": []
+  },
+  "image": null
+ },
+ {
+  "id": "keyboard-corsair-k100-rgb",
+  "cat": "keyboard",
+  "sub": "mechanical",
+  "name": "Corsair K100 RGB",
+  "brand": "Corsair",
+  "model": "K100 RGB optical-mechanical gaming keyboard",
+  "released": "2020-10",
+  "msrpUsd": 230,
+  "desc": {
+   "en": "Corsair's flagship full-size wired keyboard with OPX optical-mechanical (or Cherry MX Speed) switches, 4,000 Hz polling, an aluminium top plate, PBT keycaps, an iCUE control wheel and USB passthrough.",
+   "ar": "لوحة المفاتيح الرائدة كاملة الحجم من Corsair، سلكية بمفاتيح OPX الضوئية الميكانيكية (أو Cherry MX Speed)، ومعدل استطلاع 4000 هرتز، ولوحة علوية من الألومنيوم وأغطية PBT، وعجلة تحكم iCUE ومنفذ USB تمريري."
+  },
+  "compat": [
+   "PC"
+  ],
+  "specs": {
+   "switchType": "Corsair OPX optical-mechanical or Cherry MX Speed Silver",
+   "hallEffect": false,
+   "layout": "Full-size + 6 macro keys and control wheel",
+   "polling": 4000,
+   "rgb": true,
+   "connection": "Wired (2× USB-A, non-removable braided cable)",
+   "weight": 1310,
+   "released": "2020-10"
+  },
+  "sources": [
+   {
+    "name": "Tom's Hardware — Corsair K100 RGB review (2020-10-14, spec table)",
+    "url": "https://www.tomshardware.com/reviews/corsair-k100-rgb-gaming-keyboard",
+    "type": "review",
+    "covers": [
+     "switchType",
+     "layout",
+     "polling",
+     "rgb",
+     "connection",
+     "weight",
+     "msrpUsd",
+     "released"
+    ],
+    "note": "Price quoted as $230.",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "unverified": [],
+  "pending": {
+   "reason": "No free-licence or reachable press photo of the K100 RGB.",
+   "searched": [
+    "commons ('Corsair K100', 'Corsair keyboard', Category:Corsair keyboards)",
+    "openverse ('corsair k100', 'corsair keyboard k70')"
+   ],
+   "candidates": []
+  },
+  "image": null
+ },
+ {
+  "id": "keyboard-hyperx-alloy-origins",
+  "cat": "keyboard",
+  "sub": "mechanical",
+  "name": "HyperX Alloy Origins",
+  "brand": "HyperX",
+  "model": "Alloy Origins mechanical gaming keyboard (full-size)",
+  "msrpUsd": 109.99,
+  "desc": {
+   "en": "Full-size wired RGB keyboard with HyperX's own Red, Aqua or Blue mechanical switches, an aircraft-grade aluminium body and a detachable USB-C cable.",
+   "ar": "لوحة مفاتيح سلكية كاملة الحجم بإضاءة RGB ومفاتيح HyperX الميكانيكية (الحمراء أو المائية أو الزرقاء)، بهيكل من الألومنيوم وكابل USB-C قابل للفصل."
+  },
+  "compat": [
+   "PC"
+  ],
+  "specs": {
+   "switchType": "HyperX Red (linear), Aqua (tactile) or Blue (clicky)",
+   "hallEffect": false,
+   "actuation": "1.8 mm (HyperX Red)",
+   "layout": "Full-size",
+   "rgb": true,
+   "connection": "Wired USB-C (detachable braided cable)",
+   "weight": 1075
+  },
+  "unverified": [
+   "released",
+   "polling"
+  ],
+  "sources": [
+   {
+    "name": "Tom's Hardware — HyperX Alloy Origins review (updated 2020-10-05, spec table)",
+    "url": "https://www.tomshardware.com/reviews/hyperx-alloy-origins-mechanical-gaming-keyboard,6373.html",
+    "type": "review",
+    "covers": [
+     "switchType",
+     "layout",
+     "rgb",
+     "connection",
+     "weight",
+     "msrpUsd"
+    ],
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "TweakTown — HyperX Alloy Origins review",
+    "url": "https://www.tweaktown.com/reviews/9205/hyperx-alloy-origins-mechanical-gaming-keyboard-review/-",
+    "type": "review",
+    "covers": [
+     "actuation"
+    ],
+    "note": "Red switch: 45 g, 1.8 mm actuation (search summary).",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "Only non-commercial (BY-NC-ND) Flickr photos of other HyperX Alloy models found; no Commons photo; HP/HyperX press site not reachable.",
+   "searched": [
+    "commons ('HyperX Alloy', 'HyperX Alloy Origins')",
+    "openverse ('hyperx alloy origins', 'hyperx alloy', 'hyperx keyboard')"
+   ],
+   "candidates": [
+    "https://www.flickr.com/photos/107685736@N07/31937306963 — rejected: CC BY-NC-ND and shows the Alloy FPS, not Origins"
+   ]
+  },
+  "image": null
+ },
+ {
+  "id": "keyboard-logitech-g915-tkl",
+  "cat": "keyboard",
+  "sub": "mechanical",
+  "name": "Logitech G915 TKL LIGHTSPEED",
+  "brand": "Logitech",
+  "model": "G915 TKL LIGHTSPEED Wireless RGB Mechanical Gaming Keyboard",
+  "released": "2020",
+  "desc": {
+   "en": "Slim 22 mm tenkeyless wireless keyboard with low-profile GL switches (tactile, clicky or linear), an aluminium top plate, LIGHTSPEED 2.4 GHz and Bluetooth, and a claimed 40-hour battery.",
+   "ar": "لوحة مفاتيح لاسلكية نحيفة بسماكة 22 مم بدون لوحة أرقام، بمفاتيح GL منخفضة الارتفاع (لمسية أو بنقرة أو خطية) ولوحة علوية من الألومنيوم واتصال LIGHTSPEED بتردد 2.4 غيغاهرتز وBluetooth، وبطارية تدوم حتى 40 ساعة وفق الشركة."
+  },
+  "compat": [
+   "PC",
+   "Mac"
+  ],
+  "specs": {
+   "switchType": "Logitech GL low-profile (Tactile, Clicky or Linear)",
+   "hallEffect": false,
+   "layout": "TKL",
+   "rgb": true,
+   "connection": "LIGHTSPEED 2.4 GHz wireless, Bluetooth, wired (Micro-USB)",
+   "batteryLife": 40,
+   "weight": 810,
+   "released": "2020"
+  },
+  "unverified": [
+   "msrpUsd",
+   "polling"
+  ],
+  "sources": [
+   {
+    "name": "Tom's Hardware — Logitech G915 TKL wireless gaming keyboard review (2020-08-25, spec table)",
+    "url": "https://www.tomshardware.com/reviews/logitech-g915-tkl-wireless-gaming-keyboard",
+    "type": "review",
+    "covers": [
+     "switchType",
+     "layout",
+     "rgb",
+     "connection",
+     "batteryLife",
+     "weight",
+     "released"
+    ],
+    "note": "Battery: Logitech claims 40 h per charge.",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence photo of the G915/G915 TKL found on Commons or Openverse (only an ND desk photo where the keyboard is a small part of a desk setup).",
+   "searched": [
+    "commons ('Logitech G915', Category:Logitech G keyboards)",
+    "openverse ('logitech g915', 'logitech g pro keyboard')"
+   ],
+   "candidates": [
+    "https://www.flickr.com/photos/8569941@N04/52230351355 — rejected: whole desk setup ('My Desk 2022'), CC BY-ND, keyboard not the subject"
+   ]
+  },
+  "image": null
+ },
+ {
+  "id": "keyboard-razer-huntsman-v3-pro-tkl",
+  "cat": "keyboard",
+  "sub": "mechanical",
+  "name": "Razer Huntsman V3 Pro TKL",
+  "brand": "Razer",
+  "model": "Huntsman V3 Pro Tenkeyless",
+  "released": "2023",
+  "msrpUsd": 219.99,
+  "desc": {
+   "en": "Tenkeyless keyboard with Razer's second-generation analog optical switches, adjustable 0.1–4.0 mm actuation, Rapid Trigger mode, an aluminium top plate and doubleshot PBT keycaps.",
+   "ar": "لوحة مفاتيح بدون لوحة أرقام بمفاتيح Razer الضوئية التناظرية من الجيل الثاني، مع نقطة تفعيل قابلة للضبط من 0.1 إلى 4.0 مم ووضع Rapid Trigger ولوحة علوية من الألومنيوم وأغطية PBT مزدوجة الحقن."
+  },
+  "compat": [
+   "PC"
+  ],
+  "specs": {
+   "switchType": "Razer Analog Optical Switches Gen-2 (40 g)",
+   "hallEffect": false,
+   "rapidTrigger": true,
+   "actuation": "0.1–4.0 mm adjustable",
+   "layout": "TKL",
+   "polling": 1000,
+   "rgb": true,
+   "connection": "Wired USB-C (detachable braided cable)",
+   "released": "2023"
+  },
+  "sources": [
+   {
+    "name": "Tom's Hardware — Razer Huntsman V3 Pro TKL review (2023-11-05)",
+    "url": "https://www.tomshardware.com/peripherals/keyboards/razer-huntsman-v3-pro-tkl-review",
+    "type": "review",
+    "covers": [
+     "switchType",
+     "rapidTrigger",
+     "actuation",
+     "layout",
+     "polling",
+     "rgb",
+     "connection",
+     "msrpUsd",
+     "released"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence or reachable press photo of the Huntsman V3 Pro (any size) found.",
+   "searched": [
+    "commons ('Razer Huntsman', 'Razer Huntsman V3', Category:Razer keyboards)",
+    "openverse ('razer huntsman', 'razer huntsman v3 pro')",
+    "flickr via openverse"
+   ],
+   "candidates": []
+  },
+  "image": null,
+  "unverified": []
+ },
+ {
+  "id": "keyboard-wooting-60he",
+  "cat": "keyboard",
+  "sub": "magnetic",
+  "name": "Wooting 60HE",
+  "brand": "Wooting",
+  "model": "Wooting 60HE (Lekker Linear60 switches)",
+  "released": "2022",
+  "msrpUsd": 175,
+  "desc": {
+   "en": "Compact 60% wired keyboard with Hall-effect magnetic Lekker switches whose actuation point can be set per key from 0.1 to 4.0 mm, plus Rapid Trigger; a reference board in competitive FPS games.",
+   "ar": "لوحة مفاتيح سلكية مدمجة بنسبة 60% بمفاتيح Lekker مغناطيسية بتأثير هول يمكن ضبط نقطة تفعيل كل مفتاح فيها من 0.1 إلى 4.0 مم، مع ميزة Rapid Trigger؛ وتُعد مرجعاً في ألعاب التصويب التنافسية."
+  },
+  "compat": [
+   "PC",
+   "Mac"
+  ],
+  "specs": {
+   "switchType": "Gateron Lekker Linear60 (Hall-effect magnetic)",
+   "hallEffect": true,
+   "rapidTrigger": true,
+   "actuation": "0.1–4.0 mm per key (0.1 mm steps)",
+   "layout": "60%",
+   "rgb": true,
+   "connection": "Wired USB-C",
+   "released": "2022"
+  },
+  "unverified": [
+   "hotSwap",
+   "polling"
+  ],
+  "sources": [
+   {
+    "name": "Reviewed — Wooting 60HE review",
+    "url": "https://reviewed.com/gaming/content/wooting-60he-review",
+    "type": "review",
+    "covers": [
+     "switchType",
+     "msrpUsd"
+    ],
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "Wooting — 60HE product page",
+    "url": "https://wooting.io/product/wooting-60he",
+    "type": "official",
+    "covers": [
+     "actuation",
+     "rapidTrigger",
+     "hallEffect",
+     "layout"
+    ],
+    "note": "Read via search summary only (host not reachable through proxy).",
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "PC Gamer — Wooting 60HE v2 review",
+    "url": "https://pcgamer.com/hardware/gaming-keyboards/wooting-60he-v2-review",
+    "type": "review",
+    "covers": [
+     "released"
+    ],
+    "note": "Says the Lekker L60 switches were reviewed in 2022; 8,000 Hz polling belongs to the v2, not this model.",
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "RTINGS — Wooting 60HE review",
+    "url": "https://rtings.com/keyboard/reviews/wooting/60he",
+    "type": "review",
+    "covers": [
+     "connection",
+     "rgb"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence photo of a Wooting keyboard on Commons/Openverse; wooting.io press images not reachable through the proxy.",
+   "searched": [
+    "commons ('Wooting', 'Wooting keyboard', 'Wooting 60HE')",
+    "openverse ('wooting', 'wooting keyboard', 'wooting 60he')"
+   ],
+   "candidates": []
+  },
+  "image": null
+ },
+ {
+  "id": "psu-bequiet-dark-power-13-1000w",
+  "cat": "psu",
+  "sub": "atx",
+  "name": "be quiet! Dark Power 13 1000W",
+  "brand": "be quiet!",
+  "model": "Dark Power 13 1000W (BN335) 80 PLUS Titanium",
+  "desc": {
+   "en": "Flagship 1000 W fully modular power supply with 80 PLUS Titanium efficiency, ATX 3.x with a native 12VHPWR / 12V-2x6 connector, four 12 V rails and a near-silent Silent Wings fluid-dynamic-bearing fan.",
+   "ar": "مزود طاقة رائد بقدرة 1000 واط معياري بالكامل بكفاءة 80 PLUS Titanium، متوافق مع ATX 3.x مع موصل 12VHPWR / 12V-2x6 أصلي، وأربعة خطوط 12 فولت، ومروحة Silent Wings شبه صامتة بمحمل سائل ديناميكي."
+  },
+  "compat": [
+   "ATX"
+  ],
+  "specs": {
+   "wattage": 1000,
+   "efficiency": "80 PLUS Titanium",
+   "atx": "ATX 3.0 at launch (later units/pages list ATX 3.1)",
+   "modular": "Fully modular",
+   "gpuConnectors": "12VHPWR (12V-2x6) + 6+2-pin PCIe",
+   "fan": "Silent Wings, fluid dynamic bearing",
+   "warranty": 10
+  },
+  "unverified": [
+   "released",
+   "msrpUsd"
+  ],
+  "sources": [
+   {
+    "name": "be quiet! — Dark Power 13 product page",
+    "url": "https://www.bequiet.com/en/powersupply/4042",
+    "type": "official",
+    "covers": [
+     "wattage",
+     "efficiency",
+     "atx",
+     "fan"
+    ],
+    "note": "Search summary; official page lists ATX 3.1, while launch reviews list ATX 3.0.",
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "igor'sLAB — be quiet! Dark Power 13 1000W review",
+    "url": "https://www.igorslab.de/en/be-quiet-dark-power-13-1000w-netzteil-im-test-titanium-effizienz-und-richtig-leise/1/",
+    "type": "review",
+    "covers": [
+     "atx"
+    ],
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "Galaxus — be quiet! Dark Power 13 1000 W listing",
+    "url": "https://www.galaxus.de/en/s1/product/be-quiet-dark-power-13-1000-w-power-supply-pc-23807066",
+    "type": "review",
+    "covers": [
+     "gpuConnectors",
+     "modular"
+    ],
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "Newegg — be quiet! Dark Power 13 1000W listing",
+    "url": "https://www.newegg.ca/be-quiet-atx-3-0-compatible-1000-w-80-plus-titanium-certified-power-supplies-black/p/1HU-004H-000R8",
+    "type": "review",
+    "covers": [
+     "modular",
+     "warranty"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence or reachable press photo of the Dark Power 13 (bequiet.com not reachable).",
+   "searched": [
+    "commons ('Dark Power 13', 'be quiet! power supply')",
+    "openverse ('be quiet dark power')"
+   ],
+   "candidates": []
+  },
+  "image": null
+ },
+ {
+  "id": "psu-corsair-rm850x-2021",
+  "cat": "psu",
+  "sub": "atx",
+  "name": "Corsair RM850x (2021)",
+  "brand": "Corsair",
+  "model": "RM850x (2021) 850 W 80 PLUS Gold fully modular ATX PSU",
+  "released": "2021",
+  "desc": {
+   "en": "Popular 850 W fully modular ATX power supply built by CWT, 80 PLUS Gold, with a 140 mm magnetic-levitation fan that stops at low load and a 10-year warranty.",
+   "ar": "مزود طاقة ATX معياري بالكامل بقدرة 850 واط من تصنيع CWT بشهادة 80 PLUS Gold، مع مروحة 140 مم بمحمل مغناطيسي تتوقف عند الأحمال المنخفضة وضمان 10 سنوات."
+  },
+  "compat": [
+   "ATX"
+  ],
+  "specs": {
+   "wattage": 850,
+   "efficiency": "80 PLUS Gold (Cybenetics Gold)",
+   "atx": "ATX12V v2.53, EPS 2.92",
+   "modular": "Fully modular",
+   "gpuConnectors": "4× 6+2-pin PCIe (on 2 cables)",
+   "protections": "OVP, UVP, OPP, OCP (+12V), OTP, SCP, surge, inrush",
+   "fan": "140 mm magnetic-levitation (Corsair NR140ML), semi-passive",
+   "warranty": 10
+  },
+  "sources": [
+   {
+    "name": "Tom's Hardware — Corsair RM850x (2021) power supply review (spec tables)",
+    "url": "https://www.tomshardware.com/reviews/corsair-rm850x-2021-power-supply-review",
+    "type": "review",
+    "covers": [
+     "wattage",
+     "efficiency",
+     "atx",
+     "modular",
+     "gpuConnectors",
+     "protections",
+     "fan",
+     "warranty"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "unverified": [
+   "msrpUsd"
+  ],
+  "pending": {
+   "reason": "No free-licence or reachable press photo of the RM850x (2021).",
+   "searched": [
+    "commons ('Corsair RM850x', 'Corsair RMx')",
+    "openverse ('corsair rm850x')"
+   ],
+   "candidates": []
+  },
+  "image": null
+ },
+ {
+  "id": "psu-seasonic-focus-gx-750-atx3",
+  "cat": "psu",
+  "sub": "atx",
+  "name": "Seasonic FOCUS GX-750 ATX 3.0",
+  "brand": "Seasonic",
+  "model": "FOCUS GX-750 (ATX 3.0) 750 W 80 PLUS Gold",
+  "desc": {
+   "en": "750 W fully modular 80 PLUS Gold power supply updated for ATX 3.0 / PCIe 5.0 with a native 12V-2x6/12VHPWR cable, a 135 mm fluid-dynamic-bearing fan and a 10-year warranty.",
+   "ar": "مزود طاقة معياري بالكامل بقدرة 750 واط وشهادة 80 PLUS Gold، محدّث لمعيار ATX 3.0 / PCIe 5.0 مع كابل 12VHPWR أصلي، ومروحة 135 مم بمحمل سائل ديناميكي وضمان 10 سنوات."
+  },
+  "compat": [
+   "ATX"
+  ],
+  "specs": {
+   "wattage": 750,
+   "efficiency": "80 PLUS Gold",
+   "atx": "ATX 3.0, PCIe 5.0",
+   "modular": "Fully modular",
+   "fan": "135 mm fluid dynamic bearing, semi-fanless",
+   "warranty": 10
+  },
+  "unverified": [
+   "gpuConnectors",
+   "released"
+  ],
+  "sources": [
+   {
+    "name": "Seasonic — FOCUS GX ATX 3.0 product page",
+    "url": "https://seasonic.com/atx3-focus-gx",
+    "type": "official",
+    "covers": [
+     "wattage",
+     "efficiency",
+     "atx",
+     "modular",
+     "warranty"
+    ],
+    "note": "Read via search summary; dimensions 140 × 150 × 86 mm.",
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "Wccftech — Seasonic Focus GX-750 ATX 3.0 PSU impressions",
+    "url": "https://wccftech.com/review/seasonic-focus-gx-750-atx-3-0-psu-impressions-solid-design-that-focuses-at-mainstream-pcs/",
+    "type": "review",
+    "covers": [
+     "fan"
+    ],
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "TechPowerUp — Seasonic FOCUS GX ATX 3.0 850 W review",
+    "url": "https://techpowerup.com/review/seasonic-focus-gx-atx-3-0-850-w",
+    "type": "review",
+    "covers": [
+     "fan"
+    ],
+    "note": "Search summary only (135 mm fan, same platform).",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence or reachable press photo of the Focus GX ATX 3.0.",
+   "searched": [
+    "commons ('Seasonic Focus', 'Seasonic power supply')",
+    "openverse ('seasonic focus')"
+   ],
+   "candidates": []
+  },
+  "image": null
+ },
+ {
+  "id": "ram-gskill-trident-z5-rgb-ddr5-6000-32gb",
+  "cat": "ram",
+  "sub": "ddr5",
+  "name": "G.Skill Trident Z5 RGB DDR5-6000 32 GB",
+  "brand": "G.Skill",
+  "model": "Trident Z5 RGB 32 GB (2 × 16 GB) DDR5-6000 CL30 (F5-6000J3040F16GX2-TZ5RK, black)",
+  "desc": {
+   "en": "High-end DDR5 kit with brushed-aluminium heat spreaders and an RGB light bar, rated DDR5-6000 at CL30 and 1.35 V with an Intel XMP profile.",
+   "ar": "طقم ذاكرة DDR5 متطور بمبددات حرارة من الألومنيوم المصقول وشريط إضاءة RGB، بسرعة DDR5-6000 وزمن CL30 وجهد 1.35 فولت مع ملف Intel XMP."
+  },
+  "compat": [
+   "DDR5 DIMM"
+  ],
+  "specs": {
+   "capacity": 32,
+   "modules": "2 × 16 GB",
+   "ddr": "DDR5",
+   "formFactor": "DIMM (288-pin)",
+   "speed": 6000,
+   "cas": 30,
+   "timings": "30-40-40-96",
+   "latencyNs": 10,
+   "voltage": 1.35,
+   "rgb": true
+  },
+  "unverified": [
+   "xmp",
+   "expo",
+   "heightMm",
+   "released",
+   "msrpUsd"
+  ],
+  "sources": [
+   {
+    "name": "Newegg — G.Skill Trident Z5 RGB 32GB DDR5-6000 CL30 (F5-6000J3040F16GX2-TZ5RK)",
+    "url": "https://www.newegg.ca/g-skill-trident-z5-rgb-series-32gb-ddr5-6000-cas-latency-cl30-desktop-memory-black/p/N82E16820374377",
+    "type": "review",
+    "covers": [
+     "capacity",
+     "modules",
+     "ddr",
+     "speed",
+     "cas",
+     "timings",
+     "voltage",
+     "rgb"
+    ],
+    "note": "Read via search summary. latencyNs calculated as 2000 × CL / speed.",
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "KitGuru — G.Skill Trident Z5 RGB 32GB 6000MHz review",
+    "url": "https://www.kitguru.net/components/memory/luke-hill/g-skill-trident-z5-rgb-32gb-6000mhz-review/",
+    "type": "review",
+    "covers": [
+     "rgb",
+     "formFactor"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence photo of Trident Z5 (DDR5) modules; G.Skill press site not reachable.",
+   "searched": [
+    "commons ('Trident Z5', 'G.Skill Trident Z5')",
+    "openverse ('trident z5')"
+   ],
+   "candidates": [
+    "https://commons.wikimedia.org/wiki/File:2025_Wn%C4%99trze_komputera_PC.jpg — not used: full PC interior, memory model not clearly identifiable"
+   ]
+  },
+  "image": null
+ },
+ {
+  "id": "ssd-crucial-t700-2tb",
+  "cat": "ssd",
+  "sub": "nvme",
+  "name": "Crucial T700 2TB",
+  "brand": "Crucial (Micron)",
+  "model": "T700 2TB PCIe Gen5 NVMe M.2 SSD (CT2000T700SSD3)",
+  "released": "2023-05",
+  "msrpUsd": 339.99,
+  "desc": {
+   "en": "One of the first consumer PCIe 5.0 SSDs, rated up to 12,400 MB/s reads with the Phison E26 controller and Micron 232-layer TLC.",
+   "ar": "من أوائل أقراص SSD الاستهلاكية بواجهة PCIe 5.0، بسرعة قراءة تصل إلى 12400 ميغابايت/ث مع متحكم Phison E26 وذاكرة Micron TLC بـ232 طبقة."
+  },
+  "compat": [
+   "PC (M.2 2280)"
+  ],
+  "specs": {
+   "capacity": 2000,
+   "interface": "PCIe 5.0 x4 NVMe",
+   "formFactor": "M.2 2280",
+   "nand": "Micron 232-layer TLC",
+   "controller": "Phison E26",
+   "dram": "LPDDR4",
+   "read": 12400,
+   "write": 11800,
+   "randRead": 1500,
+   "randWrite": 1500,
+   "tbw": 1200,
+   "warranty": 5
+  },
+  "sources": [
+   {
+    "name": "Tom's Hardware — Crucial T700 SSD review (2023-05-30, spec table)",
+    "url": "https://www.tomshardware.com/reviews/crucial-t700-ssd-review",
+    "type": "review",
+    "covers": [
+     "capacity",
+     "interface",
+     "formFactor",
+     "nand",
+     "controller",
+     "dram",
+     "read",
+     "write",
+     "randRead",
+     "randWrite",
+     "tbw",
+     "warranty",
+     "msrpUsd",
+     "released"
+    ],
+    "note": "Manufacturer spec table reproduced in the review.",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence or reachable press photo of this exact drive.",
+   "searched": [
+    "commons ('Crucial T700')",
+    "openverse ('crucial t700')"
+   ],
+   "candidates": []
+  },
+  "image": null,
+  "unverified": []
+ },
+ {
+  "id": "ssd-crucial-t705-2tb",
+  "cat": "ssd",
+  "sub": "nvme",
+  "name": "Crucial T705 2TB",
+  "brand": "Crucial (Micron)",
+  "model": "T705 2TB PCIe Gen5 NVMe M.2 SSD (CT2000T705SSD3)",
+  "released": "2024-02",
+  "msrpUsd": 399.99,
+  "desc": {
+   "en": "PCIe 5.0 NVMe SSD rated up to 14,500 MB/s reads, using the Phison E26 controller and Micron 232-layer TLC; sold bare or with a heatsink.",
+   "ar": "قرص SSD بواجهة PCIe 5.0 NVMe بسرعة قراءة تصل إلى 14500 ميغابايت/ث، بمتحكم Phison E26 وذاكرة Micron TLC بـ232 طبقة؛ يُباع بدون مبدد حراري أو معه."
+  },
+  "compat": [
+   "PC (M.2 2280)"
+  ],
+  "specs": {
+   "capacity": 2000,
+   "interface": "PCIe 5.0 x4 NVMe",
+   "formFactor": "M.2 2280",
+   "nand": "Micron 232-layer TLC",
+   "controller": "Phison E26",
+   "dram": "LPDDR4",
+   "read": 14500,
+   "write": 12700,
+   "randRead": 1550,
+   "randWrite": 1800,
+   "tbw": 1200,
+   "warranty": 5
+  },
+  "sources": [
+   {
+    "name": "Tom's Hardware — Crucial T705 2TB SSD review (2024-02-20, spec table)",
+    "url": "https://www.tomshardware.com/pc-components/ssds/crucial-t705-2tb-ssd-review",
+    "type": "review",
+    "covers": [
+     "capacity",
+     "interface",
+     "formFactor",
+     "nand",
+     "controller",
+     "dram",
+     "read",
+     "write",
+     "randRead",
+     "randWrite",
+     "tbw",
+     "warranty",
+     "msrpUsd",
+     "released"
+    ],
+    "note": "Manufacturer spec table reproduced in the review.",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence or reachable press photo of this exact drive.",
+   "searched": [
+    "commons ('Crucial T705', 'Crucial T700')",
+    "openverse ('crucial t700')"
+   ],
+   "candidates": []
+  },
+  "image": null,
+  "unverified": []
+ },
+ {
+  "id": "ssd-kingston-kc3000-2tb",
+  "cat": "ssd",
+  "sub": "nvme",
+  "name": "Kingston KC3000 2TB",
+  "brand": "Kingston",
+  "model": "KC3000 2048GB PCIe 4.0 NVMe M.2 SSD (SKC3000D/2048G)",
+  "released": "2021-12",
+  "msrpUsd": 399.99,
+  "desc": {
+   "en": "High-end PCIe 4.0 NVMe SSD with the Phison E18 controller and Micron 176-layer TLC, rated 7,000 MB/s read and write at 2 TB.",
+   "ar": "قرص SSD متطور بواجهة PCIe 4.0 NVMe بمتحكم Phison E18 وذاكرة Micron TLC بـ176 طبقة، بسرعة قراءة وكتابة 7000 ميغابايت/ث لسعة 2 تيرابايت."
+  },
+  "compat": [
+   "PC (M.2 2280)"
+  ],
+  "specs": {
+   "capacity": 2048,
+   "interface": "PCIe 4.0 x4 NVMe 1.4",
+   "formFactor": "M.2 2280",
+   "nand": "Micron 176-layer TLC",
+   "controller": "Phison E18",
+   "dram": "DDR4",
+   "read": 7000,
+   "write": 7000,
+   "randRead": 1000,
+   "randWrite": 1000,
+   "tbw": 1600,
+   "warranty": 5
+  },
+  "sources": [
+   {
+    "name": "Tom's Hardware — Kingston KC3000 M.2 SSD review (2021-12-22, spec table)",
+    "url": "https://www.tomshardware.com/reviews/kingston-kc3000-m2-ssd-review",
+    "type": "review",
+    "covers": [
+     "capacity",
+     "interface",
+     "formFactor",
+     "nand",
+     "controller",
+     "dram",
+     "read",
+     "write",
+     "randRead",
+     "randWrite",
+     "tbw",
+     "warranty",
+     "msrpUsd",
+     "released"
+    ],
+    "note": "Manufacturer spec table reproduced in the review.",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence or reachable press photo of this exact drive.",
+   "searched": [
+    "commons ('Kingston KC3000')",
+    "openverse ('kingston kc3000')"
+   ],
+   "candidates": []
+  },
+  "image": null,
+  "unverified": []
+ },
+ {
+  "id": "ssd-wd-black-sn770-1tb",
+  "cat": "ssd",
+  "sub": "nvme",
+  "name": "WD_BLACK SN770 1TB",
+  "brand": "Western Digital",
+  "model": "WD_BLACK SN770 1TB NVMe SSD (WDS100T3X0E)",
+  "released": "2022",
+  "msrpUsd": 129,
+  "desc": {
+   "en": "DRAM-less PCIe 4.0 NVMe SSD for gaming PCs, rated up to 5,150 MB/s with WD's own controller and Kioxia 112-layer TLC flash.",
+   "ar": "قرص SSD بواجهة PCIe 4.0 NVMe بدون ذاكرة DRAM لأجهزة الألعاب، بسرعة تصل إلى 5150 ميغابايت/ث بمتحكم من WD وذاكرة Kioxia TLC بـ112 طبقة."
+  },
+  "compat": [
+   "PC (M.2 2280)"
+  ],
+  "specs": {
+   "capacity": 1000,
+   "interface": "PCIe 4.0 x4 NVMe 1.4",
+   "formFactor": "M.2 2280",
+   "nand": "Kioxia BiCS5 112-layer TLC",
+   "controller": "WD in-house NVMe controller",
+   "dram": "None (HMB)",
+   "read": 5150,
+   "write": 4900,
+   "randRead": 740,
+   "randWrite": 800,
+   "tbw": 600,
+   "warranty": 5
+  },
+  "sources": [
+   {
+    "name": "Tom's Hardware — WD Black SN770 SSD review (spec table)",
+    "url": "https://www.tomshardware.com/reviews/wd-black-sn770-ssd-review",
+    "type": "review",
+    "covers": [
+     "capacity",
+     "interface",
+     "formFactor",
+     "nand",
+     "controller",
+     "dram",
+     "read",
+     "write",
+     "randRead",
+     "randWrite",
+     "tbw",
+     "warranty",
+     "msrpUsd",
+     "released"
+    ],
+    "note": "Manufacturer spec table reproduced in the review.",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence or reachable press photo of this exact drive.",
+   "searched": [
+    "commons ('WD Black SN770', 'WD_BLACK')",
+    "openverse ('wd black sn770')"
+   ],
+   "candidates": []
+  },
+  "image": null,
+  "unverified": []
+ },
+ {
+  "id": "wheel-fanatec-csl-dd",
+  "cat": "wheel",
+  "sub": "racing",
+  "name": "Fanatec CSL DD",
+  "brand": "Fanatec",
+  "model": "CSL DD direct-drive wheel base (5 Nm; 8 Nm with Boost Kit 180)",
+  "desc": {
+   "en": "Entry direct-drive wheel base from Fanatec: 5 Nm peak torque out of the box, raised to 8 Nm with the Boost Kit 180 power supply; compatible with PC and Xbox-ready Fanatec wheels.",
+   "ar": "قاعدة مقود بالدفع المباشر من الفئة الأساسية لدى Fanatec: عزم أقصى 5 نيوتن·متر، يرتفع إلى 8 نيوتن·متر مع مزود الطاقة Boost Kit 180؛ متوافقة مع الحاسوب ومع مقاود Fanatec الجاهزة لأجهزة Xbox."
+  },
+  "compat": [
+   "PC",
+   "Xbox (with Xbox-licensed wheel)"
+  ],
+  "specs": {
+   "platforms": "PC; Xbox One / Series with an Xbox-ready steering wheel",
+   "drive": "Direct drive",
+   "torque": 8,
+   "pedals": "Not included (base only)"
+  },
+  "unverified": [
+   "released",
+   "msrpUsd",
+   "rotation"
+  ],
+  "sources": [
+   {
+    "name": "Fanatec — CSL DD (8 Nm) product page",
+    "url": "https://fanatec.com/eu-en/racing-wheels-direct-drive-bases/racing-wheels/csl-dd-8-nm",
+    "type": "official",
+    "covers": [
+     "torque",
+     "platforms",
+     "drive"
+    ],
+    "note": "Search summary: up to 5 Nm, 8 Nm with Boost Kit 180; platform PC, Xbox One ready; not PlayStation compatible.",
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "Fanatec — Do I need the Boost Kit 180 for the CSL DD?",
+    "url": "https://www.fanatec.com/ww/en/explorer/products/racing-wheels-wheel-bases/boost-kit-180-for-csl-dd-or-gt-dd-pro/",
+    "type": "official",
+    "covers": [
+     "torque"
+    ],
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence photo of the CSL DD; Fanatec press images not reachable through the proxy.",
+   "searched": [
+    "commons ('Fanatec', 'Fanatec CSL')",
+    "openverse ('fanatec csl')"
+   ],
+   "candidates": []
+  },
+  "image": null
+ },
+ {
+  "id": "wheel-thrustmaster-t300rs-gt",
+  "cat": "wheel",
+  "sub": "racing",
+  "name": "Thrustmaster T300RS GT Edition",
+  "brand": "Thrustmaster",
+  "model": "T300RS GT Edition racing wheel + T3PA-GT pedals",
+  "released": "2016-11",
+  "msrpUsd": 399.99,
+  "desc": {
+   "en": "PlayStation and PC force-feedback wheel with a brushless dual-belt servo base, up to 1080° rotation, H.E.A.R.T magnetic sensor, quick-release wheel and a metal three-pedal set.",
+   "ar": "مقود بارتداد قوة لأجهزة بلايستيشن والحاسوب بقاعدة مؤازرة بمحرك بلا فرشاة ونظام سيرين مزدوج، ودوران حتى 1080 درجة، ومستشعر مغناطيسي H.E.A.R.T، ومقود قابل للفك السريع، ومجموعة دواسات معدنية ثلاثية."
+  },
+  "compat": [
+   "PS5",
+   "PS4",
+   "PC"
+  ],
+  "specs": {
+   "platforms": "PS4, PS3, PC at launch; PS5 per current listings",
+   "drive": "Brushless motor, dual-belt force feedback",
+   "rotation": 1080,
+   "pedals": "T3PA-GT 3-pedal set (metal, adjustable throttle/clutch)",
+   "released": "2016-11"
+  },
+  "sources": [
+   {
+    "name": "Tom's Hardware — Thrustmaster releases T300RS GT Edition racing wheel (2016-11-28)",
+    "url": "https://www.tomshardware.com/news/thrustmaster-t300rs-gt-edition-wheel,33095.html",
+    "type": "review",
+    "covers": [
+     "drive",
+     "rotation",
+     "pedals",
+     "msrpUsd",
+     "released",
+     "platforms"
+    ],
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "Thrustmaster — T300RS GT Edition product page",
+    "url": "https://www.thrustmaster.com/en-us/products/t300rs-gt",
+    "type": "official",
+    "covers": [
+     "platforms"
+    ],
+    "note": "Search summary: compatible with PS5, PS4 and PC.",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "pending": {
+   "reason": "No free-licence photo of the T300RS found (Commons has TX/TMX/Ferrari GT Experience but not T300).",
+   "searched": [
+    "commons ('Thrustmaster', 'Thrustmaster T300')",
+    "openverse ('thrustmaster t300')"
+   ],
+   "candidates": []
+  },
+  "image": null,
+  "unverified": []
+ }
+]

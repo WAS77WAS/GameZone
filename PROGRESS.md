@@ -1,6 +1,6 @@
 # GameZone • Development progress
 
-Last update 15 December 2026. 5 of 20 requested stages complete (25%). Each stage counts once.
+Last update 15 December 2026. 6 of 20 requested stages complete (30%). Each stage counts once.
 
 Original import proceeding on import/gamezone. Development branch holds the changes below. Main will be updated after a complete baseline and verification.
 
@@ -9,6 +9,7 @@ Original import proceeding on import/gamezone. Development branch holds the chan
 - fix: constrain the Arabic comparison selector on narrow screens
 - fix: validate saved orders and reject inherited filter values
 - fix: improve live form feedback and accepted name and email inputs
+- fix: match accessible header names and restore product navigation
 
 Remaining: finish importing images, retest long product data, publish evidence, review documentation and verify deployment. Earlier runs: 337 data checks, 608 core checks and 361 matrix checks passed. Catalogue sweep found one 375px overflow.
 

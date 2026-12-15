@@ -1,0 +1,133 @@
+{
+ "html": {
+  "accessories.html": {
+   "errors": [],
+   "warnings": [],
+   "infos": 0
+  },
+  "cart.html": {
+   "errors": [],
+   "warnings": [],
+   "infos": 0
+  },
+  "checkout.html": {
+   "errors": [],
+   "warnings": [],
+   "infos": 0
+  },
+  "compare.html": {
+   "errors": [],
+   "warnings": [],
+   "infos": 0
+  },
+  "consoles.html": {
+   "errors": [],
+   "warnings": [],
+   "infos": 0
+  },
+  "contact.html": {
+   "errors": [],
+   "warnings": [],
+   "infos": 0
+  },
+  "deals.html": {
+   "errors": [],
+   "warnings": [],
+   "infos": 0
+  },
+  "games.html": {
+   "errors": [],
+   "warnings": [],
+   "infos": 0
+  },
+  "index.html": {
+   "errors": [],
+   "warnings": [],
+   "infos": 0
+  },
+  "product.html": {
+   "errors": [],
+   "warnings": [],
+   "infos": 0
+  }
+ },
+ "css": {
+  "base.css": {
+   "valid": true,
+   "errors": [],
+   "warnings": 2,
+   "warningSamples": [
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked"
+   ],
+   "warningTypes": {
+    "Due to their dynamic nature, CSS variables are currently not statically checked": 2
+   }
+  },
+  "components.css": {
+   "valid": true,
+   "errors": [],
+   "warnings": 49,
+   "warningSamples": [
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked"
+   ],
+   "warningTypes": {
+    "Due to their dynamic nature, CSS variables are currently not statically checked": 48,
+    "“::-webkit-details-marker” is a vendor extended pseudo-element": 1
+   }
+  },
+  "layout.css": {
+   "valid": true,
+   "errors": [],
+   "warnings": 45,
+   "warningSamples": [
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "“-webkit-background-clip” is a vendor extension",
+    "The value “text” is deprecated",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked"
+   ],
+   "warningTypes": {
+    "Due to their dynamic nature, CSS variables are currently not statically checked": 43,
+    "“-webkit-background-clip” is a vendor extension": 1,
+    "The value “text” is deprecated": 1
+   }
+  },
+  "pages.css": {
+   "valid": true,
+   "errors": [],
+   "warnings": 101,
+   "warningSamples": [
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked",
+    "Due to their dynamic nature, CSS variables are currently not statically checked"
+   ],
+   "warningTypes": {
+    "Due to their dynamic nature, CSS variables are currently not statically checked": 99,
+    "“-webkit-background-clip” is a vendor extension": 1,
+    "The value “text” is deprecated": 1
+   }
+  }
+ },
+ "service": {
+  "html": "https://validator.w3.org/nu/",
+  "css": "https://jigsaw.w3.org/css-validator/"
+ },
+ "date": "2026-12-15 14:14 UTC",
+ "note": "Public HTML and CSS only."
+}

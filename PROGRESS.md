@@ -1,9 +1,9 @@
 # GameZone • Development progress
 
-Last update 15 December 2026. 3 of 20 requested stages complete (15%). Each stage counts once.
+Last update 15 December 2026. 5 of 20 requested stages complete (25%). Each stage counts once.
 
-Navigation, field outlines and responsive selector fixes in development. This branch adds the targeted wrap for keyboard-steelseries-apex-pro.
+Evidence branch. Latest capture group: accessibility. 2165 recorded checks passed. No HTML or CSS errors.
 
-The original catalogue sweep reported one failure among 7,072 checks. Repeating the sweep and validators.
+Pending merge, deployment verification and release.
 
 GitHub Pages pending live verification. Development started locally before GitHub access. Imported changes have their actual publication dates.

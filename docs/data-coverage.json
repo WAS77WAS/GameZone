@@ -1,0 +1,4699 @@
+{
+ "summary": {
+  "products": 275,
+  "avgCoverage": 70,
+  "values": 5039,
+  "valuesTracedToSource": 4833,
+  "tracedPct": 95.9
+ },
+ "perCat": [
+  {
+   "cat": "game",
+   "name": "game",
+   "products": 75,
+   "avg": 59,
+   "min": 19,
+   "max": 75,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "game-animal-crossing-nh",
+     19
+    ],
+    [
+     "game-gran-turismo-7",
+     21
+    ],
+    [
+     "game-smash-ultimate",
+     25
+    ]
+   ],
+   "fields": [
+    {
+     "section": "info",
+     "key": "developer",
+     "label": "Developer",
+     "filled": 75,
+     "of": 75,
+     "pct": 100
+    },
+    {
+     "section": "info",
+     "key": "publisher",
+     "label": "Publisher",
+     "filled": 75,
+     "of": 75,
+     "pct": 100
+    },
+    {
+     "section": "info",
+     "key": "engine",
+     "label": "Game engine",
+     "filled": 47,
+     "of": 75,
+     "pct": 62.7
+    },
+    {
+     "section": "info",
+     "key": "released",
+     "label": "First release",
+     "filled": 75,
+     "of": 75,
+     "pct": 100
+    },
+    {
+     "section": "info",
+     "key": "pcReleased",
+     "label": "PC release (Steam)",
+     "filled": 66,
+     "of": 75,
+     "pct": 88
+    },
+    {
+     "section": "info",
+     "key": "genreText",
+     "label": "Genre",
+     "filled": 75,
+     "of": 75,
+     "pct": 100
+    },
+    {
+     "section": "info",
+     "key": "platformText",
+     "label": "Platforms",
+     "filled": 74,
+     "of": 75,
+     "pct": 98.7
+    },
+    {
+     "section": "info",
+     "key": "editions",
+     "label": "Editions",
+     "filled": 0,
+     "of": 75,
+     "pct": 0
+    },
+    {
+     "section": "info",
+     "key": "ageRating",
+     "label": "Age rating",
+     "filled": 60,
+     "of": 75,
+     "pct": 80
+    },
+    {
+     "section": "info",
+     "key": "languages",
+     "label": "Supported languages (Steam)",
+     "filled": 66,
+     "of": 75,
+     "pct": 88
+    },
+    {
+     "section": "info",
+     "key": "arabicInterface",
+     "label": "Arabic interface",
+     "filled": 66,
+     "of": 75,
+     "pct": 88
+    },
+    {
+     "section": "info",
+     "key": "arabicSubtitles",
+     "label": "Arabic subtitles",
+     "filled": 44,
+     "of": 75,
+     "pct": 58.7
+    },
+    {
+     "section": "info",
+     "key": "arabicAudio",
+     "label": "Arabic voice acting",
+     "filled": 66,
+     "of": 75,
+     "pct": 88
+    },
+    {
+     "section": "info",
+     "key": "storageGb",
+     "label": "PC storage required",
+     "filled": 62,
+     "of": 75,
+     "pct": 82.7
+    },
+    {
+     "section": "playtime",
+     "key": "main",
+     "label": "Main story",
+     "filled": 32,
+     "of": 75,
+     "pct": 42.7
+    },
+    {
+     "section": "playtime",
+     "key": "extras",
+     "label": "Main + extras",
+     "filled": 21,
+     "of": 75,
+     "pct": 28
+    },
+    {
+     "section": "playtime",
+     "key": "complete",
+     "label": "Completionist",
+     "filled": 30,
+     "of": 75,
+     "pct": 40
+    },
+    {
+     "section": "playtime",
+     "key": "allStyles",
+     "label": "All play styles",
+     "filled": 3,
+     "of": 75,
+     "pct": 4
+    },
+    {
+     "section": "critics",
+     "key": "metacritic",
+     "label": "Metacritic Metascore",
+     "filled": 75,
+     "of": 75,
+     "pct": 100
+    },
+    {
+     "section": "critics",
+     "key": "opencritic",
+     "label": "OpenCritic — critics recommend",
+     "filled": 56,
+     "of": 75,
+     "pct": 74.7
+    },
+    {
+     "section": "critics",
+     "key": "ign",
+     "label": "IGN",
+     "filled": 71,
+     "of": 75,
+     "pct": 94.7
+    },
+    {
+     "section": "critics",
+     "key": "gamespot",
+     "label": "GameSpot",
+     "filled": 65,
+     "of": 75,
+     "pct": 86.7
+    },
+    {
+     "section": "critics",
+     "key": "pcgamer",
+     "label": "PC Gamer",
+     "filled": 50,
+     "of": 75,
+     "pct": 66.7
+    },
+    {
+     "section": "critics",
+     "key": "eurogamer",
+     "label": "Eurogamer",
+     "filled": 23,
+     "of": 75,
+     "pct": 30.7
+    },
+    {
+     "section": "players",
+     "key": "steamPositive",
+     "label": "Steam positive reviews (English)",
+     "filled": 40,
+     "of": 75,
+     "pct": 53.3
+    },
+    {
+     "section": "players",
+     "key": "steamReviews",
+     "label": "Steam user recommendations (count)",
+     "filled": 66,
+     "of": 75,
+     "pct": 88
+    },
+    {
+     "section": "players",
+     "key": "steamSummary",
+     "label": "Steam summary",
+     "filled": 0,
+     "of": 75,
+     "pct": 0
+    },
+    {
+     "section": "features",
+     "key": "singlePlayer",
+     "label": "Single player",
+     "filled": 66,
+     "of": 75,
+     "pct": 88
+    },
+    {
+     "section": "features",
+     "key": "multiplayer",
+     "label": "Online multiplayer",
+     "filled": 66,
+     "of": 75,
+     "pct": 88
+    },
+    {
+     "section": "features",
+     "key": "onlineCoop",
+     "label": "Online co-op",
+     "filled": 66,
+     "of": 75,
+     "pct": 88
+    },
+    {
+     "section": "features",
+     "key": "localCoop",
+     "label": "Local co-op",
+     "filled": 9,
+     "of": 75,
+     "pct": 12
+    },
+    {
+     "section": "features",
+     "key": "splitScreen",
+     "label": "Split screen",
+     "filled": 12,
+     "of": 75,
+     "pct": 16
+    },
+    {
+     "section": "features",
+     "key": "crossplay",
+     "label": "Crossplay",
+     "filled": 20,
+     "of": 75,
+     "pct": 26.7
+    },
+    {
+     "section": "features",
+     "key": "openWorld",
+     "label": "Open world",
+     "filled": 35,
+     "of": 75,
+     "pct": 46.7
+    },
+    {
+     "section": "features",
+     "key": "storyMode",
+     "label": "Story campaign",
+     "filled": 55,
+     "of": 75,
+     "pct": 73.3
+    },
+    {
+     "section": "features",
+     "key": "newGamePlus",
+     "label": "New Game Plus",
+     "filled": 12,
+     "of": 75,
+     "pct": 16
+    },
+    {
+     "section": "features",
+     "key": "controller",
+     "label": "Controller support (PC)",
+     "filled": 66,
+     "of": 75,
+     "pct": 88
+    },
+    {
+     "section": "features",
+     "key": "achievements",
+     "label": "Steam achievements",
+     "filled": 66,
+     "of": 75,
+     "pct": 88
+    },
+    {
+     "section": "features",
+     "key": "dlc",
+     "label": "Paid DLC / expansions",
+     "filled": 66,
+     "of": 75,
+     "pct": 88
+    },
+    {
+     "section": "features",
+     "key": "microtransactions",
+     "label": "In-game purchases",
+     "filled": 14,
+     "of": 75,
+     "pct": 18.7
+    },
+    {
+     "section": "features",
+     "key": "drm",
+     "label": "DRM / account",
+     "filled": 66,
+     "of": 75,
+     "pct": 88
+    },
+    {
+     "section": "tech",
+     "key": "rayTracing",
+     "label": "Ray tracing",
+     "filled": 0,
+     "of": 75,
+     "pct": 0
+    },
+    {
+     "section": "tech",
+     "key": "pathTracing",
+     "label": "Path tracing",
+     "filled": 0,
+     "of": 75,
+     "pct": 0
+    },
+    {
+     "section": "tech",
+     "key": "dlss",
+     "label": "NVIDIA DLSS",
+     "filled": 0,
+     "of": 75,
+     "pct": 0
+    },
+    {
+     "section": "tech",
+     "key": "fsr",
+     "label": "AMD FSR",
+     "filled": 0,
+     "of": 75,
+     "pct": 0
+    },
+    {
+     "section": "tech",
+     "key": "xess",
+     "label": "Intel XeSS",
+     "filled": 0,
+     "of": 75,
+     "pct": 0
+    },
+    {
+     "section": "tech",
+     "key": "pcMin",
+     "label": "Minimum PC (Steam)",
+     "filled": 66,
+     "of": 75,
+     "pct": 88
+    },
+    {
+     "section": "tech",
+     "key": "pcRec",
+     "label": "Recommended PC (Steam)",
+     "filled": 64,
+     "of": 75,
+     "pct": 85.3
+    }
+   ]
+  },
+  {
+   "cat": "gpu",
+   "name": "gpu",
+   "products": 30,
+   "avg": 83,
+   "min": 66,
+   "max": 100,
+   "benchmarked": 29,
+   "lowest": [
+    [
+     "gpu-rx-6800-xt",
+     66
+    ],
+    [
+     "gpu-rx-7900-xt",
+     69
+    ],
+    [
+     "gpu-rx-7900-xtx",
+     69
+    ]
+   ],
+   "fields": [
+    {
+     "section": "overview",
+     "key": "arch",
+     "label": "Architecture",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "chip",
+     "label": "GPU chip",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "process",
+     "label": "Manufacturing process",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "released",
+     "label": "Release date",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "msrpUsd",
+     "label": "Launch MSRP (US)",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "cores",
+     "key": "shaders",
+     "label": "Shading units (CUDA / Stream / Xe)",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "cores",
+     "key": "computeUnits",
+     "label": "SMs / CUs / Xe-cores",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "cores",
+     "key": "rtCores",
+     "label": "RT cores / accelerators",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "cores",
+     "key": "baseClock",
+     "label": "Base clock",
+     "filled": 27,
+     "of": 30,
+     "pct": 90
+    },
+    {
+     "section": "cores",
+     "key": "boostClock",
+     "label": "Boost clock",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "cores",
+     "key": "fp32",
+     "label": "FP32 compute (theoretical)",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "memory",
+     "key": "vram",
+     "label": "VRAM",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "memory",
+     "key": "memType",
+     "label": "Memory type",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "memory",
+     "key": "memSpeed",
+     "label": "Memory speed",
+     "filled": 29,
+     "of": 30,
+     "pct": 96.7
+    },
+    {
+     "section": "memory",
+     "key": "memBus",
+     "label": "Memory bus",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "memory",
+     "key": "bandwidth",
+     "label": "Memory bandwidth",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "memory",
+     "key": "cache",
+     "label": "L2 / Infinity Cache",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "features",
+     "key": "upscaling",
+     "label": "Upscaling",
+     "filled": 24,
+     "of": 30,
+     "pct": 80
+    },
+    {
+     "section": "features",
+     "key": "frameGen",
+     "label": "Frame generation",
+     "filled": 21,
+     "of": 30,
+     "pct": 70
+    },
+    {
+     "section": "features",
+     "key": "multiFrameGen",
+     "label": "Multi frame generation",
+     "filled": 19,
+     "of": 30,
+     "pct": 63.3
+    },
+    {
+     "section": "features",
+     "key": "encoder",
+     "label": "Video encoder",
+     "filled": 15,
+     "of": 30,
+     "pct": 50
+    },
+    {
+     "section": "features",
+     "key": "av1",
+     "label": "AV1 encode",
+     "filled": 27,
+     "of": 30,
+     "pct": 90
+    },
+    {
+     "section": "board",
+     "key": "tbp",
+     "label": "Total board power",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "board",
+     "key": "psu",
+     "label": "Recommended PSU",
+     "filled": 14,
+     "of": 30,
+     "pct": 46.7
+    },
+    {
+     "section": "board",
+     "key": "powerConn",
+     "label": "Power connectors",
+     "filled": 12,
+     "of": 30,
+     "pct": 40
+    },
+    {
+     "section": "board",
+     "key": "pcie",
+     "label": "PCIe interface",
+     "filled": 30,
+     "of": 30,
+     "pct": 100
+    },
+    {
+     "section": "board",
+     "key": "outputs",
+     "label": "Display outputs",
+     "filled": 23,
+     "of": 30,
+     "pct": 76.7
+    },
+    {
+     "section": "board",
+     "key": "length",
+     "label": "Reference card length",
+     "filled": 7,
+     "of": 30,
+     "pct": 23.3
+    },
+    {
+     "section": "board",
+     "key": "slots",
+     "label": "Slot width",
+     "filled": 6,
+     "of": 30,
+     "pct": 20
+    },
+    {
+     "section": "partner",
+     "key": "partnerModel",
+     "label": "Exact card model",
+     "filled": 12,
+     "of": 12,
+     "pct": 100
+    },
+    {
+     "section": "partner",
+     "key": "partnerBoost",
+     "label": "Partner boost clock",
+     "filled": 7,
+     "of": 12,
+     "pct": 58.3
+    },
+    {
+     "section": "partner",
+     "key": "partnerPower",
+     "label": "Partner board power",
+     "filled": 1,
+     "of": 12,
+     "pct": 8.3
+    },
+    {
+     "section": "partner",
+     "key": "partnerConn",
+     "label": "Partner power connectors",
+     "filled": 10,
+     "of": 12,
+     "pct": 83.3
+    },
+    {
+     "section": "partner",
+     "key": "partnerLength",
+     "label": "Partner card length",
+     "filled": 10,
+     "of": 12,
+     "pct": 83.3
+    },
+    {
+     "section": "partner",
+     "key": "partnerSlots",
+     "label": "Partner slot width",
+     "filled": 10,
+     "of": 12,
+     "pct": 83.3
+    },
+    {
+     "section": "partner",
+     "key": "partnerCooling",
+     "label": "Cooler",
+     "filled": 10,
+     "of": 12,
+     "pct": 83.3
+    }
+   ]
+  },
+  {
+   "cat": "monitor",
+   "name": "monitor",
+   "products": 25,
+   "avg": 70,
+   "min": 39,
+   "max": 91,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "monitor-acer-nitro-xv322qk-v",
+     39
+    ],
+    [
+     "monitor-asus-zenscreen-mb16ac",
+     48
+    ],
+    [
+     "monitor-acer-gd245hq",
+     48
+    ]
+   ],
+   "fields": [
+    {
+     "section": "panel",
+     "key": "size",
+     "label": "Screen size",
+     "filled": 25,
+     "of": 25,
+     "pct": 100
+    },
+    {
+     "section": "panel",
+     "key": "resolution",
+     "label": "Resolution",
+     "filled": 25,
+     "of": 25,
+     "pct": 100
+    },
+    {
+     "section": "panel",
+     "key": "refresh",
+     "label": "Max refresh rate",
+     "filled": 24,
+     "of": 25,
+     "pct": 96
+    },
+    {
+     "section": "panel",
+     "key": "panel",
+     "label": "Panel technology",
+     "filled": 25,
+     "of": 25,
+     "pct": 100
+    },
+    {
+     "section": "panel",
+     "key": "aspect",
+     "label": "Aspect ratio",
+     "filled": 25,
+     "of": 25,
+     "pct": 100
+    },
+    {
+     "section": "panel",
+     "key": "curve",
+     "label": "Flat / curved",
+     "filled": 24,
+     "of": 25,
+     "pct": 96
+    },
+    {
+     "section": "panel",
+     "key": "coating",
+     "label": "Screen coating",
+     "filled": 11,
+     "of": 25,
+     "pct": 44
+    },
+    {
+     "section": "panel",
+     "key": "ppi",
+     "label": "Pixel density",
+     "filled": 25,
+     "of": 25,
+     "pct": 100
+    },
+    {
+     "section": "panel",
+     "key": "response",
+     "label": "Response time (GtG, claimed)",
+     "filled": 19,
+     "of": 25,
+     "pct": 76
+    },
+    {
+     "section": "image",
+     "key": "brightness",
+     "label": "Brightness (SDR, typical)",
+     "filled": 19,
+     "of": 25,
+     "pct": 76
+    },
+    {
+     "section": "image",
+     "key": "brightnessHdr",
+     "label": "Peak brightness (HDR)",
+     "filled": 14,
+     "of": 25,
+     "pct": 56
+    },
+    {
+     "section": "image",
+     "key": "contrast",
+     "label": "Contrast ratio",
+     "filled": 23,
+     "of": 25,
+     "pct": 92
+    },
+    {
+     "section": "image",
+     "key": "gamut",
+     "label": "Color gamut",
+     "filled": 17,
+     "of": 25,
+     "pct": 68
+    },
+    {
+     "section": "image",
+     "key": "hdr",
+     "label": "HDR certification",
+     "filled": 16,
+     "of": 25,
+     "pct": 64
+    },
+    {
+     "section": "sync",
+     "key": "vrr",
+     "label": "VRR",
+     "filled": 10,
+     "of": 25,
+     "pct": 40
+    },
+    {
+     "section": "sync",
+     "key": "freesync",
+     "label": "AMD FreeSync",
+     "filled": 12,
+     "of": 25,
+     "pct": 48
+    },
+    {
+     "section": "sync",
+     "key": "gsync",
+     "label": "NVIDIA G-SYNC",
+     "filled": 12,
+     "of": 25,
+     "pct": 48
+    },
+    {
+     "section": "io",
+     "key": "hdmi",
+     "label": "HDMI",
+     "filled": 22,
+     "of": 25,
+     "pct": 88
+    },
+    {
+     "section": "io",
+     "key": "displayPort",
+     "label": "DisplayPort",
+     "filled": 19,
+     "of": 25,
+     "pct": 76
+    },
+    {
+     "section": "io",
+     "key": "usbc",
+     "label": "USB-C",
+     "filled": 9,
+     "of": 25,
+     "pct": 36
+    },
+    {
+     "section": "other",
+     "key": "oledCare",
+     "label": "OLED care features",
+     "filled": 5,
+     "of": 25,
+     "pct": 20
+    },
+    {
+     "section": "other",
+     "key": "warranty",
+     "label": "Warranty",
+     "filled": 6,
+     "of": 25,
+     "pct": 24
+    },
+    {
+     "section": "other",
+     "key": "released",
+     "label": "Release year",
+     "filled": 13,
+     "of": 25,
+     "pct": 52
+    }
+   ]
+  },
+  {
+   "cat": "cpu",
+   "name": "cpu",
+   "products": 18,
+   "avg": 89,
+   "min": 86,
+   "max": 95,
+   "benchmarked": 15,
+   "lowest": [
+    [
+     "cpu-ryzen-5-5600x",
+     86
+    ],
+    [
+     "cpu-ryzen-5-9600x",
+     86
+    ],
+    [
+     "cpu-ryzen-7-5800x3d",
+     86
+    ]
+   ],
+   "fields": [
+    {
+     "section": "overview",
+     "key": "arch",
+     "label": "Architecture",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "codename",
+     "label": "Codename",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "process",
+     "label": "Manufacturing process",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "socket",
+     "label": "Socket",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "released",
+     "label": "Release date",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "msrpUsd",
+     "label": "Launch price (US)",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "cores",
+     "key": "cores",
+     "label": "Cores",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "cores",
+     "key": "threads",
+     "label": "Threads",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "cores",
+     "key": "pCores",
+     "label": "Performance cores",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "cores",
+     "key": "eCores",
+     "label": "Efficiency cores",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "cores",
+     "key": "baseClock",
+     "label": "Base clock",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "cores",
+     "key": "boostClock",
+     "label": "Max boost clock",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "cache",
+     "key": "l2",
+     "label": "L2 cache (total)",
+     "filled": 14,
+     "of": 18,
+     "pct": 77.8
+    },
+    {
+     "section": "cache",
+     "key": "l3",
+     "label": "L3 cache",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "platform",
+     "key": "memSupport",
+     "label": "Memory support",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "platform",
+     "key": "memSpeed",
+     "label": "Max official memory speed",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "platform",
+     "key": "pcie",
+     "label": "PCIe support",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "platform",
+     "key": "igpu",
+     "label": "Integrated graphics",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "platform",
+     "key": "unlocked",
+     "label": "Unlocked multiplier",
+     "filled": 7,
+     "of": 18,
+     "pct": 38.9
+    },
+    {
+     "section": "power",
+     "key": "tdp",
+     "label": "TDP / base power",
+     "filled": 18,
+     "of": 18,
+     "pct": 100
+    },
+    {
+     "section": "power",
+     "key": "maxPower",
+     "label": "Max turbo / PPT power",
+     "filled": 6,
+     "of": 18,
+     "pct": 33.3
+    },
+    {
+     "section": "power",
+     "key": "tjmax",
+     "label": "Max operating temperature",
+     "filled": 1,
+     "of": 18,
+     "pct": 5.6
+    }
+   ]
+  },
+  {
+   "cat": "keyboard",
+   "name": "keyboard",
+   "products": 15,
+   "avg": 63,
+   "min": 50,
+   "max": 83,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "keyboard-corsair-k65-rgb",
+     50
+    ],
+    [
+     "keyboard-keychron-k4",
+     50
+    ],
+    [
+     "keyboard-logitech-g512-x-98",
+     58
+    ]
+   ],
+   "fields": [
+    {
+     "section": "switch",
+     "key": "switchType",
+     "label": "Switch type",
+     "filled": 15,
+     "of": 15,
+     "pct": 100
+    },
+    {
+     "section": "switch",
+     "key": "hallEffect",
+     "label": "Magnetic / Hall effect",
+     "filled": 14,
+     "of": 15,
+     "pct": 93.3
+    },
+    {
+     "section": "switch",
+     "key": "rapidTrigger",
+     "label": "Rapid Trigger",
+     "filled": 8,
+     "of": 15,
+     "pct": 53.3
+    },
+    {
+     "section": "switch",
+     "key": "actuation",
+     "label": "Actuation point",
+     "filled": 4,
+     "of": 15,
+     "pct": 26.7
+    },
+    {
+     "section": "switch",
+     "key": "hotSwap",
+     "label": "Hot-swappable",
+     "filled": 8,
+     "of": 15,
+     "pct": 53.3
+    },
+    {
+     "section": "layout",
+     "key": "layout",
+     "label": "Layout",
+     "filled": 15,
+     "of": 15,
+     "pct": 100
+    },
+    {
+     "section": "layout",
+     "key": "polling",
+     "label": "Max polling rate",
+     "filled": 6,
+     "of": 15,
+     "pct": 40
+    },
+    {
+     "section": "layout",
+     "key": "rgb",
+     "label": "RGB lighting",
+     "filled": 15,
+     "of": 15,
+     "pct": 100
+    },
+    {
+     "section": "layout",
+     "key": "connection",
+     "label": "Connection",
+     "filled": 14,
+     "of": 15,
+     "pct": 93.3
+    },
+    {
+     "section": "layout",
+     "key": "batteryLife",
+     "label": "Battery life (official)",
+     "filled": 2,
+     "of": 15,
+     "pct": 13.3
+    },
+    {
+     "section": "layout",
+     "key": "weight",
+     "label": "Weight",
+     "filled": 5,
+     "of": 15,
+     "pct": 33.3
+    },
+    {
+     "section": "layout",
+     "key": "released",
+     "label": "Release date",
+     "filled": 8,
+     "of": 15,
+     "pct": 53.3
+    }
+   ]
+  },
+  {
+   "cat": "headset",
+   "name": "headset",
+   "products": 15,
+   "avg": 63,
+   "min": 27,
+   "max": 91,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "headset-asus-rog-delta-gundam",
+     27
+    ],
+    [
+     "headset-steelseries-3h",
+     36
+    ],
+    [
+     "headset-logitech-g230",
+     45
+    ]
+   ],
+   "fields": [
+    {
+     "section": "overview",
+     "key": "platforms",
+     "label": "Compatible platforms",
+     "filled": 10,
+     "of": 15,
+     "pct": 66.7
+    },
+    {
+     "section": "overview",
+     "key": "connection",
+     "label": "Connection",
+     "filled": 15,
+     "of": 15,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "wireless",
+     "label": "Wireless technology",
+     "filled": 4,
+     "of": 15,
+     "pct": 26.7
+    },
+    {
+     "section": "overview",
+     "key": "released",
+     "label": "Release date",
+     "filled": 0,
+     "of": 15,
+     "pct": 0
+    },
+    {
+     "section": "audio",
+     "key": "driver",
+     "label": "Driver size",
+     "filled": 14,
+     "of": 15,
+     "pct": 93.3
+    },
+    {
+     "section": "audio",
+     "key": "frequency",
+     "label": "Frequency response",
+     "filled": 12,
+     "of": 15,
+     "pct": 80
+    },
+    {
+     "section": "audio",
+     "key": "surround",
+     "label": "Surround / spatial audio",
+     "filled": 14,
+     "of": 15,
+     "pct": 93.3
+    },
+    {
+     "section": "audio",
+     "key": "anc",
+     "label": "Active noise cancelling",
+     "filled": 8,
+     "of": 15,
+     "pct": 53.3
+    },
+    {
+     "section": "audio",
+     "key": "mic",
+     "label": "Microphone",
+     "filled": 13,
+     "of": 15,
+     "pct": 86.7
+    },
+    {
+     "section": "power",
+     "key": "batteryLife",
+     "label": "Battery life (official, max)",
+     "filled": 4,
+     "of": 15,
+     "pct": 26.7
+    },
+    {
+     "section": "power",
+     "key": "weight",
+     "label": "Weight",
+     "filled": 10,
+     "of": 15,
+     "pct": 66.7
+    }
+   ]
+  },
+  {
+   "cat": "mouse",
+   "name": "mouse",
+   "products": 14,
+   "avg": 76,
+   "min": 64,
+   "max": 91,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "mouse-logitech-g502-hero",
+     64
+    ],
+    [
+     "mouse-logitech-g903-lightspeed",
+     64
+    ],
+    [
+     "mouse-razer-deathadder-v2-pro",
+     64
+    ]
+   ],
+   "fields": [
+    {
+     "section": "sensor",
+     "key": "sensor",
+     "label": "Sensor",
+     "filled": 14,
+     "of": 14,
+     "pct": 100
+    },
+    {
+     "section": "sensor",
+     "key": "dpi",
+     "label": "Max DPI",
+     "filled": 14,
+     "of": 14,
+     "pct": 100
+    },
+    {
+     "section": "sensor",
+     "key": "polling",
+     "label": "Max polling rate",
+     "filled": 8,
+     "of": 14,
+     "pct": 57.1
+    },
+    {
+     "section": "sensor",
+     "key": "ips",
+     "label": "Max tracking speed",
+     "filled": 10,
+     "of": 14,
+     "pct": 71.4
+    },
+    {
+     "section": "build",
+     "key": "weight",
+     "label": "Weight",
+     "filled": 10,
+     "of": 14,
+     "pct": 71.4
+    },
+    {
+     "section": "build",
+     "key": "shape",
+     "label": "Shape",
+     "filled": 13,
+     "of": 14,
+     "pct": 92.9
+    },
+    {
+     "section": "build",
+     "key": "buttons",
+     "label": "Programmable buttons",
+     "filled": 11,
+     "of": 14,
+     "pct": 78.6
+    },
+    {
+     "section": "build",
+     "key": "switches",
+     "label": "Switches",
+     "filled": 8,
+     "of": 14,
+     "pct": 57.1
+    },
+    {
+     "section": "power",
+     "key": "connection",
+     "label": "Connection",
+     "filled": 14,
+     "of": 14,
+     "pct": 100
+    },
+    {
+     "section": "power",
+     "key": "batteryLife",
+     "label": "Battery life (official)",
+     "filled": 7,
+     "of": 14,
+     "pct": 50
+    },
+    {
+     "section": "power",
+     "key": "released",
+     "label": "Release date",
+     "filled": 7,
+     "of": 14,
+     "pct": 50
+    }
+   ]
+  },
+  {
+   "cat": "controller",
+   "name": "controller",
+   "products": 13,
+   "avg": 54,
+   "min": 31,
+   "max": 77,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "controller-turtle-beach-stealth-ultra",
+     31
+    ],
+    [
+     "controller-8bitdo-pro-2",
+     38
+    ],
+    [
+     "controller-8bitdo-ultimate-2c",
+     38
+    ]
+   ],
+   "fields": [
+    {
+     "section": "overview",
+     "key": "platforms",
+     "label": "Compatible platforms",
+     "filled": 13,
+     "of": 13,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "connection",
+     "label": "Connection",
+     "filled": 12,
+     "of": 13,
+     "pct": 92.3
+    },
+    {
+     "section": "overview",
+     "key": "released",
+     "label": "Release date",
+     "filled": 10,
+     "of": 13,
+     "pct": 76.9
+    },
+    {
+     "section": "input",
+     "key": "sticks",
+     "label": "Stick sensor technology",
+     "filled": 4,
+     "of": 13,
+     "pct": 30.8
+    },
+    {
+     "section": "input",
+     "key": "adaptiveTriggers",
+     "label": "Adaptive triggers",
+     "filled": 2,
+     "of": 13,
+     "pct": 15.4
+    },
+    {
+     "section": "input",
+     "key": "triggerStops",
+     "label": "Trigger stops",
+     "filled": 2,
+     "of": 13,
+     "pct": 15.4
+    },
+    {
+     "section": "input",
+     "key": "backButtons",
+     "label": "Back buttons / paddles",
+     "filled": 9,
+     "of": 13,
+     "pct": 69.2
+    },
+    {
+     "section": "input",
+     "key": "haptics",
+     "label": "Haptics",
+     "filled": 8,
+     "of": 13,
+     "pct": 61.5
+    },
+    {
+     "section": "input",
+     "key": "polling",
+     "label": "Polling rate (max)",
+     "filled": 1,
+     "of": 13,
+     "pct": 7.7
+    },
+    {
+     "section": "power",
+     "key": "batteryLife",
+     "label": "Battery life (official)",
+     "filled": 7,
+     "of": 13,
+     "pct": 53.8
+    },
+    {
+     "section": "power",
+     "key": "battery",
+     "label": "Power source",
+     "filled": 12,
+     "of": 13,
+     "pct": 92.3
+    },
+    {
+     "section": "power",
+     "key": "weight",
+     "label": "Weight",
+     "filled": 6,
+     "of": 13,
+     "pct": 46.2
+    },
+    {
+     "section": "power",
+     "key": "audio",
+     "label": "Audio jack / speaker",
+     "filled": 5,
+     "of": 13,
+     "pct": 38.5
+    }
+   ]
+  },
+  {
+   "cat": "motherboard",
+   "name": "motherboard",
+   "products": 10,
+   "avg": 98,
+   "min": 92,
+   "max": 100,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "mb-asrock-z890-steel-legend-wifi",
+     92
+    ],
+    [
+     "mb-asrock-z890-taichi",
+     92
+    ],
+    [
+     "mb-asus-rog-strix-x870e-e-gaming-wifi",
+     100
+    ]
+   ],
+   "fields": [
+    {
+     "section": "platform",
+     "key": "socket",
+     "label": "Socket",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "platform",
+     "key": "chipset",
+     "label": "Chipset",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "platform",
+     "key": "formFactor",
+     "label": "Form factor",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "memory",
+     "key": "memSlots",
+     "label": "Memory slots",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "memory",
+     "key": "memType",
+     "label": "Memory type",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "memory",
+     "key": "memMax",
+     "label": "Max memory",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "expansion",
+     "key": "pcieSlots",
+     "label": "PCIe slots",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "expansion",
+     "key": "m2",
+     "label": "M.2 slots",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "expansion",
+     "key": "lan",
+     "label": "Ethernet",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "expansion",
+     "key": "wifi",
+     "label": "Wi-Fi",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "expansion",
+     "key": "usb",
+     "label": "Rear USB",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "expansion",
+     "key": "vrm",
+     "label": "VRM",
+     "filled": 8,
+     "of": 10,
+     "pct": 80
+    }
+   ]
+  },
+  {
+   "cat": "ssd",
+   "name": "ssd",
+   "products": 10,
+   "avg": 61,
+   "min": 38,
+   "max": 92,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "ssd-samsung-t7-shield-4tb",
+     38
+    ],
+    [
+     "ssd-samsung-t9-4tb",
+     38
+    ],
+    [
+     "ssd-kingston-nv2-2tb",
+     46
+    ]
+   ],
+   "fields": [
+    {
+     "section": "drive",
+     "key": "capacity",
+     "label": "Capacity",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "drive",
+     "key": "interface",
+     "label": "Interface",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "drive",
+     "key": "formFactor",
+     "label": "Form factor",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "drive",
+     "key": "nand",
+     "label": "NAND type",
+     "filled": 5,
+     "of": 10,
+     "pct": 50
+    },
+    {
+     "section": "drive",
+     "key": "controller",
+     "label": "Controller",
+     "filled": 4,
+     "of": 10,
+     "pct": 40
+    },
+    {
+     "section": "drive",
+     "key": "dram",
+     "label": "DRAM cache",
+     "filled": 1,
+     "of": 10,
+     "pct": 10
+    },
+    {
+     "section": "speed",
+     "key": "read",
+     "label": "Sequential read",
+     "filled": 10,
+     "of": 10,
+     "pct": 100
+    },
+    {
+     "section": "speed",
+     "key": "write",
+     "label": "Sequential write",
+     "filled": 9,
+     "of": 10,
+     "pct": 90
+    },
+    {
+     "section": "speed",
+     "key": "randRead",
+     "label": "Random read (4K)",
+     "filled": 2,
+     "of": 10,
+     "pct": 20
+    },
+    {
+     "section": "speed",
+     "key": "randWrite",
+     "label": "Random write (4K)",
+     "filled": 3,
+     "of": 10,
+     "pct": 30
+    },
+    {
+     "section": "endurance",
+     "key": "tbw",
+     "label": "Endurance (TBW)",
+     "filled": 7,
+     "of": 10,
+     "pct": 70
+    },
+    {
+     "section": "endurance",
+     "key": "warranty",
+     "label": "Warranty",
+     "filled": 8,
+     "of": 10,
+     "pct": 80
+    },
+    {
+     "section": "endurance",
+     "key": "ps5",
+     "label": "PS5 compatible",
+     "filled": 0,
+     "of": 10,
+     "pct": 0
+    }
+   ]
+  },
+  {
+   "cat": "handheld",
+   "name": "handheld",
+   "products": 9,
+   "avg": 64,
+   "min": 28,
+   "max": 74,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "handheld-playstation-portal",
+     28
+    ],
+    [
+     "handheld-nintendo-switch-lite",
+     61
+    ],
+    [
+     "handheld-asus-rog-xbox-ally-x",
+     63
+    ]
+   ],
+   "fields": [
+    {
+     "section": "overview",
+     "key": "released",
+     "label": "Release date",
+     "filled": 9,
+     "of": 9,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "msrpUsd",
+     "label": "Launch price (US)",
+     "filled": 9,
+     "of": 9,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "formFactor",
+     "label": "Form factor",
+     "filled": 9,
+     "of": 9,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "os",
+     "label": "Operating system",
+     "filled": 9,
+     "of": 9,
+     "pct": 100
+    },
+    {
+     "section": "cpu",
+     "key": "cpu",
+     "label": "Processor",
+     "filled": 9,
+     "of": 9,
+     "pct": 100
+    },
+    {
+     "section": "cpu",
+     "key": "cpuArch",
+     "label": "CPU architecture",
+     "filled": 8,
+     "of": 9,
+     "pct": 88.9
+    },
+    {
+     "section": "cpu",
+     "key": "cpuCores",
+     "label": "CPU cores",
+     "filled": 8,
+     "of": 9,
+     "pct": 88.9
+    },
+    {
+     "section": "cpu",
+     "key": "cpuThreads",
+     "label": "CPU threads",
+     "filled": 7,
+     "of": 9,
+     "pct": 77.8
+    },
+    {
+     "section": "cpu",
+     "key": "cpuClock",
+     "label": "CPU max clock",
+     "filled": 8,
+     "of": 9,
+     "pct": 88.9
+    },
+    {
+     "section": "gpu",
+     "key": "gpuArch",
+     "label": "GPU architecture",
+     "filled": 8,
+     "of": 9,
+     "pct": 88.9
+    },
+    {
+     "section": "gpu",
+     "key": "gpuCu",
+     "label": "Compute units",
+     "filled": 6,
+     "of": 9,
+     "pct": 66.7
+    },
+    {
+     "section": "gpu",
+     "key": "gpuClock",
+     "label": "GPU max clock",
+     "filled": 7,
+     "of": 9,
+     "pct": 77.8
+    },
+    {
+     "section": "gpu",
+     "key": "tflops",
+     "label": "FP32 compute (theoretical)",
+     "filled": 5,
+     "of": 9,
+     "pct": 55.6
+    },
+    {
+     "section": "gpu",
+     "key": "rayTracing",
+     "label": "Hardware ray tracing",
+     "filled": 0,
+     "of": 9,
+     "pct": 0
+    },
+    {
+     "section": "gpu",
+     "key": "upscaling",
+     "label": "Upscaling technology",
+     "filled": 0,
+     "of": 9,
+     "pct": 0
+    },
+    {
+     "section": "memory",
+     "key": "ram",
+     "label": "Memory",
+     "filled": 8,
+     "of": 9,
+     "pct": 88.9
+    },
+    {
+     "section": "memory",
+     "key": "ramType",
+     "label": "Memory type",
+     "filled": 8,
+     "of": 9,
+     "pct": 88.9
+    },
+    {
+     "section": "memory",
+     "key": "memBandwidth",
+     "label": "Memory bandwidth",
+     "filled": 6,
+     "of": 9,
+     "pct": 66.7
+    },
+    {
+     "section": "memory",
+     "key": "unifiedMemory",
+     "label": "Unified memory",
+     "filled": 8,
+     "of": 9,
+     "pct": 88.9
+    },
+    {
+     "section": "storage",
+     "key": "storage",
+     "label": "Built-in storage",
+     "filled": 8,
+     "of": 9,
+     "pct": 88.9
+    },
+    {
+     "section": "storage",
+     "key": "storageUsable",
+     "label": "Usable storage",
+     "filled": 0,
+     "of": 9,
+     "pct": 0
+    },
+    {
+     "section": "storage",
+     "key": "storageType",
+     "label": "Storage type",
+     "filled": 8,
+     "of": 9,
+     "pct": 88.9
+    },
+    {
+     "section": "storage",
+     "key": "storageRead",
+     "label": "Raw read speed",
+     "filled": 0,
+     "of": 9,
+     "pct": 0
+    },
+    {
+     "section": "storage",
+     "key": "expansion",
+     "label": "Storage expansion",
+     "filled": 7,
+     "of": 9,
+     "pct": 77.8
+    },
+    {
+     "section": "storage",
+     "key": "disc",
+     "label": "Disc drive",
+     "filled": 8,
+     "of": 9,
+     "pct": 88.9
+    },
+    {
+     "section": "output",
+     "key": "maxOutput",
+     "label": "Max video output",
+     "filled": 1,
+     "of": 9,
+     "pct": 11.1
+    },
+    {
+     "section": "output",
+     "key": "maxFps",
+     "label": "Max frame rate output",
+     "filled": 0,
+     "of": 9,
+     "pct": 0
+    },
+    {
+     "section": "output",
+     "key": "vrr",
+     "label": "VRR",
+     "filled": 4,
+     "of": 9,
+     "pct": 44.4
+    },
+    {
+     "section": "output",
+     "key": "hdr",
+     "label": "HDR",
+     "filled": 0,
+     "of": 9,
+     "pct": 0
+    },
+    {
+     "section": "output",
+     "key": "hdmi",
+     "label": "HDMI",
+     "filled": 0,
+     "of": 9,
+     "pct": 0
+    },
+    {
+     "section": "handheld",
+     "key": "screenSize",
+     "label": "Screen size",
+     "filled": 9,
+     "of": 9,
+     "pct": 100
+    },
+    {
+     "section": "handheld",
+     "key": "screenRes",
+     "label": "Screen resolution",
+     "filled": 9,
+     "of": 9,
+     "pct": 100
+    },
+    {
+     "section": "handheld",
+     "key": "screenType",
+     "label": "Screen type",
+     "filled": 9,
+     "of": 9,
+     "pct": 100
+    },
+    {
+     "section": "handheld",
+     "key": "screenHz",
+     "label": "Screen refresh rate",
+     "filled": 8,
+     "of": 9,
+     "pct": 88.9
+    },
+    {
+     "section": "handheld",
+     "key": "battery",
+     "label": "Battery capacity",
+     "filled": 8,
+     "of": 9,
+     "pct": 88.9
+    },
+    {
+     "section": "handheld",
+     "key": "batteryLife",
+     "label": "Battery life (official range)",
+     "filled": 3,
+     "of": 9,
+     "pct": 33.3
+    },
+    {
+     "section": "handheld",
+     "key": "tdpModes",
+     "label": "Power / TDP modes",
+     "filled": 4,
+     "of": 9,
+     "pct": 44.4
+    },
+    {
+     "section": "physical",
+     "key": "weight",
+     "label": "Weight",
+     "filled": 9,
+     "of": 9,
+     "pct": 100
+    },
+    {
+     "section": "physical",
+     "key": "dimensions",
+     "label": "Dimensions",
+     "filled": 9,
+     "of": 9,
+     "pct": 100
+    },
+    {
+     "section": "physical",
+     "key": "powerSupply",
+     "label": "Power supply rating",
+     "filled": 2,
+     "of": 9,
+     "pct": 22.2
+    },
+    {
+     "section": "physical",
+     "key": "ports",
+     "label": "Ports",
+     "filled": 7,
+     "of": 9,
+     "pct": 77.8
+    },
+    {
+     "section": "physical",
+     "key": "wifi",
+     "label": "Wi-Fi",
+     "filled": 9,
+     "of": 9,
+     "pct": 100
+    },
+    {
+     "section": "physical",
+     "key": "bluetooth",
+     "label": "Bluetooth",
+     "filled": 8,
+     "of": 9,
+     "pct": 88.9
+    },
+    {
+     "section": "ecosystem",
+     "key": "backCompat",
+     "label": "Backward compatibility",
+     "filled": 0,
+     "of": 9,
+     "pct": 0
+    },
+    {
+     "section": "ecosystem",
+     "key": "subscriptions",
+     "label": "Subscriptions",
+     "filled": 5,
+     "of": 9,
+     "pct": 55.6
+    },
+    {
+     "section": "ecosystem",
+     "key": "exclusives",
+     "label": "Notable exclusives",
+     "filled": 0,
+     "of": 9,
+     "pct": 0
+    }
+   ]
+  },
+  {
+   "cat": "console",
+   "name": "console",
+   "products": 8,
+   "avg": 83,
+   "min": 67,
+   "max": 90,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "console-nintendo-switch-oled",
+     67
+    ],
+    [
+     "console-nintendo-switch",
+     72
+    ],
+    [
+     "console-ps5-pro",
+     82
+    ]
+   ],
+   "fields": [
+    {
+     "section": "overview",
+     "key": "released",
+     "label": "Release date",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "msrpUsd",
+     "label": "Launch price (US)",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "formFactor",
+     "label": "Form factor",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "overview",
+     "key": "os",
+     "label": "Operating system",
+     "filled": 5,
+     "of": 8,
+     "pct": 62.5
+    },
+    {
+     "section": "cpu",
+     "key": "cpu",
+     "label": "Processor",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "cpu",
+     "key": "cpuArch",
+     "label": "CPU architecture",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "cpu",
+     "key": "cpuCores",
+     "label": "CPU cores",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "cpu",
+     "key": "cpuThreads",
+     "label": "CPU threads",
+     "filled": 3,
+     "of": 8,
+     "pct": 37.5
+    },
+    {
+     "section": "cpu",
+     "key": "cpuClock",
+     "label": "CPU max clock",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "gpu",
+     "key": "gpuArch",
+     "label": "GPU architecture",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "gpu",
+     "key": "gpuCu",
+     "label": "Compute units",
+     "filled": 5,
+     "of": 8,
+     "pct": 62.5
+    },
+    {
+     "section": "gpu",
+     "key": "gpuClock",
+     "label": "GPU max clock",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "gpu",
+     "key": "tflops",
+     "label": "FP32 compute (theoretical)",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "gpu",
+     "key": "rayTracing",
+     "label": "Hardware ray tracing",
+     "filled": 6,
+     "of": 8,
+     "pct": 75
+    },
+    {
+     "section": "gpu",
+     "key": "upscaling",
+     "label": "Upscaling technology",
+     "filled": 2,
+     "of": 8,
+     "pct": 25
+    },
+    {
+     "section": "memory",
+     "key": "ram",
+     "label": "Memory",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "memory",
+     "key": "ramType",
+     "label": "Memory type",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "memory",
+     "key": "memBandwidth",
+     "label": "Memory bandwidth",
+     "filled": 5,
+     "of": 8,
+     "pct": 62.5
+    },
+    {
+     "section": "memory",
+     "key": "unifiedMemory",
+     "label": "Unified memory",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "storage",
+     "key": "storage",
+     "label": "Built-in storage",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "storage",
+     "key": "storageUsable",
+     "label": "Usable storage",
+     "filled": 5,
+     "of": 8,
+     "pct": 62.5
+    },
+    {
+     "section": "storage",
+     "key": "storageType",
+     "label": "Storage type",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "storage",
+     "key": "storageRead",
+     "label": "Raw read speed",
+     "filled": 4,
+     "of": 8,
+     "pct": 50
+    },
+    {
+     "section": "storage",
+     "key": "expansion",
+     "label": "Storage expansion",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "storage",
+     "key": "disc",
+     "label": "Disc drive",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "output",
+     "key": "maxOutput",
+     "label": "Max video output",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "output",
+     "key": "maxFps",
+     "label": "Max frame rate output",
+     "filled": 6,
+     "of": 8,
+     "pct": 75
+    },
+    {
+     "section": "output",
+     "key": "vrr",
+     "label": "VRR",
+     "filled": 6,
+     "of": 8,
+     "pct": 75
+    },
+    {
+     "section": "output",
+     "key": "hdr",
+     "label": "HDR",
+     "filled": 6,
+     "of": 8,
+     "pct": 75
+    },
+    {
+     "section": "output",
+     "key": "hdmi",
+     "label": "HDMI",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "handheld",
+     "key": "screenSize",
+     "label": "Screen size",
+     "filled": 3,
+     "of": 3,
+     "pct": 100
+    },
+    {
+     "section": "handheld",
+     "key": "screenRes",
+     "label": "Screen resolution",
+     "filled": 3,
+     "of": 3,
+     "pct": 100
+    },
+    {
+     "section": "handheld",
+     "key": "screenType",
+     "label": "Screen type",
+     "filled": 3,
+     "of": 3,
+     "pct": 100
+    },
+    {
+     "section": "handheld",
+     "key": "screenHz",
+     "label": "Screen refresh rate",
+     "filled": 1,
+     "of": 3,
+     "pct": 33.3
+    },
+    {
+     "section": "handheld",
+     "key": "battery",
+     "label": "Battery capacity",
+     "filled": 3,
+     "of": 3,
+     "pct": 100
+    },
+    {
+     "section": "handheld",
+     "key": "batteryLife",
+     "label": "Battery life (official range)",
+     "filled": 3,
+     "of": 3,
+     "pct": 100
+    },
+    {
+     "section": "handheld",
+     "key": "tdpModes",
+     "label": "Power / TDP modes",
+     "filled": 0,
+     "of": 3,
+     "pct": 0
+    },
+    {
+     "section": "physical",
+     "key": "weight",
+     "label": "Weight",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "physical",
+     "key": "dimensions",
+     "label": "Dimensions",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "physical",
+     "key": "powerSupply",
+     "label": "Power supply rating",
+     "filled": 3,
+     "of": 8,
+     "pct": 37.5
+    },
+    {
+     "section": "physical",
+     "key": "ports",
+     "label": "Ports",
+     "filled": 7,
+     "of": 8,
+     "pct": 87.5
+    },
+    {
+     "section": "physical",
+     "key": "wifi",
+     "label": "Wi-Fi",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "physical",
+     "key": "bluetooth",
+     "label": "Bluetooth",
+     "filled": 5,
+     "of": 8,
+     "pct": 62.5
+    },
+    {
+     "section": "ecosystem",
+     "key": "backCompat",
+     "label": "Backward compatibility",
+     "filled": 6,
+     "of": 8,
+     "pct": 75
+    },
+    {
+     "section": "ecosystem",
+     "key": "subscriptions",
+     "label": "Subscriptions",
+     "filled": 8,
+     "of": 8,
+     "pct": 100
+    },
+    {
+     "section": "ecosystem",
+     "key": "exclusives",
+     "label": "Notable exclusives",
+     "filled": 0,
+     "of": 8,
+     "pct": 0
+    }
+   ]
+  },
+  {
+   "cat": "ram",
+   "name": "ram",
+   "products": 7,
+   "avg": 77,
+   "min": 62,
+   "max": 85,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "ram-hyperx-fury-rgb-ddr4-3200-32gb",
+     62
+    ],
+    [
+     "ram-kingston-fury-impact-ddr5-5600-64gb",
+     69
+    ],
+    [
+     "ram-patriot-viper-elite-ddr4-2133-16gb",
+     77
+    ]
+   ],
+   "fields": [
+    {
+     "section": "kit",
+     "key": "capacity",
+     "label": "Kit capacity",
+     "filled": 7,
+     "of": 7,
+     "pct": 100
+    },
+    {
+     "section": "kit",
+     "key": "modules",
+     "label": "Modules",
+     "filled": 7,
+     "of": 7,
+     "pct": 100
+    },
+    {
+     "section": "kit",
+     "key": "ddr",
+     "label": "Generation",
+     "filled": 7,
+     "of": 7,
+     "pct": 100
+    },
+    {
+     "section": "kit",
+     "key": "formFactor",
+     "label": "Form factor",
+     "filled": 7,
+     "of": 7,
+     "pct": 100
+    },
+    {
+     "section": "timing",
+     "key": "speed",
+     "label": "Rated speed",
+     "filled": 7,
+     "of": 7,
+     "pct": 100
+    },
+    {
+     "section": "timing",
+     "key": "cas",
+     "label": "CAS latency",
+     "filled": 7,
+     "of": 7,
+     "pct": 100
+    },
+    {
+     "section": "timing",
+     "key": "timings",
+     "label": "Timings",
+     "filled": 5,
+     "of": 7,
+     "pct": 71.4
+    },
+    {
+     "section": "timing",
+     "key": "latencyNs",
+     "label": "First-word latency (calculated)",
+     "filled": 7,
+     "of": 7,
+     "pct": 100
+    },
+    {
+     "section": "timing",
+     "key": "voltage",
+     "label": "Voltage",
+     "filled": 6,
+     "of": 7,
+     "pct": 85.7
+    },
+    {
+     "section": "profiles",
+     "key": "xmp",
+     "label": "Intel XMP",
+     "filled": 3,
+     "of": 7,
+     "pct": 42.9
+    },
+    {
+     "section": "profiles",
+     "key": "expo",
+     "label": "AMD EXPO",
+     "filled": 0,
+     "of": 7,
+     "pct": 0
+    },
+    {
+     "section": "profiles",
+     "key": "rgb",
+     "label": "RGB lighting",
+     "filled": 6,
+     "of": 7,
+     "pct": 85.7
+    },
+    {
+     "section": "profiles",
+     "key": "heightMm",
+     "label": "Module height",
+     "filled": 1,
+     "of": 7,
+     "pct": 14.3
+    }
+   ]
+  },
+  {
+   "cat": "case",
+   "name": "case",
+   "products": 6,
+   "avg": 67,
+   "min": 38,
+   "max": 100,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "case-fractal-focus-g",
+     38
+    ],
+    [
+     "case-nzxt-h500i",
+     50
+    ],
+    [
+     "case-lianli-o11-dynamic-xl",
+     63
+    ]
+   ],
+   "fields": [
+    {
+     "section": "case",
+     "key": "formFactor",
+     "label": "Type",
+     "filled": 6,
+     "of": 6,
+     "pct": 100
+    },
+    {
+     "section": "case",
+     "key": "mobo",
+     "label": "Motherboard support",
+     "filled": 3,
+     "of": 6,
+     "pct": 50
+    },
+    {
+     "section": "case",
+     "key": "gpuMax",
+     "label": "Max GPU length",
+     "filled": 5,
+     "of": 6,
+     "pct": 83.3
+    },
+    {
+     "section": "case",
+     "key": "coolerMax",
+     "label": "Max CPU cooler height",
+     "filled": 5,
+     "of": 6,
+     "pct": 83.3
+    },
+    {
+     "section": "case",
+     "key": "radiators",
+     "label": "Radiator support",
+     "filled": 3,
+     "of": 6,
+     "pct": 50
+    },
+    {
+     "section": "case",
+     "key": "fansIncluded",
+     "label": "Fans included",
+     "filled": 4,
+     "of": 6,
+     "pct": 66.7
+    },
+    {
+     "section": "case",
+     "key": "frontIo",
+     "label": "Front I/O",
+     "filled": 1,
+     "of": 6,
+     "pct": 16.7
+    },
+    {
+     "section": "case",
+     "key": "dimensions",
+     "label": "Dimensions",
+     "filled": 5,
+     "of": 6,
+     "pct": 83.3
+    }
+   ]
+  },
+  {
+   "cat": "cooler",
+   "name": "cooler",
+   "products": 5,
+   "avg": 73,
+   "min": 50,
+   "max": 83,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "cooler-bequiet-dark-rock-tf-2",
+     50
+    ],
+    [
+     "cooler-nzxt-kraken-x52",
+     67
+    ],
+    [
+     "cooler-noctua-nh-d15",
+     83
+    ]
+   ],
+   "fields": [
+    {
+     "section": "cooling",
+     "key": "type",
+     "label": "Cooler type",
+     "filled": 5,
+     "of": 5,
+     "pct": 100
+    },
+    {
+     "section": "cooling",
+     "key": "radiator",
+     "label": "Radiator size",
+     "filled": 1,
+     "of": 5,
+     "pct": 20
+    },
+    {
+     "section": "cooling",
+     "key": "fans",
+     "label": "Fans",
+     "filled": 5,
+     "of": 5,
+     "pct": 100
+    },
+    {
+     "section": "cooling",
+     "key": "noise",
+     "label": "Max fan noise (claimed)",
+     "filled": 4,
+     "of": 5,
+     "pct": 80
+    },
+    {
+     "section": "cooling",
+     "key": "height",
+     "label": "Height",
+     "filled": 4,
+     "of": 5,
+     "pct": 80
+    },
+    {
+     "section": "cooling",
+     "key": "sockets",
+     "label": "Socket support",
+     "filled": 3,
+     "of": 5,
+     "pct": 60
+    }
+   ]
+  },
+  {
+   "cat": "microphone",
+   "name": "microphone",
+   "products": 5,
+   "avg": 77,
+   "min": 43,
+   "max": 100,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "microphone-shure-mv7",
+     43
+    ],
+    [
+     "microphone-shure-sm7b",
+     71
+    ],
+    [
+     "microphone-blue-yeti",
+     86
+    ]
+   ],
+   "fields": [
+    {
+     "section": "mic",
+     "key": "capsule",
+     "label": "Capsule type",
+     "filled": 5,
+     "of": 5,
+     "pct": 100
+    },
+    {
+     "section": "mic",
+     "key": "pattern",
+     "label": "Polar pattern",
+     "filled": 5,
+     "of": 5,
+     "pct": 100
+    },
+    {
+     "section": "mic",
+     "key": "connection",
+     "label": "Connection",
+     "filled": 5,
+     "of": 5,
+     "pct": 100
+    },
+    {
+     "section": "mic",
+     "key": "sampleRate",
+     "label": "Max sample rate",
+     "filled": 3,
+     "of": 5,
+     "pct": 60
+    },
+    {
+     "section": "mic",
+     "key": "bitDepth",
+     "label": "Bit depth",
+     "filled": 3,
+     "of": 5,
+     "pct": 60
+    },
+    {
+     "section": "mic",
+     "key": "frequency",
+     "label": "Frequency response",
+     "filled": 3,
+     "of": 5,
+     "pct": 60
+    },
+    {
+     "section": "mic",
+     "key": "weight",
+     "label": "Weight",
+     "filled": 3,
+     "of": 5,
+     "pct": 60
+    }
+   ]
+  },
+  {
+   "cat": "psu",
+   "name": "psu",
+   "products": 4,
+   "avg": 60,
+   "min": 38,
+   "max": 88,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "psu-nzxt-c850-v2",
+     38
+    ],
+    [
+     "psu-bequiet-straight-power-12-1200w",
+     50
+    ],
+    [
+     "psu-coolermaster-mwe-gold-650-v2",
+     63
+    ]
+   ],
+   "fields": [
+    {
+     "section": "power",
+     "key": "wattage",
+     "label": "Rated output",
+     "filled": 4,
+     "of": 4,
+     "pct": 100
+    },
+    {
+     "section": "power",
+     "key": "efficiency",
+     "label": "Efficiency certification",
+     "filled": 4,
+     "of": 4,
+     "pct": 100
+    },
+    {
+     "section": "power",
+     "key": "atx",
+     "label": "ATX / PCIe standard",
+     "filled": 1,
+     "of": 4,
+     "pct": 25
+    },
+    {
+     "section": "power",
+     "key": "modular",
+     "label": "Modularity",
+     "filled": 4,
+     "of": 4,
+     "pct": 100
+    },
+    {
+     "section": "build",
+     "key": "gpuConnectors",
+     "label": "GPU connectors",
+     "filled": 1,
+     "of": 4,
+     "pct": 25
+    },
+    {
+     "section": "build",
+     "key": "protections",
+     "label": "Protections",
+     "filled": 0,
+     "of": 4,
+     "pct": 0
+    },
+    {
+     "section": "build",
+     "key": "fan",
+     "label": "Fan",
+     "filled": 3,
+     "of": 4,
+     "pct": 75
+    },
+    {
+     "section": "build",
+     "key": "warranty",
+     "label": "Warranty",
+     "filled": 2,
+     "of": 4,
+     "pct": 50
+    }
+   ]
+  },
+  {
+   "cat": "wheel",
+   "name": "wheel",
+   "products": 4,
+   "avg": 79,
+   "min": 50,
+   "max": 100,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "wheel-hori-mario-kart-pro-deluxe",
+     50
+    ],
+    [
+     "wheel-logitech-g923",
+     83
+    ],
+    [
+     "wheel-thrustmaster-tx-leather",
+     83
+    ]
+   ],
+   "fields": [
+    {
+     "section": "wheel",
+     "key": "platforms",
+     "label": "Compatible platforms",
+     "filled": 4,
+     "of": 4,
+     "pct": 100
+    },
+    {
+     "section": "wheel",
+     "key": "drive",
+     "label": "Force feedback drive",
+     "filled": 4,
+     "of": 4,
+     "pct": 100
+    },
+    {
+     "section": "wheel",
+     "key": "torque",
+     "label": "Peak torque",
+     "filled": 1,
+     "of": 4,
+     "pct": 25
+    },
+    {
+     "section": "wheel",
+     "key": "rotation",
+     "label": "Max rotation",
+     "filled": 3,
+     "of": 4,
+     "pct": 75
+    },
+    {
+     "section": "wheel",
+     "key": "pedals",
+     "label": "Pedals",
+     "filled": 4,
+     "of": 4,
+     "pct": 100
+    },
+    {
+     "section": "wheel",
+     "key": "released",
+     "label": "Release date",
+     "filled": 3,
+     "of": 4,
+     "pct": 75
+    }
+   ]
+  },
+  {
+   "cat": "accessory",
+   "name": "accessory",
+   "products": 1,
+   "avg": 100,
+   "min": 100,
+   "max": 100,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "accessory-ps-vr2",
+     100
+    ]
+   ],
+   "fields": [
+    {
+     "section": "acc",
+     "key": "type",
+     "label": "Type",
+     "filled": 1,
+     "of": 1,
+     "pct": 100
+    },
+    {
+     "section": "acc",
+     "key": "platforms",
+     "label": "Compatible with",
+     "filled": 1,
+     "of": 1,
+     "pct": 100
+    },
+    {
+     "section": "acc",
+     "key": "connection",
+     "label": "Connection / power",
+     "filled": 1,
+     "of": 1,
+     "pct": 100
+    },
+    {
+     "section": "acc",
+     "key": "capacity",
+     "label": "Capacity / devices",
+     "filled": 1,
+     "of": 1,
+     "pct": 100
+    },
+    {
+     "section": "acc",
+     "key": "released",
+     "label": "Release date",
+     "filled": 1,
+     "of": 1,
+     "pct": 100
+    }
+   ]
+  },
+  {
+   "cat": "chair",
+   "name": "chair",
+   "products": 1,
+   "avg": 67,
+   "min": 67,
+   "max": 67,
+   "benchmarked": null,
+   "lowest": [
+    [
+     "chair-thermaltake-argent-e700",
+     67
+    ]
+   ],
+   "fields": [
+    {
+     "section": "chair",
+     "key": "material",
+     "label": "Upholstery",
+     "filled": 1,
+     "of": 1,
+     "pct": 100
+    },
+    {
+     "section": "chair",
+     "key": "maxLoad",
+     "label": "Max load",
+     "filled": 1,
+     "of": 1,
+     "pct": 100
+    },
+    {
+     "section": "chair",
+     "key": "recline",
+     "label": "Recline",
+     "filled": 1,
+     "of": 1,
+     "pct": 100
+    },
+    {
+     "section": "chair",
+     "key": "armrests",
+     "label": "Armrests",
+     "filled": 1,
+     "of": 1,
+     "pct": 100
+    },
+    {
+     "section": "chair",
+     "key": "lumbar",
+     "label": "Lumbar support",
+     "filled": 0,
+     "of": 1,
+     "pct": 0
+    },
+    {
+     "section": "chair",
+     "key": "warranty",
+     "label": "Warranty",
+     "filled": 0,
+     "of": 1,
+     "pct": 0
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "key": "metacritic",
+   "label": "Metacritic Metascore",
+   "filled": 75,
+   "of": 75,
+   "pct": 100
+  },
+  {
+   "key": "opencritic",
+   "label": "OpenCritic — critics recommend",
+   "filled": 56,
+   "of": 75,
+   "pct": 74.7
+  },
+  {
+   "key": "pcgamer",
+   "label": "PC Gamer",
+   "filled": 50,
+   "of": 75,
+   "pct": 66.7
+  },
+  {
+   "key": "steamPositive",
+   "label": "Steam positive reviews (English)",
+   "filled": 40,
+   "of": 75,
+   "pct": 53.3
+  },
+  {
+   "key": "steamReviews",
+   "label": "Steam user recommendations (count)",
+   "filled": 66,
+   "of": 75,
+   "pct": 88
+  },
+  {
+   "key": "ign",
+   "label": "IGN",
+   "filled": 71,
+   "of": 75,
+   "pct": 94.7
+  },
+  {
+   "key": "gamespot",
+   "label": "GameSpot",
+   "filled": 65,
+   "of": 75,
+   "pct": 86.7
+  },
+  {
+   "key": "eurogamer",
+   "label": "Eurogamer",
+   "filled": 23,
+   "of": 75,
+   "pct": 30.7
+  },
+  {
+   "key": "main",
+   "label": "Main story",
+   "filled": 32,
+   "of": 75,
+   "pct": 42.7
+  },
+  {
+   "key": "extras",
+   "label": "Main + extras",
+   "filled": 21,
+   "of": 75,
+   "pct": 28
+  },
+  {
+   "key": "complete",
+   "label": "Completionist",
+   "filled": 30,
+   "of": 75,
+   "pct": 40
+  },
+  {
+   "key": "allStyles",
+   "label": "All play styles",
+   "filled": 3,
+   "of": 75,
+   "pct": 4
+  },
+  {
+   "key": "pcMin",
+   "label": "Minimum PC (Steam)",
+   "filled": 66,
+   "of": 75,
+   "pct": 88
+  },
+  {
+   "key": "pcRec",
+   "label": "Recommended PC (Steam)",
+   "filled": 64,
+   "of": 75,
+   "pct": 85.3
+  },
+  {
+   "key": "storageGb",
+   "label": "PC storage required",
+   "filled": 62,
+   "of": 75,
+   "pct": 82.7
+  },
+  {
+   "key": "arabicInterface",
+   "label": "Arabic interface",
+   "filled": 66,
+   "of": 75,
+   "pct": 88
+  },
+  {
+   "key": "arabicSubtitles",
+   "label": "Arabic subtitles",
+   "filled": 44,
+   "of": 75,
+   "pct": 58.7
+  }
+ ],
+ "sources": [
+  {
+   "host": "en.wikipedia.org",
+   "products": 153,
+   "values": 2279,
+   "categories": [
+    "accessory",
+    "console",
+    "controller",
+    "cpu",
+    "game",
+    "gpu",
+    "handheld",
+    "microphone",
+    "wheel"
+   ]
+  },
+  {
+   "host": "store.steampowered.com",
+   "products": 66,
+   "values": 1311,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "rog.asus.com",
+   "products": 31,
+   "values": 335,
+   "categories": [
+    "gpu",
+    "handheld",
+    "headset",
+    "monitor",
+    "motherboard"
+   ]
+  },
+  {
+   "host": "nvidia.com",
+   "products": 11,
+   "values": 75,
+   "categories": [
+    "gpu"
+   ]
+  },
+  {
+   "host": "tomshardware.com",
+   "products": 20,
+   "values": 67,
+   "categories": [
+    "case",
+    "cooler",
+    "headset",
+    "keyboard",
+    "microphone",
+    "mouse",
+    "ssd",
+    "wheel"
+   ]
+  },
+  {
+   "host": "lg.com",
+   "products": 5,
+   "values": 61,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "asus.com",
+   "products": 14,
+   "values": 56,
+   "categories": [
+    "gpu",
+    "handheld",
+    "monitor",
+    "motherboard"
+   ]
+  },
+  {
+   "host": "logitechg.com",
+   "products": 9,
+   "values": 42,
+   "categories": [
+    "headset",
+    "keyboard",
+    "mouse",
+    "wheel"
+   ]
+  },
+  {
+   "host": "commons.wikimedia.org",
+   "products": 16,
+   "values": 41,
+   "categories": [
+    "monitor",
+    "motherboard",
+    "psu",
+    "ram",
+    "ssd"
+   ]
+  },
+  {
+   "host": "samsung.com",
+   "products": 8,
+   "values": 34,
+   "categories": [
+    "monitor",
+    "ssd"
+   ]
+  },
+  {
+   "host": "pcgamer.com",
+   "products": 13,
+   "values": 28,
+   "categories": [
+    "controller",
+    "handheld",
+    "headset",
+    "keyboard",
+    "mouse"
+   ]
+  },
+  {
+   "host": "dekudeals.com",
+   "products": 9,
+   "values": 27,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "download.asrock.com",
+   "products": 2,
+   "values": 22,
+   "categories": [
+    "motherboard"
+   ]
+  },
+  {
+   "host": "us.msi.com",
+   "products": 3,
+   "values": 22,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "download.semiconductor.samsung.com",
+   "products": 3,
+   "values": 21,
+   "categories": [
+    "ssd"
+   ]
+  },
+  {
+   "host": "thegamer.com",
+   "products": 9,
+   "values": 18,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "techpowerup.com",
+   "products": 8,
+   "values": 17,
+   "categories": [
+    "case",
+    "controller",
+    "mouse",
+    "psu",
+    "ssd"
+   ]
+  },
+  {
+   "host": "msi.com",
+   "products": 3,
+   "values": 17,
+   "categories": [
+    "gpu",
+    "monitor"
+   ]
+  },
+  {
+   "host": "keychron.com",
+   "products": 3,
+   "values": 17,
+   "categories": [
+    "keyboard"
+   ]
+  },
+  {
+   "host": "support.logi.com",
+   "products": 5,
+   "values": 17,
+   "categories": [
+    "keyboard",
+    "mouse"
+   ]
+  },
+  {
+   "host": "amd.com",
+   "products": 3,
+   "values": 14,
+   "categories": [
+    "cpu",
+    "gpu"
+   ]
+  },
+  {
+   "host": "acer.com",
+   "products": 2,
+   "values": 14,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "corsair.com",
+   "products": 5,
+   "values": 13,
+   "categories": [
+    "gpu",
+    "keyboard",
+    "psu",
+    "ram"
+   ]
+  },
+  {
+   "host": "razer.com",
+   "products": 3,
+   "values": 12,
+   "categories": [
+    "keyboard",
+    "mouse"
+   ]
+  },
+  {
+   "host": "logitech.com",
+   "products": 3,
+   "values": 12,
+   "categories": [
+    "keyboard",
+    "mouse"
+   ]
+  },
+  {
+   "host": "bhphotovideo.com",
+   "products": 7,
+   "values": 11,
+   "categories": [
+    "case",
+    "cooler",
+    "keyboard",
+    "microphone",
+    "psu"
+   ]
+  },
+  {
+   "host": "coolermaster.com",
+   "products": 3,
+   "values": 11,
+   "categories": [
+    "case",
+    "cooler",
+    "psu"
+   ]
+  },
+  {
+   "host": "vortez.net",
+   "products": 4,
+   "values": 11,
+   "categories": [
+    "cooler",
+    "keyboard",
+    "mouse",
+    "psu"
+   ]
+  },
+  {
+   "host": "tweaktown.com",
+   "products": 4,
+   "values": 11,
+   "categories": [
+    "cooler",
+    "keyboard",
+    "ram"
+   ]
+  },
+  {
+   "host": "mysupport.razer.com",
+   "products": 3,
+   "values": 11,
+   "categories": [
+    "keyboard",
+    "mouse"
+   ]
+  },
+  {
+   "host": "newegg.com",
+   "products": 6,
+   "values": 10,
+   "categories": [
+    "case",
+    "headset",
+    "keyboard",
+    "monitor",
+    "psu"
+   ]
+  },
+  {
+   "host": "pccasegear.com",
+   "products": 3,
+   "values": 10,
+   "categories": [
+    "keyboard",
+    "monitor",
+    "ram"
+   ]
+  },
+  {
+   "host": "gigabyte.com",
+   "products": 1,
+   "values": 10,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "techradar.com",
+   "products": 5,
+   "values": 9,
+   "categories": [
+    "console",
+    "controller",
+    "game",
+    "monitor",
+    "wheel"
+   ]
+  },
+  {
+   "host": "anandtech.com",
+   "products": 3,
+   "values": 9,
+   "categories": [
+    "keyboard",
+    "monitor",
+    "ssd"
+   ]
+  },
+  {
+   "host": "tftcentral.co.uk",
+   "products": 2,
+   "values": 9,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "gamerant.com",
+   "products": 4,
+   "values": 8,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "intel.com",
+   "products": 1,
+   "values": 8,
+   "categories": [
+    "gpu"
+   ]
+  },
+  {
+   "host": "xbox.com",
+   "products": 3,
+   "values": 8,
+   "categories": [
+    "controller"
+   ]
+  },
+  {
+   "host": "sapphiretech.com",
+   "products": 1,
+   "values": 7,
+   "categories": [
+    "gpu"
+   ]
+  },
+  {
+   "host": "(calculated / no URL)",
+   "products": 7,
+   "values": 7,
+   "categories": [
+    "ram"
+   ]
+  },
+  {
+   "host": "shop.ccsmedia.com",
+   "products": 1,
+   "values": 7,
+   "categories": [
+    "ram"
+   ]
+  },
+  {
+   "host": "help.elgato.com",
+   "products": 1,
+   "values": 7,
+   "categories": [
+    "microphone"
+   ]
+  },
+  {
+   "host": "sportskeeda.com",
+   "products": 3,
+   "values": 6,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "steamdeck.com",
+   "products": 2,
+   "values": 6,
+   "categories": [
+    "handheld"
+   ]
+  },
+  {
+   "host": "m.cdw.ca",
+   "products": 1,
+   "values": 6,
+   "categories": [
+    "ram"
+   ]
+  },
+  {
+   "host": "kingston.com",
+   "products": 1,
+   "values": 6,
+   "categories": [
+    "ssd"
+   ]
+  },
+  {
+   "host": "ir.amd.com",
+   "products": 1,
+   "values": 6,
+   "categories": [
+    "gpu"
+   ]
+  },
+  {
+   "host": "press.asus.com",
+   "products": 4,
+   "values": 6,
+   "categories": [
+    "gpu"
+   ]
+  },
+  {
+   "host": "dexerto.com",
+   "products": 2,
+   "values": 5,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "lian-li.com",
+   "products": 2,
+   "values": 5,
+   "categories": [
+    "case"
+   ]
+  },
+  {
+   "host": "geizhals.de",
+   "products": 2,
+   "values": 5,
+   "categories": [
+    "monitor",
+    "ram"
+   ]
+  },
+  {
+   "host": "image-us.samsung.com",
+   "products": 1,
+   "values": 5,
+   "categories": [
+    "ssd"
+   ]
+  },
+  {
+   "host": "adorama.com",
+   "products": 3,
+   "values": 5,
+   "categories": [
+    "keyboard",
+    "microphone",
+    "monitor"
+   ]
+  },
+  {
+   "host": "e-catalog.com",
+   "products": 1,
+   "values": 5,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "secure.logitech.com",
+   "products": 2,
+   "values": 5,
+   "categories": [
+    "keyboard",
+    "mouse"
+   ]
+  },
+  {
+   "host": "steelseries.com",
+   "products": 1,
+   "values": 5,
+   "categories": [
+    "keyboard"
+   ]
+  },
+  {
+   "host": "productindetail.com",
+   "products": 2,
+   "values": 5,
+   "categories": [
+    "headset"
+   ]
+  },
+  {
+   "host": "isthereanydeal.com",
+   "products": 1,
+   "values": 4,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "playstation.com",
+   "products": 2,
+   "values": 4,
+   "categories": [
+    "console"
+   ]
+  },
+  {
+   "host": "bequiet.com",
+   "products": 2,
+   "values": 4,
+   "categories": [
+    "cooler",
+    "psu"
+   ]
+  },
+  {
+   "host": "ldlc.com",
+   "products": 3,
+   "values": 4,
+   "categories": [
+    "case",
+    "psu"
+   ]
+  },
+  {
+   "host": "noctua.at",
+   "products": 1,
+   "values": 4,
+   "categories": [
+    "cooler"
+   ]
+  },
+  {
+   "host": "m.media-amazon.com",
+   "products": 1,
+   "values": 4,
+   "categories": [
+    "cooler"
+   ]
+  },
+  {
+   "host": "notebookcheck.net",
+   "products": 5,
+   "values": 4,
+   "categories": [
+    "controller",
+    "monitor",
+    "ssd"
+   ]
+  },
+  {
+   "host": "storage-asset.msi.com",
+   "products": 3,
+   "values": 4,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "bestbuy.com",
+   "products": 4,
+   "values": 4,
+   "categories": [
+    "controller",
+    "headset",
+    "mouse"
+   ]
+  },
+  {
+   "host": "gamespot.com",
+   "products": 1,
+   "values": 4,
+   "categories": [
+    "controller"
+   ]
+  },
+  {
+   "host": "thermaltakeusa.com",
+   "products": 1,
+   "values": 4,
+   "categories": [
+    "chair"
+   ]
+  },
+  {
+   "host": "news.logitech.com",
+   "products": 1,
+   "values": 4,
+   "categories": [
+    "mouse"
+   ]
+  },
+  {
+   "host": "press.razer.com",
+   "products": 1,
+   "values": 4,
+   "categories": [
+    "headset"
+   ]
+  },
+  {
+   "host": "edge.rode.com",
+   "products": 1,
+   "values": 4,
+   "categories": [
+    "microphone"
+   ]
+  },
+  {
+   "host": "asia.creative.com",
+   "products": 1,
+   "values": 4,
+   "categories": [
+    "headset"
+   ]
+  },
+  {
+   "host": "dell.com",
+   "products": 1,
+   "values": 4,
+   "categories": [
+    "controller"
+   ]
+  },
+  {
+   "host": "deskthority.net",
+   "products": 1,
+   "values": 4,
+   "categories": [
+    "keyboard"
+   ]
+  },
+  {
+   "host": "gameinformer.com",
+   "products": 1,
+   "values": 3,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "dotesports.com",
+   "products": 1,
+   "values": 3,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "lootbar.com",
+   "products": 1,
+   "values": 3,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "videogameschronicle.com",
+   "products": 1,
+   "values": 3,
+   "categories": [
+    "console"
+   ]
+  },
+  {
+   "host": "nzxt.com",
+   "products": 1,
+   "values": 3,
+   "categories": [
+    "psu"
+   ]
+  },
+  {
+   "host": "novatech.co.uk",
+   "products": 1,
+   "values": 3,
+   "categories": [
+    "cooler"
+   ]
+  },
+  {
+   "host": "fleetnetwork.ca",
+   "products": 1,
+   "values": 3,
+   "categories": [
+    "ram"
+   ]
+  },
+  {
+   "host": "microcenter.com",
+   "products": 2,
+   "values": 3,
+   "categories": [
+    "mouse",
+    "ssd"
+   ]
+  },
+  {
+   "host": "flatpanels.dk",
+   "products": 1,
+   "values": 3,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "ifixit.com",
+   "products": 2,
+   "values": 3,
+   "categories": [
+    "controller"
+   ]
+  },
+  {
+   "host": "tomsguide.com",
+   "products": 2,
+   "values": 3,
+   "categories": [
+    "controller",
+    "keyboard"
+   ]
+  },
+  {
+   "host": "mightyape.com.au",
+   "products": 1,
+   "values": 3,
+   "categories": [
+    "mouse"
+   ]
+  },
+  {
+   "host": "head-fi.org",
+   "products": 1,
+   "values": 3,
+   "categories": [
+    "headset"
+   ]
+  },
+  {
+   "host": "cdw.com",
+   "products": 1,
+   "values": 3,
+   "categories": [
+    "microphone"
+   ]
+  },
+  {
+   "host": "fullcompass.com",
+   "products": 1,
+   "values": 3,
+   "categories": [
+    "microphone"
+   ]
+  },
+  {
+   "host": "mcgill.ca",
+   "products": 1,
+   "values": 3,
+   "categories": [
+    "microphone"
+   ]
+  },
+  {
+   "host": "progameguides.com",
+   "products": 1,
+   "values": 2,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "looper.com",
+   "products": 1,
+   "values": 2,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "uk.deepcool.com",
+   "products": 1,
+   "values": 2,
+   "categories": [
+    "cooler"
+   ]
+  },
+  {
+   "host": "fractal-design.com",
+   "products": 1,
+   "values": 2,
+   "categories": [
+    "case"
+   ]
+  },
+  {
+   "host": "gamesradar.com",
+   "products": 2,
+   "values": 2,
+   "categories": [
+    "controller",
+    "wheel"
+   ]
+  },
+  {
+   "host": "slashgear.com",
+   "products": 1,
+   "values": 2,
+   "categories": [
+    "keyboard"
+   ]
+  },
+  {
+   "host": "lanoc.org",
+   "products": 1,
+   "values": 2,
+   "categories": [
+    "keyboard"
+   ]
+  },
+  {
+   "host": "laptopmag.com",
+   "products": 1,
+   "values": 2,
+   "categories": [
+    "keyboard"
+   ]
+  },
+  {
+   "host": "guru3d.com",
+   "products": 1,
+   "values": 2,
+   "categories": [
+    "mouse"
+   ]
+  },
+  {
+   "host": "informatique.nl",
+   "products": 1,
+   "values": 2,
+   "categories": [
+    "mouse"
+   ]
+  },
+  {
+   "host": "finance.yahoo.com",
+   "products": 1,
+   "values": 2,
+   "categories": [
+    "mouse"
+   ]
+  },
+  {
+   "host": "scan.co.uk",
+   "products": 1,
+   "values": 2,
+   "categories": [
+    "headset"
+   ]
+  },
+  {
+   "host": "walmart.com",
+   "products": 1,
+   "values": 2,
+   "categories": [
+    "headset"
+   ]
+  },
+  {
+   "host": "overclock3d.net",
+   "products": 1,
+   "values": 2,
+   "categories": [
+    "keyboard"
+   ]
+  },
+  {
+   "host": "digitec.ch",
+   "products": 1,
+   "values": 2,
+   "categories": [
+    "wheel"
+   ]
+  },
+  {
+   "host": "gfinityesports.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "kotaku.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "escapistmagazine.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "destructoid.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "game"
+   ]
+  },
+  {
+   "host": "techspot.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "gpu"
+   ]
+  },
+  {
+   "host": "pcper.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "cooler"
+   ]
+  },
+  {
+   "host": "news.samsung.com",
+   "products": 2,
+   "values": 1,
+   "categories": [
+    "ssd"
+   ]
+  },
+  {
+   "host": "semiconductor.samsung.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "ssd"
+   ]
+  },
+  {
+   "host": "pcmonitors.info",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "pcgameshardware.de",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "cowcotland.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "macwelt.de",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "flickr.com",
+   "products": 4,
+   "values": 1,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "lg.co.kr",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "wccftech.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "direct.playstation.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "controller"
+   ]
+  },
+  {
+   "host": "pcworld.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "controller"
+   ]
+  },
+  {
+   "host": "business.logitech.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "mouse"
+   ]
+  },
+  {
+   "host": "engadget.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "mouse"
+   ]
+  },
+  {
+   "host": "pbtech.co.nz",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "mouse"
+   ]
+  },
+  {
+   "host": "windowscentral.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "mouse"
+   ]
+  },
+  {
+   "host": "hexus.net",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "mouse"
+   ]
+  },
+  {
+   "host": "eshop.macsales.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "mouse"
+   ]
+  },
+  {
+   "host": "icecat.co.uk",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "headset"
+   ]
+  },
+  {
+   "host": "digitaltrends.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "headset"
+   ]
+  },
+  {
+   "host": "jp.ifixit.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "headset"
+   ]
+  },
+  {
+   "host": "musicradar.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "microphone"
+   ]
+  },
+  {
+   "host": "farnell.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "microphone"
+   ]
+  },
+  {
+   "host": "overclockers.co.uk",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "keyboard"
+   ]
+  },
+  {
+   "host": "thrustmaster.com",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "wheel"
+   ]
+  },
+  {
+   "host": "alza.cz",
+   "products": 1,
+   "values": 1,
+   "categories": [
+    "wheel"
+   ]
+  },
+  {
+   "host": "aorus.com",
+   "products": 1,
+   "values": 0,
+   "categories": [
+    "gpu"
+   ]
+  },
+  {
+   "host": "buildcores.com",
+   "products": 1,
+   "values": 0,
+   "categories": [
+    "cooler"
+   ]
+  },
+  {
+   "host": "caseking.de",
+   "products": 1,
+   "values": 0,
+   "categories": [
+    "case"
+   ]
+  },
+  {
+   "host": "newegg.ca",
+   "products": 1,
+   "values": 0,
+   "categories": [
+    "ssd"
+   ]
+  },
+  {
+   "host": "yugatech.com",
+   "products": 1,
+   "values": 0,
+   "categories": [
+    "monitor"
+   ]
+  },
+  {
+   "host": "trustedreviews.com",
+   "products": 1,
+   "values": 0,
+   "categories": [
+    "monitor"
+   ]
+  }
+ ],
+ "sourceTypes": [
+  {
+   "type": "reference",
+   "products": 189,
+   "values": 2402
+  },
+  {
+   "type": "official",
+   "products": 197,
+   "values": 2226
+  },
+  {
+   "type": "review",
+   "products": 69,
+   "values": 233
+  },
+  {
+   "type": "community",
+   "products": 64,
+   "values": 126
+  },
+  {
+   "type": "calculated",
+   "products": 7,
+   "values": 7
+  }
+ ],
+ "imageSources": {
+  "Steam store (official library artwork)": 66,
+  "English Wikipedia (non-free cover file)": 9,
+  "Wikimedia Commons": 160,
+  "AMD Newsroom (press release)": 2,
+  "ASUS / ROG official product page": 8,
+  "ASUS Pressroom (press release)": 5,
+  "Flickr — LGEPR (LG Electronics official PR account), found via Openverse": 5,
+  "ASUS ROG official product page": 17,
+  "Openverse (Flickr)": 3
+ }
+}

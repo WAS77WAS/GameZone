@@ -13,6 +13,7 @@ Original import proceeding on import/gamezone. Development branch holds the chan
 - fix: preserve drafts and handle keyboard search and coupons once
 - docs: regenerate catalogue coverage and attribution from supplied data
 - test: cover keyboard checkout, annotated links and bilingual layouts
+- test: recycle Chromium tabs during the catalogue sweep and capture W3C responses
 
 Remaining: finish importing images, retest long product data, publish evidence, review documentation and verify deployment. Earlier runs: 337 data checks, 608 core checks and 361 matrix checks passed. Catalogue sweep found one 375px overflow.
 

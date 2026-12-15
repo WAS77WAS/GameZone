@@ -1,6 +1,6 @@
-# GameZone • 90%
+# GameZone • 95%
 
-Updated on 15 December 2026 (Riyadh). 18 of 20 requested delivery stages verified. The stages have equal weight in this progress indicator. This is separate from the CS3810 grading rubric.
+Updated on 15 December 2026 (Riyadh). 19 of 20 requested delivery stages verified. The stages have equal weight in this progress indicator. This is separate from the CS3810 grading rubric.
 
 [Live store](https://was77was.github.io/GameZone/) · [Test table](docs/Testing_Report.md) · [Fix log](docs/FIX_LOG.md) · [Actions](https://github.com/WAS77WAS/GameZone/actions)
 
@@ -18,6 +18,6 @@ Updated on 15 December 2026 (Riyadh). 18 of 20 requested delivery stages verifie
 
 ## Current status
 
-All screenshot groups are integrated. Pages is live. The final file audit and release remain.
+All screenshots are integrated. Both audit trees matched. All four private course archives passed extraction checks. The v1.0.0 release awaits a successful main workflow.
 
 Course submission and individual presentations are outside these 20 publication stages. Team members still need to confirm actual work division.

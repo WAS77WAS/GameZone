@@ -1,9 +1,9 @@
 # GameZone • Development progress
 
-Last update 15 December 2026. 0 of 20 requested stages complete (0%). Each stage counts once.
+Last update 15 December 2026. 1 of 20 requested stages complete (5%). Each stage counts once.
 
-All 277 original image assets have been verified by their Git hash. Source files are being checked next.
+CI setup branch. Workflow definition ready for integration with the full project.
 
-Development is on a separate branch. The long keyboard description was corrected and all 433 catalogue rules passed.
+A release requires a main push with an explicit version marker and passing checks.
 
 GitHub Pages pending live verification. Development started locally before GitHub access. Imported changes have their actual publication dates.

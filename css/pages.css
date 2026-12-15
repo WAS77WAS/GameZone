@@ -455,6 +455,7 @@ html[lang="ar"] .kicker {
   font-weight: 700;
 }
 .facts dd {
+  overflow-wrap: anywhere;
   margin: 0;
   font-weight: 700;
 }

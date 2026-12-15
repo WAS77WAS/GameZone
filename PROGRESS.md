@@ -2,12 +2,8 @@
 
 Last update 15 December 2026. 3 of 20 requested stages complete (15%). Each stage counts once.
 
-Original import proceeding on import/gamezone. Development branch holds the changes below. Main will be updated after a complete baseline and verification.
+Navigation, field outlines and responsive selector fixes in development. This branch adds the targeted wrap for keyboard-steelseries-apex-pro.
 
-- fix: link ten HTML shells to real product and comparison examples
-- fix: strengthen field borders and keyboard focus indicators
-- fix: constrain the Arabic comparison selector on narrow screens
-
-Remaining: finish importing images, retest long product data, publish evidence, review documentation and verify deployment. Earlier runs: 337 data checks, 608 core checks and 361 matrix checks passed. Catalogue sweep found one 375px overflow.
+The original catalogue sweep reported one failure among 7,072 checks. Repeating the sweep and validators.
 
 GitHub Pages pending live verification. Development started locally before GitHub access. Imported changes have their actual publication dates.

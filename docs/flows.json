@@ -1,0 +1,110 @@
+[
+ {
+  "test": "Enter opens full search",
+  "passed": true
+ },
+ {
+  "test": "Reject inherited keys and negative max",
+  "passed": true
+ },
+ {
+  "test": "Filter and checkbox by keyboard",
+  "passed": true
+ },
+ {
+  "test": "Refuse quantity 0",
+  "passed": true
+ },
+ {
+  "test": "Refuse quantity -2",
+  "passed": true
+ },
+ {
+  "test": "Refuse quantity 1.5",
+  "passed": true
+ },
+ {
+  "test": "Refuse quantity 999999",
+  "passed": true
+ },
+ {
+  "test": "Refuse quantity abc",
+  "passed": true
+ },
+ {
+  "test": "Keyboard add to cart",
+  "passed": true
+ },
+ {
+  "test": "Coupon error",
+  "passed": true
+ },
+ {
+  "test": "Keyboard coupon",
+  "passed": true
+ },
+ {
+  "test": "Keyboard checkout required",
+  "passed": true
+ },
+ {
+  "test": "Whitespace name",
+  "passed": true
+ },
+ {
+  "test": "Reject digits in name",
+  "passed": true
+ },
+ {
+  "test": "Remove corrected message",
+  "passed": true
+ },
+ {
+  "test": "Language and theme keep draft",
+  "passed": true
+ },
+ {
+  "test": "Email focus",
+  "passed": true
+ },
+ {
+  "test": "Phone focus",
+  "passed": true
+ },
+ {
+  "test": "Postal focus",
+  "passed": true
+ },
+ {
+  "test": "Shift+Tab shipping",
+  "passed": true
+ },
+ {
+  "test": "Order by keyboard",
+  "passed": true
+ },
+ {
+  "test": "Contact markup rejected",
+  "passed": true
+ },
+ {
+  "test": "Contact over 1000",
+  "passed": true
+ },
+ {
+  "test": "Contact by keyboard",
+  "passed": true
+ },
+ {
+  "test": "Reject malformed history/cart",
+  "passed": true
+ },
+ {
+  "test": "Unavailable storage",
+  "passed": true
+ },
+ {
+  "test": "Console and page exceptions",
+  "passed": true
+ }
+]

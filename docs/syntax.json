@@ -1,0 +1,107 @@
+[
+ {
+  "test": "js/app.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/compare-engine.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/core.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/data/benchmarks.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/data/products-accessories.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/data/products-consoles.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/data/products-displays.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/data/products-games.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/data/products-pc.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/data/specs.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/data/taxonomy.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/i18n.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/pages/catalog.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/pages/compare.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/pages/home.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/pages/product.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/pages/shop.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/recommend.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "js/ui.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "tests/data_check.js",
+  "passed": true,
+  "error": ""
+ },
+ {
+  "test": "tools/coverage.js",
+  "passed": true,
+  "error": ""
+ }
+]

@@ -1,0 +1,1807 @@
+[
+ {
+  "test": "en dark accessories 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark accessories 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark accessories 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark accessories 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark accessories 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark accessories 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark accessories 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark accessories DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark accessories axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark cart 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark cart 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark cart 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark cart 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark cart 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark cart 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark cart 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark cart DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark cart axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark checkout 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark checkout 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark checkout 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark checkout 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark checkout 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark checkout 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark checkout 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark checkout DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark checkout axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark compare 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark compare 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark compare 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark compare 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark compare 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark compare 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark compare 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark compare DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark compare axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark consoles 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark consoles 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark consoles 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark consoles 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark consoles 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark consoles 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark consoles 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark consoles DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark consoles axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark contact 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark contact 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark contact 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark contact 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark contact 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark contact 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark contact 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark contact DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark contact axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark deals 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark deals 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark deals 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark deals 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark deals 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark deals 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark deals 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark deals DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark deals axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark games 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark games 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark games 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark games 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark games 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark games 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark games 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark games DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark games axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark index 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark index 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark index 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark index 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark index 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark index 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark index 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark index DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark index axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark product 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark product 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark product 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark product 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark product 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark product 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark product 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark product DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en dark product axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light accessories 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light accessories 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light accessories 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light accessories 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light accessories 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light accessories 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light accessories 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light accessories DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light accessories axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light cart 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light cart 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light cart 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light cart 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light cart 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light cart 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light cart 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light cart DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light cart axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light checkout 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light checkout 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light checkout 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light checkout 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light checkout 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light checkout 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light checkout 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light checkout DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light checkout axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light compare 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light compare 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light compare 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light compare 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light compare 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light compare 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light compare 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light compare DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light compare axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light consoles 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light consoles 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light consoles 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light consoles 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light consoles 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light consoles 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light consoles 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light consoles DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light consoles axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light contact 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light contact 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light contact 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light contact 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light contact 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light contact 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light contact 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light contact DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light contact axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light deals 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light deals 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light deals 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light deals 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light deals 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light deals 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light deals 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light deals DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light deals axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light games 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light games 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light games 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light games 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light games 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light games 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light games 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light games DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light games axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light index 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light index 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light index 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light index 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light index 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light index 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light index 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light index DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light index axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light product 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light product 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light product 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light product 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light product 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light product 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light product 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light product DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "en light product axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark accessories 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark accessories 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark accessories 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark accessories 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark accessories 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark accessories 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark accessories 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark accessories DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark accessories axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark cart 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark cart 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark cart 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark cart 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark cart 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark cart 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark cart 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark cart DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark cart axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark checkout 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark checkout 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark checkout 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark checkout 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark checkout 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark checkout 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark checkout 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark checkout DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark checkout axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark compare 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark compare 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark compare 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark compare 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark compare 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark compare 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark compare 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark compare DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark compare axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark consoles 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark consoles 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark consoles 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark consoles 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark consoles 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark consoles 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark consoles 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark consoles DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark consoles axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark contact 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark contact 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark contact 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark contact 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark contact 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark contact 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark contact 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark contact DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark contact axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark deals 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark deals 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark deals 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark deals 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark deals 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark deals 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark deals 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark deals DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark deals axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark games 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark games 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark games 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark games 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark games 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark games 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark games 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark games DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark games axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark index 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark index 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark index 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark index 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark index 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark index 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark index 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark index DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark index axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark product 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark product 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark product 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark product 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark product 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark product 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark product 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark product DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar dark product axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light accessories 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light accessories 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light accessories 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light accessories 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light accessories 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light accessories 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light accessories 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light accessories DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light accessories axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light cart 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light cart 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light cart 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light cart 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light cart 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light cart 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light cart 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light cart DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light cart axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light checkout 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light checkout 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light checkout 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light checkout 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light checkout 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light checkout 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light checkout 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light checkout DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light checkout axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light compare 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light compare 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light compare 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light compare 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light compare 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light compare 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light compare 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light compare DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light compare axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light consoles 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light consoles 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light consoles 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light consoles 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light consoles 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light consoles 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light consoles 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light consoles DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light consoles axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light contact 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light contact 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light contact 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light contact 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light contact 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light contact 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light contact 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light contact DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light contact axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light deals 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light deals 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light deals 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light deals 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light deals 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light deals 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light deals 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light deals DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light deals axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light games 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light games 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light games 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light games 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light games 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light games 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light games 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light games DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light games axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light index 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light index 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light index 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light index 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light index 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light index 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light index 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light index DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light index axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light product 320",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light product 375",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light product 390",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light product 768",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light product 1024",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light product 1920",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light product 1440",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light product DOM",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "ar light product axe",
+  "passed": true,
+  "detail": []
+ },
+ {
+  "test": "Console and exceptions",
+  "passed": true,
+  "detail": []
+ }
+]

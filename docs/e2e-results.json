@@ -1,0 +1,606 @@
+[
+  {
+    "test": "mega menu opens with aria-expanded",
+    "passed": true
+  },
+  {
+    "test": "mega menu lists every category that has products",
+    "passed": true
+  },
+  {
+    "test": "Escape closes the mega menu",
+    "passed": true
+  },
+  {
+    "test": "course footer without a student number",
+    "passed": true
+  },
+  {
+    "test": "footer local date/time is present and ticking",
+    "passed": true
+  },
+  {
+    "test": "footer clock uses a <time datetime>",
+    "passed": true
+  },
+  {
+    "test": "search suggestions are grouped by category",
+    "passed": true
+  },
+  {
+    "test": "search combobox announces expanded",
+    "passed": true
+  },
+  {
+    "test": "ArrowDown highlights a suggestion (aria-activedescendant)",
+    "passed": true
+  },
+  {
+    "test": "Escape closes suggestions",
+    "passed": true
+  },
+  {
+    "test": "search results page shows the match",
+    "passed": true
+  },
+  {
+    "test": "search results page has an empty state",
+    "passed": true
+  },
+  {
+    "test": "filters are read from the URL",
+    "passed": true
+  },
+  {
+    "test": "price low→high sort",
+    "passed": true
+  },
+  {
+    "test": "genre filter only shows that genre",
+    "passed": true
+  },
+  {
+    "test": "changing a filter updates the URL",
+    "passed": true
+  },
+  {
+    "test": "result count = filtered total; cards = first batch of 24",
+    "passed": true
+  },
+  {
+    "test": "reset clears every filter",
+    "passed": true
+  },
+  {
+    "test": "long list starts with 24 cards and a 'Show more' button",
+    "passed": true
+  },
+  {
+    "test": "'Show more' moves focus to the first new product",
+    "passed": true
+  },
+  {
+    "test": "'Show more' eventually shows every product, then disappears",
+    "passed": true
+  },
+  {
+    "test": "changing a filter or sort goes back to the first batch",
+    "passed": true
+  },
+  {
+    "test": "sort: name",
+    "passed": true
+  },
+  {
+    "test": "sort: newest",
+    "passed": true
+  },
+  {
+    "test": "sort: priceHigh",
+    "passed": true
+  },
+  {
+    "test": "sort: discount",
+    "passed": true
+  },
+  {
+    "test": "list view toggle",
+    "passed": true
+  },
+  {
+    "test": "view choice persists",
+    "passed": true
+  },
+  {
+    "test": "brand filter checkboxes exist for GPUs",
+    "passed": true
+  },
+  {
+    "test": "brand filter keeps only that brand",
+    "passed": true
+  },
+  {
+    "test": "gpu-arc-b580: spec sections rendered as tables",
+    "passed": true
+  },
+  {
+    "test": "gpu-arc-b580: sources listed with links",
+    "passed": true
+  },
+  {
+    "test": "gpu-arc-b580: image credit/licence shown",
+    "passed": true
+  },
+  {
+    "test": "gpu-arc-b580: coverage meter equals computed coverage",
+    "passed": true
+  },
+  {
+    "test": "gpu-arc-b580: breadcrumbs",
+    "passed": true
+  },
+  {
+    "test": "game-elden-ring: spec sections rendered as tables",
+    "passed": true
+  },
+  {
+    "test": "game-elden-ring: sources listed with links",
+    "passed": true
+  },
+  {
+    "test": "game-elden-ring: image credit/licence shown",
+    "passed": true
+  },
+  {
+    "test": "game-elden-ring: coverage meter equals computed coverage",
+    "passed": true
+  },
+  {
+    "test": "game-elden-ring: breadcrumbs",
+    "passed": true
+  },
+  {
+    "test": "GPU page shows benchmark charts with conditions",
+    "passed": true
+  },
+  {
+    "test": "gpu without benchmarks: product page says no measured data",
+    "passed": true
+  },
+  {
+    "test": "gpu without benchmarks: no NaN/undefined on page",
+    "passed": true
+  },
+  {
+    "test": "gpu benchmarked vs not: no shared suite, so no chart and an explicit note",
+    "passed": true
+  },
+  {
+    "test": "gpu benchmarked vs not: benchmark criteria skipped, never scored as zero",
+    "passed": true
+  },
+  {
+    "test": "gpu benchmarked vs not: explanation lists the skipped criteria or says data is insufficient",
+    "passed": true
+  },
+  {
+    "test": "gpu two benchmarked: shared-suite charts rendered",
+    "passed": true
+  },
+  {
+    "test": "cpu without benchmarks: product page says no measured data",
+    "passed": true
+  },
+  {
+    "test": "cpu without benchmarks: no NaN/undefined on page",
+    "passed": true
+  },
+  {
+    "test": "cpu benchmarked vs not: no shared suite, so no chart and an explicit note",
+    "passed": true
+  },
+  {
+    "test": "cpu benchmarked vs not: benchmark criteria skipped, never scored as zero",
+    "passed": true
+  },
+  {
+    "test": "cpu benchmarked vs not: explanation lists the skipped criteria or says data is insufficient",
+    "passed": true
+  },
+  {
+    "test": "cpu two un-benchmarked: performance section says no shared suite",
+    "passed": true
+  },
+  {
+    "test": "cpu two benchmarked: shared-suite charts rendered",
+    "passed": true
+  },
+  {
+    "test": "compare GPU section #kdTitle",
+    "passed": true
+  },
+  {
+    "test": "compare GPU section #perfTitle",
+    "passed": true
+  },
+  {
+    "test": "compare GPU section #tblTitle",
+    "passed": true
+  },
+  {
+    "test": "compare GPU section #pcTitle",
+    "passed": true
+  },
+  {
+    "test": "compare GPU section #valTitle",
+    "passed": true
+  },
+  {
+    "test": "compare GPU section #recoTitle",
+    "passed": true
+  },
+  {
+    "test": "compare GPU section #srcsTitle",
+    "passed": true
+  },
+  {
+    "test": "performance uses one suite at a time (conditions shown)",
+    "passed": true
+  },
+  {
+    "test": "reorder: move right",
+    "passed": true
+  },
+  {
+    "test": "save comparison",
+    "passed": true
+  },
+  {
+    "test": "saved comparisons listed",
+    "passed": true
+  },
+  {
+    "test": "delete saved comparison",
+    "passed": true
+  },
+  {
+    "test": "recommendation weights are adjustable (weight 0 changes the explanation)",
+    "passed": true
+  },
+  {
+    "test": "recommendation explains why",
+    "passed": true
+  },
+  {
+    "test": "share link contains ids in order",
+    "passed": true
+  },
+  {
+    "test": "game comparison has critic and player sections",
+    "passed": true
+  },
+  {
+    "test": "critic scores keep original scales (/100, /10)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL accessories @320 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL accessories @768 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL accessories @1440 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic accessories: no raw translation keys visible",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL cart @320 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL cart @768 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL cart @1440 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic cart: no raw translation keys visible",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL checkout @320 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL checkout @768 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL checkout @1440 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic checkout: no raw translation keys visible",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL compare @320 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL compare @768 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL compare @1440 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic compare: no raw translation keys visible",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL consoles @320 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL consoles @768 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL consoles @1440 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic consoles: no raw translation keys visible",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL contact @320 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL contact @768 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL contact @1440 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic contact: no raw translation keys visible",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL deals @320 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL deals @768 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL deals @1440 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic deals: no raw translation keys visible",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL games @320 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL games @768 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL games @1440 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic games: no raw translation keys visible",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL index @320 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL index @768 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL index @1440 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic index: no raw translation keys visible",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL product @320 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL product @768 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic RTL product @1440 (no overflow)",
+    "passed": true
+  },
+  {
+    "test": "Arabic product: no raw translation keys visible",
+    "passed": true
+  },
+  {
+    "test": "XSS blocked: index.html",
+    "passed": true
+  },
+  {
+    "test": "XSS blocked: product.html",
+    "passed": true
+  },
+  {
+    "test": "XSS blocked: compare.html",
+    "passed": true
+  },
+  {
+    "test": "XSS blocked: games.html",
+    "passed": true
+  },
+  {
+    "test": "XSS blocked: accessories.html",
+    "passed": true
+  },
+  {
+    "test": "corrupted gz.cart does not break the site",
+    "passed": true
+  },
+  {
+    "test": "corrupted gz.wish does not break the site",
+    "passed": true
+  },
+  {
+    "test": "corrupted gz.compare does not break the site",
+    "passed": true
+  },
+  {
+    "test": "corrupted gz.recent does not break the site",
+    "passed": true
+  },
+  {
+    "test": "corrupted gz.orders does not break the site",
+    "passed": true
+  },
+  {
+    "test": "corrupted gz.savedCompares does not break the site",
+    "passed": true
+  },
+  {
+    "test": "corrupted gz.compareHistory does not break the site",
+    "passed": true
+  },
+  {
+    "test": "corrupted gz.lang does not break the site",
+    "passed": true
+  },
+  {
+    "test": "corrupted gz.theme does not break the site",
+    "passed": true
+  },
+  {
+    "test": "corrupted gz.coupon does not break the site",
+    "passed": true
+  },
+  {
+    "test": "corrupted gz.view does not break the site",
+    "passed": true
+  },
+  {
+    "test": "corrupted gz.end does not break the site",
+    "passed": true
+  },
+  {
+    "test": "corrupted gz.express does not break the site",
+    "passed": true
+  },
+  {
+    "test": "accessories.html source has no inline style/script/handlers",
+    "passed": true
+  },
+  {
+    "test": "cart.html source has no inline style/script/handlers",
+    "passed": true
+  },
+  {
+    "test": "checkout.html source has no inline style/script/handlers",
+    "passed": true
+  },
+  {
+    "test": "compare.html source has no inline style/script/handlers",
+    "passed": true
+  },
+  {
+    "test": "consoles.html source has no inline style/script/handlers",
+    "passed": true
+  },
+  {
+    "test": "contact.html source has no inline style/script/handlers",
+    "passed": true
+  },
+  {
+    "test": "deals.html source has no inline style/script/handlers",
+    "passed": true
+  },
+  {
+    "test": "games.html source has no inline style/script/handlers",
+    "passed": true
+  },
+  {
+    "test": "index.html source has no inline style/script/handlers",
+    "passed": true
+  },
+  {
+    "test": "product.html source has no inline style/script/handlers",
+    "passed": true
+  },
+  {
+    "test": "accessories rendered DOM has no style= or on*= attributes",
+    "passed": true
+  },
+  {
+    "test": "cart rendered DOM has no style= or on*= attributes",
+    "passed": true
+  },
+  {
+    "test": "checkout rendered DOM has no style= or on*= attributes",
+    "passed": true
+  },
+  {
+    "test": "compare rendered DOM has no style= or on*= attributes",
+    "passed": true
+  },
+  {
+    "test": "consoles rendered DOM has no style= or on*= attributes",
+    "passed": true
+  },
+  {
+    "test": "contact rendered DOM has no style= or on*= attributes",
+    "passed": true
+  },
+  {
+    "test": "deals rendered DOM has no style= or on*= attributes",
+    "passed": true
+  },
+  {
+    "test": "games rendered DOM has no style= or on*= attributes",
+    "passed": true
+  },
+  {
+    "test": "index rendered DOM has no style= or on*= attributes",
+    "passed": true
+  },
+  {
+    "test": "product rendered DOM has no style= or on*= attributes",
+    "passed": true
+  },
+  {
+    "test": "file:// pages load fully offline with zero network requests",
+    "passed": true
+  },
+  {
+    "test": "no console errors or page exceptions during e2e",
+    "passed": true
+  }
+]
